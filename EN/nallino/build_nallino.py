@@ -407,7 +407,7 @@ def front(done):
         r"the tables, «p.» is a page of the tables (Part II). Nallino's footnotes "
         r"are numbered; the few notes of the translator are lettered. Nallino's own corrections in the «Addenda et "
         r"emendanda» of Part II are followed and noted. The pages of Nallino's volumes are given in the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude), 2026; no person has proofread it. "
+        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. "
         r"Nallino's work is in the public domain; the translation is dedicated to the public domain (CC0 1.0).",
         r"\par\clearpage"])
 

@@ -2,7 +2,7 @@
 
 Commit audited: `8ce50216f27fddb67cff3fa6bd5ac6baf4e8f196`.
 
-Auditor: a separate read-only program (S16/audit/cold_audit.py), written and run by the same AI (Claude) that produced the edition, in the same session; not an independent agent, and not a person.
+Auditor: a separate read-only program (S16/audit/cold_audit.py), written and run by the same AI (Claude Opus 5.5 at effort max) that produced the edition, in the same session; not an independent agent, and not a person.
 
 | Check | Result | Detail |
 |---|---|---|

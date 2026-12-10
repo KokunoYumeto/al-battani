@@ -226,11 +226,11 @@ numbers, the Arabic, the folio marks of the codex and Nallino's page numbers sta
 mark what he supplies. The terms are those of the English \textit{Zīj} and its glossary.
 
 \vspace{4mm}
-\begin{tabular}{@{}p{135mm}@{\hspace{4mm}}l@{}}
+\begin{tabular}{@{}p{110mm}@{\hspace{4mm}}l@{}}
 ROWS\end{tabular}
 
 \vfill
-{\small The English: AI-translated (Claude), 2026. No person has proofread it. Dedicated to the public domain
+{\small The English: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain
 (CC0 1.0). Nallino's edition is in the public domain.}
 \end{document}
 """

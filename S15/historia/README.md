@@ -60,4 +60,4 @@ The fonts are Amiri (Arabic) and Linux Libertine O (Latin).
 
 - al-Battānī: the text.
 - George Saliba: the edition of the Arabic text and its apparatus; E. S. Kennedy, Benno van Dalen, George Saliba and Julio Samsó: the article, *Suhayl* 9 (2009–2010), pp. 13–148, licensed CC BY-NC-ND 3.0 ES. This transcription reproduces the Arabic edition (title, text, line numbers, brackets, headings, charts and apparatus) in another format, without change of content, under the same licence and with this attribution.
-- Transcription, observations and scripts: AI-integrated work (Claude), 2026; no person has reviewed it. The observations and the scripts are dedicated to the public domain (CC0 1.0).
+- Transcription, observations and scripts: AI-integrated work (Claude Opus 5.5 at effort max), 2026; no person has reviewed it. The observations and the scripts are dedicated to the public domain (CC0 1.0).

@@ -11,6 +11,8 @@ S16 joins the work of S01–S15 into one corpus of al-Battānī's works (AB01–
 
 Each volume opens with a cover that names the commit of its sources and a contents page that gives every part's pages in Nallino and in the volume. The bookmarks give every bound part and, under it, the part's own page bookmarks: 663 of the Latin volume's 697 bookmarks and 231 of the Arabic volume's 244 name a master-scan anchor. The volumes bind the session PDFs unchanged. There is no bilingual reader. The Arabic edition of AB02 (S15) and the commentary AB03 (S14) are separate editions under their own licences, not bound here.
 
+**Bound again on 10 December 2026.** The two volumes were assembled again from the current parts with `assemble.py --commit 194e493`, the last commit that changed a bound part. The Arabic volume now has the reading of 23 October on p. 188 of Part III (page 198 of the volume); the covers name the AI models of the transcriptions with their settings; no other page changed. `volumes.tsv`, the inspection images and `MANIFEST_SHA256.tsv` describe the current files; the cold audit, `checkpoint.json` and the receipts record the state at commit 8ce5021.
+
 ## Integration (`integration/`)
 
 `python coverage_ab01.py`, `python compare_duplicates.py`, then `python integrate.py`; 15 checks, all pass (`integration_receipt.json`).
@@ -48,7 +50,7 @@ The comparison of the pages transcribed twice found three labels of the terms in
 - contact sheets of master pages beside edition pages (first and last pages, dense formula and table pages, figures), inspected and recorded in `audit_inspection.md`;
 - every production file hashed before and after: the audit changed none.
 
-Result on commit 8ce5021: 16 checks, 0 failures (`audit_report.md`, `audit_report.json`, `audit_run.log`). The auditor is a separate read-only program, but it was written and run by the same AI (Claude) that produced the edition, in the same session; it is not an independent agent, and no person has reviewed the corpus. `replay_s01_audit.py` also replays S01's own technical audit on S01's complete package: 47 checks, all pass (`s01_technical_audit_replay.json`).
+Result on commit 8ce5021: 16 checks, 0 failures (`audit_report.md`, `audit_report.json`, `audit_run.log`). The auditor is a separate read-only program, but it was written and run by the same AI (Claude Opus 5.5 at effort max) that produced the edition, in the same session; it is not an independent agent, and no person has reviewed the corpus. `replay_s01_audit.py` also replays S01's own technical audit on S01's complete package: 47 checks, all pass (`s01_technical_audit_replay.json`).
 
 ## Receipts
 
@@ -65,4 +67,4 @@ Human review is welcome and is not a completion gate.
 ## Credits
 
 - al-Battānī: the works. C. A. Nallino: the edition of the *Zīj* (Milan, 1899–1907), in the public domain.
-- Integration, assembly, audit and receipts: AI-integrated work (Claude) in this repository, 2026, released under CC0 1.0.
+- Integration, assembly, audit and receipts: AI-integrated work (Claude Opus 5.5 at effort max) in this repository, 2026, released under CC0 1.0.

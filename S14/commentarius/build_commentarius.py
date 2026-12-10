@@ -473,7 +473,7 @@ def front_matter(work):
            r"divides it (her «||»), numbered in the right margin and anchored \texttt{AB03-F020r-L01} and so on. "
            r"The text, the editorial signs, the notes, the folio correspondences of the Berlin manuscript "
            r"(\texttt{/B1r/}) and the chapter headings are hers, unchanged; the notes stand after each page of the "
-           r"manuscript, with her numbers. This conversion was made by an AI (Claude) without the images of the "
+           r"manuscript, with her numbers. This conversion was made by an AI (Claude Opus 5.5 at effort max) without the images of the "
            r"manuscript; no person has reviewed it. The transcription is licensed CC BY 4.0, and so is this edition "
            r"of it. Her introduction follows; the fields that PAL’s website fills from its catalogue (the siglum, author and title of the work and the name of the witness), empty in the files, are filled from PAL’s page of the work, C.2.2 (in italics).\par\medskip\sloppy"]
     for kind, node in intro:

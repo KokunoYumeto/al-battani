@@ -250,7 +250,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \newfontfamily\arabicfont{Amiri}[Script=Arabic]
 \newfontfamily\ArNote{Amiri}[Script=Arabic,Scale=1.05]
 \hypersetup{pdftitle={al-Battani, al-Zij al-Sabi: an English translation of the canons},pdfauthor={al-Battani}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.55em}\setlength{\emergencystretch}{2em}
 \tracinglostchars=2
 \newcommand{\ArPage}[1]{\marginpar{\footnotesize\color{gray}Ar.\,p.\,#1}}
 \newcommand{\ChapterHead}[4]{\par\needspace{8\baselineskip}\bigskip\pdfbookmark[1]{#1}{ch-#2}\hypertarget{EN-C#2}{}%
@@ -273,8 +273,8 @@ def front(done, total_lines):
         r"quotations, record where the translation follows a correction of Nallino's, and explain terms. The pages "
         r"of the Arabic text are given in the margin. Nallino's Latin translation (Part I, Milan, 1903) was used as "
         r"a check on the meaning throughout; its wording is not followed.",
-        r"\par\smallskip\noindent " + done + ". It is AI-integrated work "
-        r"(Claude), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).",
+        r"\par\smallskip\noindent " + done + ". It is AI-translated "
+        r"(Claude Opus 5.5 at effort max), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).",
         r"\par\clearpage"])
 
 

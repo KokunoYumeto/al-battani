@@ -148,7 +148,7 @@ def front(done):
         r"of the copyist, such as invocations, stand in double brackets ⟦ ⟧, and words struck out by the copyist are "
         r"left out. A doubtful reading of the transcription is marked (?). The folios of the manuscript are given in "
         r"the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-integrated work (Claude), 2026; no person has proofread it. "
+        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. "
         r"The translation is dedicated to the public domain (CC0 1.0); the Arabic it translates is Löhr's "
         r"transcription, used under its licence (CC BY 4.0).",
         r"\par\clearpage"])
@@ -336,7 +336,7 @@ def table_tex(errors):
            "\n".join(rows_b), r"\end{tabular}\end{minipage}", r"\end{center}",
            r"\begin{itemize}\footnotesize" + notes(note_a + note_b) + r"\end{itemize}",
            r"\clearpage\noindent\Fol{80v}{\footnotesize",
-           r"\begin{longtable}{@{}>{\raggedright}p{19mm}>{\raggedright}p{30mm}>{\raggedright}p{30mm}>{\raggedright\arraybackslash}p{60mm}@{}}",
+           r"\begin{longtable}{@{}>{\raggedright}p{19mm}>{\raggedright}p{30mm}>{\raggedright}p{30mm}>{\raggedright\arraybackslash}p{57mm}@{}}",
            " & ".join(E(f"80v:R1C{c}") for c in (14, 1, 5, 9)) + r" \\[2pt]\endhead",
            "\n".join(rows_c), r"\end{longtable}}",
            r"\begin{itemize}\footnotesize" + notes(note_c) + r"\end{itemize}"]
@@ -354,7 +354,7 @@ def glossary_tex():
                "The technical terms of the translation, with the Arabic and its transliteration, the English of "
                "F. E. Robbins for Ptolemy's term in the *Tetrabiblos* (with the Greek where Robbins gives it), and "
                "what the term means.") + r"\par}\medskip",
-           r"{\footnotesize\begin{longtable}{@{}>{\raggedright}p{44mm}>{\raggedright}p{36mm}>{\raggedright\arraybackslash}p{68mm}@{}}",
+           r"{\footnotesize\begin{longtable}{@{}>{\raggedright}p{41mm}>{\raggedright}p{34mm}>{\raggedright\arraybackslash}p{65mm}@{}}",
            r"\emph{This translation} & \emph{Ptolemy (Robbins)} & \emph{Meaning} \\[2pt]\endhead"]
     for r in rows:
         out.append(r"\textbf{" + inline(r["english"]) + r"}\newline " + inline(r["arabic"]) + r"\newline\emph{" +

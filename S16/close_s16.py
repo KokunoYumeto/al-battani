@@ -184,7 +184,7 @@ GAPS = [  # id, scope, gap, exact boundary, in its place, record
      "S16/checkpoint.json"),
     ("G10", "AB01-AB06", "the cold audit is not independent of the producer",
      "S16/audit/cold_audit.py is a separate read-only program, but it was written and run by the same AI "
-     "(Claude) that produced and integrated the edition, in the same session; no separate agent and no person "
+     "(Claude Opus 5.5 at effort max) that produced and integrated the edition, in the same session; no separate agent and no person "
      "has audited the corpus", "16 checks, 0 failures; the visual samples were inspected by the same AI "
      "(audit_inspection.md); human review is welcome and is not a completion gate",
      "S16/audit/audit_report.md; S16/audit/audit_inspection.md"),

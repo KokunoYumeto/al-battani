@@ -208,7 +208,7 @@ def front():
         r"lām-alif in \RL{\ArBody لاً}) wherever the print sets it; lines printed with a paragraph indent are "
         r"indented here too. The English translation and the commentary of the article are not reproduced. The "
         r"article is licensed CC BY-NC-ND 3.0 ES, and this transcription is distributed under the same licence, "
-        r"with the attribution above. The transcription is AI-integrated work (Claude); no person has reviewed it."
+        r"with the attribution above. The transcription is AI-integrated work (Claude Opus 5.5 at effort max); no person has reviewed it."
         r"\par\clearpage"])
 
 

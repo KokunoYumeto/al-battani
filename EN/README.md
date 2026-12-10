@@ -52,4 +52,4 @@ Al-Battānī's astrological history, *Kitāb fī dalāʾil al-qirānāt wa-l-kus
 
 - al-Battānī: the text.
 - C. A. Nallino: the edition of the Arabic text, the Latin translation and the notes (1899–1907).
-- The translation: AI-integrated work (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

@@ -27,4 +27,4 @@ Al-Battānī's *Sharḥ Kitāb al-Arbaʿ maqālāt fī aḥkām ʿilm al-nujūm*
 
 - al-Battānī: the commentary.
 - Nadine Löhr, *Ptolemaeus Arabus et Latinus. Texts*: the transcription of the Escorial manuscript (CC BY 4.0).
-- The translation: AI-integrated work (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

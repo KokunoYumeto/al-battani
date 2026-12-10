@@ -462,7 +462,7 @@ def main():
     rep = {"audit": "S16 cold audit", "commit": commit, "date": time.strftime("%Y-%m-%d"),
            "seconds": round(time.time() - t0), "checks": results,
            "failures": [k for k, v in results.items() if not v["pass"]],
-           "auditor": "a separate read-only program (S16/audit/cold_audit.py), written and run by the same AI (Claude) "
+           "auditor": "a separate read-only program (S16/audit/cold_audit.py), written and run by the same AI (Claude Opus 5.5 at effort max) "
                       "that produced the edition, in the same session; not an independent agent, and not a person"}
     (OUT / "audit_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1) + "\n", encoding="utf-8",
                                            newline="\n")

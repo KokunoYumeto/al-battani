@@ -7,7 +7,8 @@ Each opens with a cover and a contents page (XeLaTeX) and has bookmarks to every
 critical apparatus of S01 (in English) is not bound into either: it is a separate artifact. AB02 (S15) and AB03 (S14)
 are monolingual Arabic editions of their own and keep their own licences; they are not bound with AB01.
 The build is deterministic (SOURCE_DATE_EPOCH for the covers, fixed metadata): run twice, the files are the same.
-python assemble.py [--check]   --check: build into a temporary folder and compare with the files here"""
+python assemble.py [--check] [--commit SHA]   --check: build into a temporary folder and compare with the files here;
+  --commit: the commit to name on the covers, where there is no git checkout"""
 import hashlib
 import os
 import shutil
@@ -20,11 +21,15 @@ import fitz
 
 AB = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-EPOCH = "1792022400"          # 2026-10-16 00:00 UTC: the date written into the covers' PDF metadata
-DATE = "16 October 2026"
+EPOCH = "1796860800"          # 2026-12-10 00:00 UTC: the date written into the covers' PDF metadata
+DATE = "10 December 2026"
 
 LATIN = {
     "file": "AB01_Latin_Nallino_edition.pdf",
+    "credit": ('The transcriptions, markup and checks were made by AI: by Claude Opus 5.5 (Anthropic) at effort '
+               'max, except the front matter of Part~I and pp.~1\\textendash 53 of the translation, which ChatGPT'
+               ' (OpenAI) transcribed at reasoning effort ultra; Claude checked pp.~1\\textendash 53 against the '
+               'scan, pp.~41\\textendash 53 line by line. No person has reviewed them.'),
     "title": "Nallino’s Latin edition",
     "subtitle": "Part I, Pars prima: front matter, translation of the 57 chapters with notes, commentary; "
                 "Part II, Pars secunda: front matter, the tables in Nallino’s Latin version, notes, glossary, "
@@ -87,6 +92,8 @@ LATIN = {
 }
 ARABIC = {
     "file": "AB01_Arabic_edition.pdf",
+    "credit": ('The transcriptions, markup and checks were made by AI, by Claude Opus 5.5 (Anthropic) at effort '
+               'max; no person has reviewed them.'),
     "title": "The Arabic edition",
     "subtitle": "Part III, Pars tertia: the Arabic text of the 57 chapters and the tables of the Escorial codex, "
                 "after Nallino",
@@ -155,7 +162,7 @@ def cover_tex(vol, starts, total, commit):
 \vspace{16pt}
 @@ABOUT@@ It has @@TOTAL@@ pages. The transcriptions are diplomatic and line-anchored: every printed line is one line of the edition, with the anchor AB01-PDF\#\#\#\# of its page in the master scan of Nallino\textquoteright s three volumes (1,162 pages: Part I, printed page + 89; Part II, printed page + 449; Part III, 1,152 $-$ printed page). Readings that depart from what one expects are kept as printed and described in the page records. The contents on the next page give each part\textquoteright s pages in Nallino and in this volume.@@TWICE@@
 
-The transcriptions, markup and checks are AI-integrated work (Claude); no person has reviewed them. Nallino\textquoteright s edition is in the public domain; this edition is released under CC0 1.0. The maintained source, with the page files, records, ledgers, TeX and scripts of every part, is \texttt{github.com/KokunoYumeto/al-battani}; S16 there records the integration and a read-only cold audit, run by the same AI.
+@@CREDIT@@ Nallino\textquoteright s edition is in the public domain; this edition is released under CC0 1.0. The maintained source, with the page files, records, ledgers, TeX and scripts of every part, is \texttt{github.com/KokunoYumeto/al-battani}; S16 there records the integration and a read-only cold audit, run by the same AI.
 \newpage
 {\Large Contents\par}
 \vspace{6pt}
@@ -165,7 +172,7 @@ The transcriptions, markup and checks are AI-integrated work (Claude); no person
 @@CONTENTS@@
 \end{tabular}}
 \end{document}
-""".replace("@@SUBTITLE@@", esc(vol["subtitle"])).replace("@@TITLE@@", esc(vol["title"])) \
+""".replace("@@CREDIT@@", vol["credit"]).replace("@@SUBTITLE@@", esc(vol["subtitle"])).replace("@@TITLE@@", esc(vol["title"])) \
         .replace("@@DATE@@", DATE).replace("@@COMMIT@@", commit).replace("@@ABOUT@@", vol["about"]) \
         .replace("@@TOTAL@@", f"{total:,}").replace("@@TWICE@@", twice).replace("@@CONTENTS@@", "\n".join(rows))
 
@@ -212,7 +219,7 @@ def build(vol, outdir, commit):
                                 "github.com/KokunoYumeto/al-battani",
                       "subject": vol["subtitle"], "keywords": "al-Battani, Nallino, zij, source edition, S16",
                       "creator": "S16/assembly/assemble.py (PyMuPDF), XeLaTeX", "producer": "PyMuPDF",
-                      "creationDate": "D:20261016000000Z", "modDate": "D:20261016000000Z"})
+                      "creationDate": "D:20261210000000Z", "modDate": "D:20261210000000Z"})
     dest = outdir / vol["file"]
     out.save(dest, garbage=4, deflate=True, no_new_id=True)
     shutil.rmtree(work, ignore_errors=True)
@@ -228,8 +235,11 @@ def main():
     # the commit of the last change to any bound file: the covers name the state of their sources, and a later
     # commit that does not touch them leaves the build unchanged
     files = [f for vol in (LATIN, ARABIC) for _, _, ss in vol["parts"] for _, _, f in ss]
-    commit = subprocess.run(["git", "-C", str(AB), "log", "-1", "--format=%h", "--"] + files, capture_output=True,
-                            text=True).stdout.strip()
+    if "--commit" in sys.argv:
+        commit = sys.argv[sys.argv.index("--commit") + 1]
+    else:
+        commit = subprocess.run(["git", "-C", str(AB), "log", "-1", "--format=%h", "--"] + files,
+                                capture_output=True, text=True).stdout.strip()
     check = "--check" in sys.argv
     outdir = Path(tempfile.mkdtemp(prefix="s16asm_")) if check else HERE
     rows = []

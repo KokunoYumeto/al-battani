@@ -31,4 +31,4 @@ C. A. Nallino's *Al-Battānī sive Albatenii opus astronomicum* (Milan, 1899–1
 ## Credits
 
 - C. A. Nallino: the Latin translation, the commentary and the apparatus (1899–1907), in the public domain.
-- The translation: AI-translated (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

@@ -1,6 +1,6 @@
 # S16 cold audit — visual inspection and reviewed reports
 
-The rendered evidence of the cold audit was looked at by the same AI (Claude) that produced the edition and wrote the
+The rendered evidence of the cold audit was looked at by the same AI (Claude Opus 5.5 at effort max) that produced the edition and wrote the
 audit program, in the same session. This is a record of what was looked at and what was found; it is not an
 independent or a human review.
 

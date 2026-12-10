@@ -24,4 +24,4 @@ Read [tables_en.pdf](tables_en.pdf): a front page and the 116 pages of Part II p
 
 - C. A. Nallino: the edition of the tables and the Latin translation of their heads (1907), in the public domain.
 - The transcription of the tables: [S06](../../S06/) of this repository.
-- The English: AI-translated (Claude), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The English: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).

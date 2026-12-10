@@ -275,7 +275,7 @@ def stars(en, errors):
             rows.insert(at, r)
         else:
             rows.append(r)
-    spec = "L{44mm}L{12mm}R{7mm}R{5mm}R{6mm}R{5mm}L{3mm}L{15mm}L{34mm}"
+    spec = "L{44mm}L{12mm}R{7mm}R{5mm}R{6mm}R{5mm}L{4.7mm}L{18mm}L{29.3mm}"
     span = r"\multicolumn{8}{>{\raggedright\arraybackslash}p{98mm}}"
     out = [head("The star catalogue", "stars")]
     state = {"open": False, "colhead": None, "page": None, "pending": None}
@@ -362,7 +362,7 @@ def status_1211(en, errors):
     errors += coverage("status_1211", p3, en, lambda r: f"{r['pdf']}:{r['line']}")
     if errors:
         return ""
-    spec = ("R{5mm}L{40mm}L{12mm}" + "R{6.5mm}R{5.5mm}" + "L{3.5mm}" + "R{6.5mm}R{5.5mm}" * 5 + "L{13mm}L{55mm}")
+    spec = ("R{5mm}L{40mm}L{12mm}" + "R{6.5mm}R{5.5mm}" + "L{3.5mm}" + "R{6.5mm}R{5.5mm}" * 4 + "R{7.8mm}R{5.5mm}" + "L{13mm}L{53.7mm}")
     heads = ("Their distances from the equator", "Their altitude in the middle of the sky",
              "Half their stay above the earth", "The degrees that culminate with them",
              "The degrees with which they rise", "The degrees with which they set")
