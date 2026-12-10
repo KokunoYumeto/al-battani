@@ -38,6 +38,14 @@ def page_tex(page, rows, groups, places):
     upright = 521 <= int(page["pdf"]) <= 526          # pp. 72-77: the first head stands upright in a narrow column
     argw = ("38mm" if "[" in rows[0]["arg"] else "32mm") if months else ("17mm" if upright else "13mm")
     headw = "30mm" if places == 3 else "26mm"
+    # the table stays inside the text block (210 mm less two margins of 14 mm): narrower heads where it would not
+    extra = (2 * (1 + len(groups)) * 4 + (2 + len(groups)) * 0.4) * 25.4 / 72.27   # tabcolsep and rules, in mm
+    if float(argw[:-2]) + len(groups) * float(headw[:-2]) + extra > 182:
+        headw = "%dmm" % int((181 - float(argw[:-2]) - extra) / len(groups))
+    # the table stays inside the text block (210 mm less two margins of 14 mm): narrower heads where it would not
+    extra = (2 * (1 + len(groups)) * 4 + (2 + len(groups)) * 0.4) * 25.4 / 72.27   # tabcolsep and rules, in mm
+    if float(argw[:-2]) + len(groups) * float(headw[:-2]) + extra > 182:
+        headw = "%dmm" % int((181 - float(argw[:-2]) - extra) / len(groups))
     ncol = 1 + len(groups)
     spec = "|" + (r">{\raggedright\arraybackslash}p{" + argw + "}" if months else r">{\centering\arraybackslash}p{" + argw + "}") + \
            "|" + "|".join([r">{\centering\arraybackslash}p{" + headw + "}"] * len(groups)) + "|"
@@ -128,7 +136,7 @@ def page107():
            r"\begin{center}{\small f. 208,r.}\end{center}\vspace{-3mm}", r"\begin{center}\setlength{\tabcolsep}{3pt}"]
     blocks = []
     # collected years
-    b = [r"\begin{tabular}[t]{>{\centering\arraybackslash}p{9mm}|>{\centering\arraybackslash}p{22mm}}",
+    b = [r"\begin{tabular}[t]{>{\centering\arraybackslash}p{10.5mm}|>{\centering\arraybackslash}p{22mm}}",
          rot("سنو الروم المجموعة", r"Anni Romani / collecti.".replace(" / ", r"\\")) + " & "
          + headbox("مسيرها المجموع", "Motus / in annis Romanis / collectis.", "21mm") + r" \\ \hline"]
     for i, r in enumerate(T["collected"]):
@@ -163,7 +171,7 @@ def page107():
     out.append(r"\multicolumn{4}{||c||}{\parbox{170mm}{\centering\vspace{1mm}{\large \textarabic{جداول حركات الكواكب الثابتة وهي حركة واحدة للجميع}}"
                r"\\\textbf{Tabulae motus stellarum fixarum, qui omnibus est unus et idem.}\vspace{1mm}}} \\ \hline")
     out.append(" & ".join(r"\begin{minipage}[t]{" + w + "}\n" + blk + r"\end{minipage}"
-                          for w, blk in zip(("33mm", "33mm", "41mm", "29mm"), blocks)) + r" \\ \hline\hline")
+                          for w, blk in zip(("37.5mm", "36mm", "44mm", "32mm"), blocks)) + r" \\ \hline\hline")
     out.append(r"\end{tabular}\end{center}")
     return "\n".join(out)
 

@@ -31,8 +31,8 @@ def page7(rows, H):
            r"\begin{center}{\small " + H["folio"]["la"] + r"}\end{center}\vspace{-3mm}",
            r"\begin{center}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.02}"]
     C = r">{\centering\arraybackslash}"
-    spec = ("|" + C + "p{27mm}|" + C + "p{6mm}||" + C + "p{7mm}|" + C + "p{6mm}||" + C + "p{13mm}||" +
-            C + "p{27mm}|" + C + "p{6mm}||" + C + "p{7mm}|" + C + "p{6mm}|" + C + "p{6mm}|")
+    spec = ("|" + C + "p{33mm}|" + C + "p{7.5mm}||" + C + "p{7mm}|" + C + "p{7.5mm}||" + C + "p{13mm}||" +
+            C + "p{33mm}|" + C + "p{7.5mm}||" + C + "p{7mm}|" + C + "p{7.5mm}|" + C + "p{7.5mm}|")
     out.append(r"\begin{tabular}{" + spec + r"}\hline\hline")
     out.append(r"\multicolumn{10}{||c||}{\parbox{150mm}{\centering\vspace{1mm}{\large " + ar(H["title"]["ar"]) + r"}\\\textbf{" +
                markup(t[0]) + r"}\\\textbf{" + markup(t[1]) + r"}\vspace{1mm}}} \\ \hline")
@@ -89,7 +89,7 @@ def page8(rows, H):
            r"\begin{center}{\small " + H["folio"]["la"] + r"}\end{center}\vspace{-3mm}",
            r"\begin{center}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.05}"]
     C = r">{\centering\arraybackslash}"
-    spec = "|" + C + "p{13mm}|" + "|".join([C + "p{8.5mm}"] * 6) + "||" + C + "p{11mm}||" + "|".join([C + "p{8.5mm}"] * 6) + "|"
+    spec = "|" + C + "p{13mm}|" + "|".join([C + "p{11mm}"] * 6) + "||" + C + "p{11mm}||" + "|".join([C + "p{11mm}"] * 6) + "|"
     out.append(r"\begin{tabular}{" + spec + r"}\hline\hline")
     out.append(r"\multicolumn{14}{||c||}{\parbox{150mm}{\centering\vspace{1mm}{\large " + ar(H["title"]["ar"]) + r"}\\\textbf{" +
                markup(t[0]) + r"}\\\textbf{" + markup(t[1]) + r"}\vspace{1mm}}} \\ \hline")

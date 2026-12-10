@@ -36,7 +36,7 @@ def vhead(a, l):
     return r"\rotatebox{90}{\scriptsize\begin{tabular}{@{}c@{}}" + inner + r"\end{tabular}}"
 
 
-W = {"n": "9mm", "inv": "9mm", "sun": "20mm", "moon": "20mm", "pro": "15mm", "min": "11mm", "inc": "15mm", "lat": "20mm"}
+W = {"n": "11mm", "inv": "11mm", "sun": "20mm", "moon": "20mm", "pro": "15mm", "min": "11mm", "inc": "15mm", "lat": "20mm"}
 
 
 def page_tex(p, rows):
