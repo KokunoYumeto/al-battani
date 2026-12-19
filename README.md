@@ -115,6 +115,10 @@ Every page of these sources is transcribed or disposed: the sixteen sessions S01
 
 The project rules and the 16 session prompts are in [S01/controls/](S01/controls/). Two things are not in this repository: S01's intermediate QA proof images and its recovered interrupted-reread evidence (452 files, about 153 MB), and S02's reading renders of the source pages (`qa/source/`, 28 files).
 
+## Chinese terminology
+
+The [Chinese notation guide](ZH/) and [206-entry dictionary](ZH/DICTIONARY_ZH.tsv) pair English terms with Arabic transliterations and Simplified Chinese equivalents. They cover sexagesimal units, the sky and the calendar. The earlier trilingual selection contains Chinese summaries. A continuous Chinese translation of the canons remains open.
+
 ## Earlier work (June 2026)
 
 The earlier work of June 2026, released under CC0, includes:
