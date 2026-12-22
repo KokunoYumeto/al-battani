@@ -15,6 +15,7 @@ C. A. Nallino's *Al-Battānī sive Albatenii opus astronomicum* (Milan, 1899–1
 - In the indexes the headwords stand as printed, in Nallino's Latin and his transcriptions and in his order; where a Latin headword is not the English name, the English follows in square brackets, and the cross-references keep the headword as printed. Italic numbers are the places of al-Battānī's text, upright numbers those of Nallino's notes; numbers after II are pages of Part II. Nallino's abbreviations adn., plur., v. and l. are written out as «note», «several times», «see» and «read».
 - Nallino's footnotes are numbered as footnotes. The translator's notes are lettered; they record where the translation follows Nallino's own corrections in the *Addenda et emendanda* (Part I, pp. LXX–LXXX; Part II, pp. XVI–XXVII), where it sets a formula that the print gets wrong in the form the argument needs, where a date or a formula of the print does not check, with the computation, and where a misprinted name is set right.
 - The pages of Nallino's volumes stand in the margin (I 153 is Part I, p. 153).
+- The whole translation has been read against Nallino's Latin (22 December 2026); `corrections_20261222.tsv` lists every change made in that reading, with its reason. Numbers, Greek and Arabic were also compared with the Latin by script.
 
 ## Files
 
@@ -25,10 +26,11 @@ C. A. Nallino's *Al-Battānī sive Albatenii opus astronomicum* (Milan, 1899–1
 | `build_nallino.py`, `make_pdf.py` | check the coverage of the Latin lines, the footnotes and the figures, and build the PDF deterministically |
 | `tools/latin.py` | the Latin of a unit in reading order, with the observations of the page records |
 | `figures/`, `tools/figures_en.py` | the redrawn figures whose labels have words, with the words in English |
+| `corrections_20261222.tsv` | the corrections made when the translation was read against the Latin |
 | `alignment.tsv` | every block of the English with its lines and pages |
 | `checkpoint.json` | the units done and a checksum over their files |
 
 ## Credits
 
 - C. A. Nallino: the Latin translation, the commentary and the apparatus (1899–1907), in the public domain.
-- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation: AI-translated (Claude Opus 5.5 at effort max), 2026, and read whole against the Latin by Claude Opus 5.6 at effort max. No person has proofread it. Dedicated to the public domain (CC0 1.0).

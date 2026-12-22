@@ -6,9 +6,9 @@ On chapter 16
 @p 0278b027
 To find the *hours elapsed since the rising of the sun* at a given moment of time, from the altitude of the sun.
 @p 0278b028..0278b032
-The problem reduces to finding the hour angle *t* (that is, the angle contained by the meridian and the circle of declination passing through the sun); it is added to the half arc of the day if the given time is after noon, or subtracted if the time is before noon. The sum or the remainder will be the arc of the revolution of the sphere, whose degrees are easily turned into equal or seasonal hours.
+The problem reduces to finding the hour angle *t* (that is, the angle contained by the meridian and the circle of declination passing through the sun); it is added to the semidiurnal arc if the given time is after noon, or subtracted if the time is before noon. The sum or the remainder will be the arc of the revolution of the sphere, whose degrees are easily turned into equal or seasonal hours.
 @p 0278b033 + 0279b001
-Let *P* be the half arc of the day, *h* the altitude of the sun at the given time; al-Battānī's formula is
+Let *P* be the semidiurnal arc, *h* the altitude of the sun at the given time; al-Battānī's formula is
 \[ [[(α)]] \operatorname{vers} t = \operatorname{vers} P - \frac{\sin h\,\operatorname{vers} P}{\sin(\text{merid. alt.})}. \]
 @fig AB01-PDF0279-F01 AB01-PDF0279-body-F01
 @p 0279b002..0279b010

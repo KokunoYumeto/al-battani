@@ -11,16 +11,16 @@ The *oblique ascension*, which the Arabs call *the ascensions of the clime* or *
 @p 0276b029..0276b031
 The problem plainly reduces to finding the ascensional difference EM, which al-Battānī calls *the argument of the difference of the day in the quadrant*[^276.1]. The author gives two formulas.
 @f 276.1 0276nl001..0276nr003
-The name plainly comes from the author's considering the ascension of a given degree of the ecliptic; so that, as appears from ch. XIX, the half arc of the day of that degree, that is, half the length of the day when the sun has reached that degree, is 90° ± the ascensional difference.
+The name plainly comes from the author's considering the ascension of a given degree of the ecliptic; so that, as appears from ch. XIX, the semidiurnal arc of that degree, that is, half the length of the day when the sun has reached that degree, is 90° ± the ascensional difference.
 @p 0276b032..0276b034 + 0277b001..0277b006
-I. The author considers the oblique ascension of a given degree of the ecliptic, not of any star. Let *m* be the ascensional difference; P the greatest half arc of the day, or the greatest length of half the day, computed in degrees of the equator, in the given city, so that P − 90° is half the excess of the longest day over the equinoctial day (= 2 × 90° = 12ʰ); α the right ascension of the given degree of the ecliptic. The author's formula is
+I. The author considers the oblique ascension of a given degree of the ecliptic, not of any star. Let *m* be the ascensional difference; P the greatest semidiurnal arc, or the greatest length of half the day, computed in degrees of the equator, in the given city, so that P − 90° is half the excess of the longest day over the equinoctial day (= 2 × 90° = 12ʰ); α the right ascension of the given degree of the ecliptic. The author's formula is
 \[ [[(α)]] \sin m = \frac{\sin\alpha\,\sin(P - 90^\circ)}{R}, \]
 which we can write
 \[ \sin m = -\frac{\sin\alpha\,\cos P}{R}. \]
 It is contained implicitly in Ptolemy's proof, *Almag.* II, 7 (ed. Halma, vol. I, pp. 97–98).
 @fig AB01-PDF0277-F01 AB01-PDF0277-body-F01
 @p 0277b007..0277b022
-Let ABGD be the meridian circle; AEG the equator, whose southern pole is Z; BED the horizon; ZHT and LKZ two arcs of circles of declination; H the point common to the horizon and to the parallel that passes through the winter solstitial point; K the point common to the horizon and to the parallel that passes through the given place of the ecliptic. TEG is plainly the greatest half arc of the day in the place of the earth to which the celestial horizon BED corresponds. Ptolemy found
+Let ABGD be the meridian circle; AEG the equator, whose southern pole is Z; BED the horizon; ZHT and LKZ two arcs of circles of declination; H the point common to the horizon and to the parallel that passes through the winter solstitial point; K the point common to the horizon and to the parallel that passes through the given place of the ecliptic. TEG is plainly the greatest semidiurnal arc in the place of the earth to which the celestial horizon BED corresponds. Ptolemy found
 \[ \frac{\text{chord}\,2TH}{\text{chord}\,2ZH} = \frac{\text{chord}\,2TE}{\text{chord}\,2EL} \times \frac{\text{chord}\,2KL}{\text{chord}\,2KZ}, \]
 that is,
 \[ \frac{\text{chord}\,2\varepsilon}{\text{chord}\,(180^\circ - 2\varepsilon)} = \frac{\text{chord}\,(2P - 180^\circ)}{\text{chord}\,2\ \text{asc. diff.}} \times \frac{\text{chord}\,2\delta}{\text{chord}\,(180^\circ - 2\delta)}, \]

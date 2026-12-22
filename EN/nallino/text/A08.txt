@@ -4,7 +4,7 @@ On chapter 8
 @c 0268b002
 **a**) — p. 21.
 @p 0268b003..0268b005
-To compute the *altitude* φ *of the pole*, given the difference between the equinoctial day (of 12 hours) and the longest day, that is, given the difference between the equinoctial half arc of the day (of 90 degrees) and the greatest half arc of the day.
+To compute the *altitude* φ *of the pole*, given the difference between the equinoctial day (of 12 hours) and the longest day, that is, given the difference between the equinoctial semidiurnal arc (of 90 degrees) and the greatest semidiurnal arc.
 @p 0268b006..0268b017
 First al-Battānī teaches how to find «the distance of the rising of the beginning of Cancer from the north point», which in the following figure is plainly represented by the arc HD, the same as the arc HE (that is, the solstitial amplitude) increased by ninety degrees; so the sine of that distance is the cosine of the solstitial amplitude, and al-Battānī's rule follows at once from the formula of note *a* on ch. VII:
 \[ [[(α)]] \sin(\text{dist. of the rising of }0^\circ\text{ Cancer from the north point}) = \frac{\cos\varepsilon\,\sin P}{R}. \]
@@ -24,4 +24,4 @@ With sines put for chords,
 \[ \frac{\cos P}{\sin P} = \frac{\sin(\text{sol. ampl.})}{\cos(\text{sol. ampl.})} \times \frac{\sin\varphi}{R}, \]
 whence
 \[ \sin\varphi = \frac{\cos P}{\sin P} \times \frac{\cos(\text{sol. ampl.})}{\sin(\text{sol. ampl.})} \times R, \]
-where cos P is positive because Ptolemy considered the difference between the least half arc of the day and the equinoctial half arc of the day, that is, 90° − P instead of P − 90°.
+where cos P is positive because Ptolemy considered the difference between the least semidiurnal arc and the equinoctial semidiurnal arc, that is, 90° − P instead of P − 90°.
