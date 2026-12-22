@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=210mm,paperheight=297mm,margin=12mm]{geometry}
+\usepackage{fontspec,amsmath,array,multirow,graphicx}
+\usepackage{multirow}
+\usepackage{xeCJK}\setCJKmainfont{NotoSerifCJKsc-Regular.otf}[BoldFont=NotoSerifCJKsc-Bold.otf,ItalicFont=NotoSansCJKsc-Regular.otf]
+\usepackage{polyglossia}
+\setmainlanguage{english}\setotherlanguages{arabic,greek}
+\setmainfont{Linux Libertine O}[Ligatures=TeX]
+\newfontfamily\arabicfont{Amiri}[Script=Arabic]
+\newfontfamily\greekfont{FreeSerif}[Script=Greek]
+\newfontfamily\NallinoSigns{NallinoSigns.otf}[Path=../../S06/signs/fonts/]
+\newcommand{\AbjadZero}{{\NallinoSigns\symbol{"E000}}}
+\newcommand{\AbjadOver}[1]{\leavevmode\vbox{\hrule height .45pt\kern1.2pt\hbox{#1}}}
+\newcommand{\Name}[1]{{\addfontfeatures{LetterSpace=12}#1}}
+\pagestyle{empty}\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{document}
+\clearpage\noindent\makebox[\textwidth]{\hfill{\scriptsize 巴塔尼天文著作}\hfill\llap{7}}
+\par\vspace{-1mm}\noindent\rule{\textwidth}{.4pt}\par\vspace{1mm}
+\begin{center}{\small f. 157,v.}\end{center}\vspace{-3mm}
+\begin{center}\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.02}
+\begin{tabular}{|>{\centering\arraybackslash}p{33mm}|>{\centering\arraybackslash}p{7.5mm}||>{\centering\arraybackslash}p{7mm}|>{\centering\arraybackslash}p{7.5mm}||>{\centering\arraybackslash}p{13mm}||>{\centering\arraybackslash}p{33mm}|>{\centering\arraybackslash}p{7.5mm}||>{\centering\arraybackslash}p{7mm}|>{\centering\arraybackslash}p{7.5mm}|>{\centering\arraybackslash}p{7.5mm}|}\hline\hline
+\multicolumn{10}{||c||}{\parbox{150mm}{\centering\vspace{1mm}{\large \textarabic{جدول استخراج اوائل سني العرب وشهورهم بعلامات مختلفة ومعنى واحد}}\\\textbf{求阿拉伯各年与各月开始的表，}\\\textbf{所用标数不同，〔但〕所表示的是同一件事。}\vspace{1mm}}} \\ \hline
+\multicolumn{2}{c||}{\small\begin{tabular}{@{}c@{}}\textarabic{المجموعة}\\集年〔自纪元起〕\end{tabular}} & \multicolumn{2}{c||}{\small\begin{tabular}{@{}c@{}}\textarabic{المبسوطة}\\散年\end{tabular}} &  & \multicolumn{2}{c||}{\small\begin{tabular}{@{}c@{}}\textarabic{المجموعة}\\集年〔自纪元起〕\end{tabular}} & \multicolumn{3}{c|}{\small\begin{tabular}{@{}c@{}}\textarabic{المبسوطة}\\散年\end{tabular}} \\ \cline{1-4}\cline{6-10}
+\small\begin{tabular}{@{}c@{}}\textarabic{عدد السنين}\\年数\end{tabular} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{العلامات}\\标数\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{عدد السنين}\\年数\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{العلامات}\\标数\end{tabular}} &  & \small\begin{tabular}{@{}c@{}}\textarabic{عدد السنين}\\年数\end{tabular} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{العلامات}\\标数\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{عدد السنين}\\年数\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{العلامات}\\标数\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{الكبائس}\\闰年\end{tabular}} \\ \hline\hline
+30 & 5 & 1 & 5 &  & 30 & 5 & 1 & 7 &  \\
+60 & 3 & 2 & 2 &  & 60 & 3 & 2 & 4 & B \\
+90 & 1 & 3 & 7 &  & 90 & 1 & 3 & 2 &  \\
+120 & 6 & 4 & 4 &  & 120 & 6 & 4 & 6 &  \\
+150 & 4 & 5 & 1 &  & 150 & 4 & 5 & 3 & B \\
+180 & 2 & 6 & 6 &  & 180 & 2 & 6 & 1 &  \\
+210 & 7 & 7 & 3 &  & 210 & 7 & 7 & 5 & B \\ \cline{1-2}\cline{6-7}
+ &  & 8 & 1 &  &  &  & 8 & 3 &  \\
+\multicolumn{2}{c||}{} & 9 & 5 &  & \multicolumn{2}{c||}{} & 9 & 7 &  \\
+\multicolumn{2}{c||}{} & 10 & 2 &  & \multicolumn{2}{c||}{} & 10 & 4 & B \\
+\multicolumn{2}{c||}{\small\begin{tabular}{@{}c@{}}\textarabic{الشهور العربية}\\阿拉伯各月\end{tabular}} & 11 & 7 &  & \multicolumn{2}{c||}{\small\begin{tabular}{@{}c@{}}\textarabic{الشهور العربية}\\阿拉伯各月\end{tabular}} & 11 & 2 &  \\
+\multicolumn{2}{c||}{} & 12 & 4 &  & \multicolumn{2}{c||}{} & 12 & 6 &  \\
+\multicolumn{2}{c||}{} & 13 & 1 &  & \multicolumn{2}{c||}{} & 13 & 3 & B \\ \cline{1-2}\cline{6-7}
+ &  & 14 & 6 &  &  &  & 14 & 1 &  \\
+ &  & 15 & 3 &  &  &  & 15 & 5 &  \\
+\small\begin{tabular}{@{}c@{}}\textarabic{اسماء الشهور}\\各月的名称\end{tabular} & \multirow{-3}{*}{\rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{علاماتها}\\各月的标数\end{tabular}}} & 16 & 7 &  & \small\begin{tabular}{@{}c@{}}\textarabic{اسماء الشهور}\\各月的名称\end{tabular} & \multirow{-3}{*}{\rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{علاماتها}\\各月的标数\end{tabular}}} & 16 & 2 & B \\
+ &  & 17 & 5 &  &  &  & 17 & 7 &  \\
+ &  & 18 & 2 & \multirow{-9}{*}{\rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{عدد ايام الشهور}\\该月的日数\end{tabular}}} &  &  & 18 & 4 & B \\ \cline{1-2}\cline{6-7}
+\raggedright 穆哈兰姆月 & 0 & 19 & 7 & 30 & \raggedright 穆哈兰姆月 & 5 & 19 & 2 &  \\
+\raggedright 色法尔月 & 2 & 20 & 4 & 29 & \raggedright 色法尔月 & 7 & 20 & 6 &  \\
+\raggedright 赖比尔·敖外鲁月 & 3 & 21 & 1 & 30 & \raggedright 赖比尔·敖外鲁月 & 1 & 21 & 3 & B \\
+\raggedright 赖比尔·阿赫勒月 & 5 & 22 & 6 & 29 & \raggedright 赖比尔·阿赫勒月 & 3 & 22 & 1 &  \\
+\raggedright 主马达·敖外鲁月 & 6 & 23 & 3 & 30 & \raggedright 主马达·敖外鲁月 & 4 & 23 & 5 &  \\
+\raggedright 主马达·阿赫勒月 & 1 & 24 & 7 & 29 & \raggedright 主马达·阿赫勒月 & 6 & 24 & 2 & B \\
+\raggedright 赖哲卜月 & 2 & 25 & 5 & 30 & \raggedright 赖哲卜月 & 7 & 25 & 7 &  \\
+\raggedright 舍尔邦月 & 4 & 26 & 2 & 29 & \raggedright 舍尔邦月 & 2 & 26 & 4 & B \\
+\raggedright 赖买丹月 & 5 & 27 & 7 & 30 & \raggedright 赖买丹月 & 3 & 27 & 2 &  \\
+\raggedright 闪瓦鲁月 & 0 & 28 & 4 & 29 & \raggedright 闪瓦鲁月 & 5 & 28 & 6 &  \\
+\raggedright 都尔喀尔德月 & 1 & 29 & 1 & 30 & \raggedright 都尔喀尔德月 & 6 & 29 & 3 & B \\
+\raggedright 都尔黑哲月 & 3 & 30 & 6 & 29 & \raggedright 都尔黑哲月 & 1 & 30 & 1 &  \\
+\hline\hline\end{tabular}\end{center}
+\clearpage\noindent\makebox[\textwidth]{\rlap{8}\hfill{\scriptsize C. A. 纳利诺}\hfill}
+\par\vspace{-1mm}\noindent\rule{\textwidth}{.4pt}\par\vspace{1mm}
+\begin{center}{\small f. 158,r.}\end{center}\vspace{-3mm}
+\begin{center}\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{|>{\centering\arraybackslash}p{13mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}||>{\centering\arraybackslash}p{11mm}||>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|>{\centering\arraybackslash}p{11mm}|}\hline\hline
+\multicolumn{14}{||c||}{\parbox{150mm}{\centering\vspace{1mm}{\large \textarabic{علامات شهور الروم بتاريخ ذي القرنين المقسوم على كح كح بزيادة سنة}}\\\textbf{罗马各月的标数，按左勒盖尔奈英纪年，}\\\textbf{其年数要加上一年，并逐次减去28。}\vspace{1mm}}} \\ \hline
+\rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{سنو الروم المبسوطة}\\罗马散年\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{ستنبر}\\九月\\艾鲁勒月\\30日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{اكتوبر}\\十月\\前提什林月\\31日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{نونبر}\\十一月\\后提什林月\\30日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{دجنبر}\\十二月\\前卡农月\\31日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{ينير}\\一月\\后卡农月\\30日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{فبرير}\\二月\\舒巴特月\\28日\end{tabular}} & \rotatebox{90}{\scriptsize\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{سطور الكبائس}\\闰年\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{مارس}\\三月\\阿达尔月\\31日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{ابريل}\\四月\\尼散月\\30日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{مايه}\\五月\\艾亚尔月\\31日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{يونيه}\\六月\\哈齐兰月\\30日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{يليه}\\七月\\塔穆兹月\\31日\end{tabular}} & \rotatebox{90}{\tiny\begin{tabular}{@{\hspace{0.7mm}}c@{\hspace{0.7mm}}}\textarabic{اغشت}\\八月\\阿布月\\31日\end{tabular}} \\ \hline\hline
+1 & 6 & 1 & 4 & 6 & 2 & 5 & 15 & 5 & 1 & 3 & 6 & 1 & 4 \\
+2 & 7 & 2 & 5 & 7 & 3 & 6 & 30 & 6 & 2 & 4 & 7 & 2 & 5 \\
+3 & 1 & 3 & 6 & 1 & 4 & 7 & 45 & 7 & 3 & 5 & 1 & 3 & 6 \\
+4 & 2 & 4 & 7 & 2 & 5 & 1 & B & 2 & 5 & 7 & 3 & 5 & 1 \\
+5 & 4 & 6 & 2 & 4 & 7 & 3 & 15 & 3 & 6 & 1 & 4 & 6 & 2 \\
+6 & 5 & 7 & 3 & 5 & 1 & 4 & 30 & 4 & 7 & 2 & 5 & 7 & 3 \\
+7 & 6 & 1 & 4 & 6 & 2 & 5 & 45 & 5 & 1 & 3 & 6 & 1 & 4 \\
+8 & 7 & 2 & 5 & 7 & 3 & 6 & B & 7 & 3 & 5 & 1 & 3 & 6 \\
+9 & 2 & 4 & 7 & 2 & 5 & 1 & 15 & 1 & 4 & 6 & 2 & 4 & 7 \\
+10 & 3 & 5 & 1 & 3 & 6 & 2 & 30 & 2 & 5 & 7 & 3 & 5 & 1 \\
+11 & 4 & 6 & 2 & 4 & 7 & 3 & 45 & 3 & 6 & 1 & 4 & 6 & 2 \\
+12 & 5 & 7 & 3 & 5 & 1 & 4 & B & 5 & 1 & 3 & 6 & 1 & 4 \\
+13 & 7 & 2 & 5 & 7 & 3 & 6 & 15 & 6 & 2 & 4 & 7 & 2 & 5 \\
+14 & 1 & 3 & 6 & 1 & 4 & 7 & 30 & 7 & 3 & 5 & 1 & 3 & 6 \\
+15 & 2 & 4 & 7 & 2 & 5 & 1 & 45 & 1 & 4 & 6 & 2 & 4 & 7 \\
+16 & 3 & 5 & 1 & 3 & 6 & 2 & B & 3 & 6 & 1 & 4 & 6 & 2 \\
+17 & 5 & 7 & 3 & 5 & 1 & 4 & 15 & 4 & 7 & 2 & 5 & 7 & 3 \\
+18 & 6 & 1 & 4 & 6 & 2 & 5 & 30 & 5 & 1 & 3 & 6 & 1 & 4 \\
+19 & 7 & 2 & 5 & 7 & 3 & 6 & 45 & 6 & 2 & 4 & 7 & 2 & 5 \\
+20 & 1 & 3 & 6 & 1 & 4 & 7 & B & 1 & 4 & 6 & 2 & 4 & 7 \\
+21 & 3 & 5 & 1 & 3 & 6 & 2 & 15 & 2 & 5 & 7 & 3 & 5 & 1 \\
+22 & 4 & 6 & 2 & 4 & 7 & 3 & 30 & 3 & 6 & 1 & 4 & 6 & 2 \\
+23 & 5 & 7 & 3 & 5 & 1 & 4 & 45 & 4 & 7 & 2 & 5 & 7 & 3 \\
+24 & 6 & 1 & 4 & 6 & 2 & 5 & B & 6 & 2 & 4 & 7 & 2 & 5 \\
+25 & 1 & 3 & 6 & 1 & 4 & 7 & 15 & 7 & 3 & 5 & 1 & 3 & 6 \\
+26 & 2 & 4 & 7 & 2 & 5 & 1 & 30 & 1 & 4 & 6 & 2 & 4 & 7 \\
+27 & 3 & 5 & 1 & 3 & 6 & 2 & 45 & 2 & 5 & 7 & 3 & 5 & 1 \\
+28 & 4 & 6 & 2 & 4 & 7 & 3 & B & 4 & 7 & 2 & 5 & 7 & 3 \\
+\hline\hline\end{tabular}\end{center}
+\end{document}

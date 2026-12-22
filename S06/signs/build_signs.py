@@ -79,7 +79,7 @@ HEADS = [
     {"page": "7", "item": "month days", "ar": "عدد ايام الشهور", "la": "Numerus dierum mensis."},
     {"page": "8", "item": "running head", "ar": "", "la": "C. A. NALLINO"},
     {"page": "8", "item": "folio", "ar": "", "la": "f. 158,r."},
-    {"page": "8", "item": "title", "ar": "علامات شهور الروم بتاريخ ذي القرنين المقسوم على كح بزيادة سنة",
+    {"page": "8", "item": "title", "ar": "علامات شهور الروم بتاريخ ذي القرنين المقسوم على كح كح بزيادة سنة",
      "la": "Signa mensium Romanorum secundum aeram Dhū ’l-qarnayn, / quae est per 28 dividenda et uno anno augenda."},
     {"page": "8", "item": "years", "ar": "سنو الروم المبسوطة", "la": "Singuli Romanorum anni."},
     {"page": "8", "item": "bissextile", "ar": "سطور الكبائس", "la": "Anni Bisextiles."},

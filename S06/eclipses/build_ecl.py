@@ -150,7 +150,7 @@ pages = [
                  "[immersionis] et [fine] emersionis.",
      "heads": "عدد اصابع الكسوف من قطري النيرين‖Digiti diametrorum Solis et Lunae qui eclipsantur.|قدر ما ينكسف من دائرة الشمس "
               "بالمقدار / الذي به يكون تكسير دائرتها اثنتي عشرة اصبعا‖Quantitas disci solaris quae eclipsatur, cum sit / area "
-              "disci in duodecim digitos divisa.|قدر ما ينكسف من دائرة القمر بالمقدار / الذي به يكون تكسير دائرته اثني عشر جزءا‖"
+              "disci in duodecim digitos divisa.|قدر ما ينكسف من دائرة القمر بالمقدار / الذي به يكون تكسير دائرته اثني عشر جزءًا‖"
               "Quantitas disci lunaris quae eclipsatur, cum sit / area disci in duodecim partes divisa.",
      "footer_ar": "", "footer_la": ""},
     {"pdf": 538, "ppage": "89", "fol": "", "table": "inclinations", "title_ar": "", "title_la": "",

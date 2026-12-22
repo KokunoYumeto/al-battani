@@ -70,7 +70,7 @@ with open(os.path.join(OUT, "syz_p2.tsv"), "w", encoding="utf-8", newline="") as
     w = csv.DictWriter(f, fieldnames=fields, delimiter="\t", lineterminator="\n")
     w.writeheader(); w.writerows(rows)
 
-LUM = "وسطيِ النيّرين‖Amborum luminarium / motus medii."
+LUM = "وسطي النيّرين‖Amborum luminarium / motus medii."
 pages = [
     {"pdf": 478, "ppage": "29", "fol": "f. 170,v.", "table": "conj",
      "title_ar": "جدول اجتماعات الشمس والقمر الوسطى في السنين المصرية المجموعة",
@@ -91,7 +91,7 @@ pages = [
      "title_ar": "", "title_la": "",
      "subtitle_ar": "جدول الاجتماعات والمقابلات في الشهور القبطية",
      "subtitle_la": "Tabula coniunctionum et oppositionum in mensibus Coptorum.",
-     "heads": "عدد الشهور‖Numerus mensium.|الايام القمرية‖Dies lunares.|وسطيِ النيّرين‖Amborum lumina- / rium motus medii.|"
+     "heads": "عدد الشهور‖Numerus mensium.|الايام القمرية‖Dies lunares.|وسطي النيّرين‖Amborum lumina- / rium motus medii.|"
               "حاصة القمر‖Anomalia Lunae.|حركة العرض‖Lunae motus / latitudinis.", "units": "d ′ ″"},
     {"pdf": 480, "ppage": "31", "fol": "", "table": "intervals",
      "title_ar": "", "title_la": "", "subtitle_ar": "", "subtitle_la": "",

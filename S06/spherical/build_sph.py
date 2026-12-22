@@ -183,7 +183,7 @@ pages += [
                  "poli, et altitudo poli per incrementum diei lon- / gissimi, si Deus vult.",
      "heads": "|".join(["ارتفاع القطب‖Altitudo poli.", "نصف زيادة النهار / الاطول‖Dimidium incremen- / tum diei longissimi."] * 3)},
     {"pdf": 509, "ppage": "60", "fol": "f. 179,r.", "table": "shadows",
-     "title_ar": "جدول لمعرفة الظل من قبل الارتفاع بالمقدار الذي تكون به اجزاء المقياس يب جزء ومعرفة الارتفاع / "
+     "title_ar": "جدول لمعرفة الظل من قبل الارتفاع بالمقدار الذي تكون به اجزاء المقياس يب جزءً ومعرفة الارتفاع / "
                  "من قبل هذا الظل المبسوط وبهذه الجداول وعرف احدهما من قبل الآخر",
      "title_la": "Tabula qua cognoscitur umbra per altitudinem poli iuxta rationem qua gno- / mon in 12 partes dividitur, et "
                  "altitudo poli per hanc umbram extensam. / His tabulis altera ex altera deprehenditur.",
@@ -231,7 +231,7 @@ AR_SIGN = {"Capricornus": "الجدي", "Aquarius": "الدلو", "Pisces": "ا�
            "Scorpio": "العقرب", "Sagittarius": "القوس"}
 TITLE_AR = "من جداول مطالع البروج في الفلك المستقيم وتعديل الايام بلياليها"
 EQH = "‖Aequatio / nychthemerōn."
-for pdf, fol, tar, tla in ((510, "f. 179,v.", "ابتداء جداول مطالع البروج في الفلك المستقيم وتعَديل الايام بلياليها",
+for pdf, fol, tar, tla in ((510, "f. 179,v.", "ابتداء جداول مطالع البروج في الفلك المستقيم وتعديل الايام بلياليها",
                             "Initium tabularum ascensionum signorum in sphaera recta et aequationis / nychthemerōn."),
                            (511, "f. 180,r.", TITLE_AR, "Ex tabulis ascensionum signorum in sphaera recta et aequationis / nychthemerōn."),
                            (512, "f. 180,v.", TITLE_AR, "Ex tabulis ascensionum signorum in sphaera recta, et aequationis / nychthemerōn."),

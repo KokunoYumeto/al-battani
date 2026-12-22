@@ -161,6 +161,13 @@ def load_heads():
     return heads
 
 
+def roomy(t):
+    """the readers of S06 set the text of the heads flush against the rules; here it keeps a little distance"""
+    t = re.sub(r"(\\parbox\[c\]\{[^{}]*\}\{\\centering\\(?:scriptsize|footnotesize|small|tiny)) ?", r"\1\\vspace*{0.7mm}", t)
+    return re.sub(r"(\\rotatebox\{90\}\{\\(?:scriptsize|tiny)\\begin\{tabular\})\{@\{\}c@\{\}\}",
+                  r"\1{@{\\hspace{0.7mm}}c@{\\hspace{0.7mm}}}", t)
+
+
 def english(fam, tex, heads, used, missing):
     spans = runs(tex)
     out, last = [], 0
@@ -176,7 +183,7 @@ def english(fam, tex, heads, used, missing):
     t = "".join(out)
     t = t.replace(r"\setmainlanguage{latin}", r"\setmainlanguage{english}")
     t = t.replace("Path=./fonts/", f"Path=../../S06/{fam}/fonts/")
-    return t
+    return roomy(t)
 
 
 HEAD = re.compile(r"\\noindent\\makebox\[\\textwidth\]\{(?:\\rlap\{(\d+)\}\\hfill|\\hfill\{\\scriptsize [^{}]*\}\\hfill"
@@ -223,7 +230,9 @@ catalogue and the tables of the stars for the year 1211) are translated from the
 the spurious tables of pp. 297--307 are in English with Nallino's notes on them. This volume gives the other tables of
 Part II as the transcription of this repository reproduces them (S06), with English in place of Nallino's Latin. The
 numbers, the Arabic, the folio marks of the codex and Nallino's page numbers stand as printed; his square brackets
-mark what he supplies. The terms are those of the English \textit{Zīj} and its glossary.
+mark what he supplies. In the heading of the table of shadows (p. 60) his Latin has the ``altitude of the pole'' in two
+places where the Arabic has only the ``altitude'': the numbers are those of the altitude of the sun, and the English
+follows the Arabic. The terms are those of the English \textit{Zīj} and its glossary.
 
 \vspace{4mm}
 \begin{tabular}{@{}p{110mm}@{\hspace{4mm}}l@{}}

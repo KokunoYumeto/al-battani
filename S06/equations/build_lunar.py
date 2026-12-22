@@ -68,10 +68,10 @@ with open(os.path.join(OUT, "equations_p2.tsv"), "w", encoding="utf-8", newline=
 TA = "جداول تعديل الشمس وتعديل القمر المجموع الكلي بحصص البعدين وعرضه"
 TL = "tabularum aequationis Solis, aequationis Lunae (cui semper adiectae / portiones ambarum longinquitatum){} et latitudinis Lunae."
 pages = [{"pdf": 527, "ppage": "78", "fol": "f. 189,v.", "title_ar": "ابتداء " + TA, "title_la": "Initium " + TL.format(",")},
-         {"pdf": 528, "ppage": "79", "fol": "f. 190,r.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[8:]},
-         {"pdf": 529, "ppage": "80", "fol": "f. 190,v.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[8:]},
-         {"pdf": 530, "ppage": "81", "fol": "f. 191,r.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format(",")[8:]},
-         {"pdf": 531, "ppage": "82", "fol": "f. 191,v.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[8:]},
+         {"pdf": 528, "ppage": "79", "fol": "f. 190,r.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[9:]},
+         {"pdf": 529, "ppage": "80", "fol": "f. 190,v.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[9:]},
+         {"pdf": 530, "ppage": "81", "fol": "f. 191,r.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format(",")[9:]},
+         {"pdf": 531, "ppage": "82", "fol": "f. 191,v.", "title_ar": "من " + TA, "title_la": "Ex tabulis" + TL.format("")[9:]},
          {"pdf": 532, "ppage": "83", "fol": "f. 192,r.", "title_ar": "تمام " + TA, "title_la": "Finis " + TL.format("")}]
 AR_HEADS = "سطور العدد‖Columnae / numerorum.|مستوي‖Ordo / rectus.|منكوس‖Ordo / inversus.|تعديل الشمس‖Aequatio Solis.|" \
            "تعديل القمر المفرد‖Aequatio / simplex Lunae.|تعديل الحاصة‖Aequatio / anomaliae.|حصص البعد‖Portiones / longinquit.|" \
