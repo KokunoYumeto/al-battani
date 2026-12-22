@@ -22,8 +22,8 @@ source range	AB03 Escorial ar. 969, ff. 20r-80v	converted from PAL	canonical art
 source range	AB04 -	source-unacquired; attribution questioned; nothing produced	canonical artifact - (-)	S16/integration/canonical_versions.tsv
 source range	AB05 within AB01: Zij ch. 54	mapped; not duplicated	canonical artifact the AB01 artifacts above (-)	S16/integration/canonical_versions.tsv
 source range	AB06 within AB01: Zij ch. 55	mapped; not duplicated	canonical artifact the AB01 artifacts above (-)	S16/integration/canonical_versions.tsv
-volume	AB01_Latin_Nallino_edition.pdf	assembled; built twice, byte-identical	874 pages, 697 bookmarks, sha256 488c1a35b10be3ab657942d7b29d095b2ea6fb86bf675e04256e558e5ef56cb6, sources at commit d639047	S16/assembly/volumes.tsv; S16/assembly/assembly_receipt.tsv
-volume	AB01_Arabic_edition.pdf	assembled; built twice, byte-identical	290 pages, 244 bookmarks, sha256 bcdd21ba647ba2b2f8c36d8b251540a6525514b3e0ebff2acacc716fbdcd7641, sources at commit d639047	S16/assembly/volumes.tsv; S16/assembly/assembly_receipt.tsv
+volume	AB01_Latin_Nallino_edition.pdf	assembled; built twice, byte-identical	874 pages, 697 bookmarks, sha256 4d43b4a632d7b3de7c9cb152bea42dd5fdb7c5fdd69aa88083be9fe5f67d2a1a, sources at commit 6ff0a4f	S16/assembly/volumes.tsv; S16/assembly/assembly_receipt.tsv
+volume	AB01_Arabic_edition.pdf	assembled; built twice, byte-identical	290 pages, 244 bookmarks, sha256 8817c315dc17d51001a6845736aa42a6b6176b4c49ffa340bd28b0625796006e, sources at commit 6ff0a4f	S16/assembly/volumes.tsv; S16/assembly/assembly_receipt.tsv
 volume	target-language editions	none	no monolingual target-language edition of AB01-AB03 exists at this checkpoint; the translation loop of S01/controls/09 has not started	S16/receipts/gaps.tsv
 integration check	AB01 coverage	PASS	1162 master pages: 1131 edited, 31 disposed, 0 gaps, 0 overlaps	S16/integration/integration_receipt.json
 integration check	second transcriptions agree	PASS	12 pages compared (tables number by number, the half-title and the figure word by word), 3,051 items; every canonical item found in S07's transcription; S07's further items are footnote marks and the note that shares p. 220; 4 readings corrected after the comparison (repairs.tsv)	S16/integration/integration_receipt.json
@@ -39,7 +39,7 @@ integration check	ledgers indexed	PASS	59 ledger groups in 14 sessions	S16/integ
 integration check	no open correction	PASS	26 ledgers; 0 open	S16/integration/integration_receipt.json
 integration check	formulas, figures, tables indexed	PASS	32 rows; 1 unresolved readings stay open in S01/S02, with their exact source images kept	S16/integration/integration_receipt.json
 integration check	canonical version named for every range	PASS	17 ranges	S16/integration/integration_receipt.json
-integration check	canonical receipt	PASS	3,931 tracked files of 14 sessions hashed	S16/integration/integration_receipt.json
+integration check	canonical receipt	PASS	3,932 tracked files of 14 sessions hashed	S16/integration/integration_receipt.json
 audit check	source SRC01 identity	PASS	nallino_pars123.pdf: sha256 544c16b6355c9b74…, 1162 pages; gate 544c16b6355c9b74…, 1162 pages	S16/audit/audit_report.json
 audit check	source SRC02 identity	PASS	pars3_uoft.pdf: sha256 f60d9c2d3a0faa6d…, 292 pages; gate f60d9c2d3a0faa6d…, 292 pages	S16/audit/audit_report.json
 audit check	source SRC06 identity	PASS	kennedy.pdf: sha256 3bc5b525639261cc…, 136 pages; gate 3bc5b525639261cc…, 136 pages	S16/audit/audit_report.json
