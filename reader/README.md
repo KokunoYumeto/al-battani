@@ -16,7 +16,7 @@ The transcriptions and translations are AI-made; the page on the edition at the 
 
 ## The LaTeX
 
-[tex/](tex/) sets the book with one run of pdfLaTeX on `main.tex`. No font files are needed beyond a normal TeX distribution: the shapes of the Arabic, Chinese, Syriac, Hebrew, Coptic and Ethiopic letters are written into the source (from Amiri and Noto, SIL Open Font License), while the text itself is ordinary Unicode that can be searched and copied. After a change of the text, take the line `\usepackage{onepass}` out of `main.tex` and run pdfLaTeX until the references settle.
+[tex/](tex/) sets the book with one run of pdfLaTeX on `main.tex`. No font files are needed beyond a normal TeX distribution: the shapes of the Arabic, Chinese, Syriac, Hebrew, Coptic and Ethiopic letters are written into the source (from Amiri and Noto; this font data, in the files `*-glyphs.tex`, remains under the SIL Open Font License 1.1, whose text stands at the head of each of them), while the text itself is ordinary Unicode that can be searched and copied. After a change of the text, take the line `\usepackage{onepass}` out of `main.tex` and run pdfLaTeX until the references settle.
 
 To translate the book into another language, start from `zij-en.tex`, with `zij-ar.tex` and `zij-la.tex` beside it, and then take `zijtab-en.tex`, `tab-en.tex` and the files of Nallino's writings (`pre-la`, `com-la`, `not-la` and so on, with their English). Build a glossary with references in the target language. Leave the commands `\Ar`, `\Nal`, `\PrNote` and `\Go` and all formulas where they stand, because they carry the pages and the links, and compare each paragraph with the original.
 
@@ -30,4 +30,4 @@ python build.py ar,en,zh,la --front --passes=3     # writes out/ and sets the bo
 python freeze.py                                   # writes ../tex with the page numbers frozen
 ```
 
-`style.tex`, `preamble.tex`, `glyphsource.sty` and `back.tex` in [tex/](tex/) are written by hand; `build.py` takes them from there.
+The typefaces in [scripts/fonts/](scripts/fonts/) are under the SIL Open Font License 1.1 as well ([OFL.txt](scripts/OFL.txt)); the copyright notice of each stands in the font file. `style.tex`, `preamble.tex`, `glyphsource.sty` and `back.tex` in [tex/](tex/) are written by hand; `build.py` takes them from there.

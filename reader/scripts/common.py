@@ -9,6 +9,9 @@ def font(name):
     p = subprocess.run(["kpsewhich", name], capture_output=True, text=True).stdout.strip()
     if not p: raise SystemExit("font not found by kpsewhich: " + name)
     return p
+def ofl():
+    import ofl_header
+    return ofl_header
 AR = "\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF"; GR = "\u0370-\u03FF\u1F00-\u1FFF"; HE = "\u0590-\u05FF"; SY = "\u0700-\u074F"; CO = "\u2C80-\u2CFF"; ET = "\u1200-\u137F"
 # ---- characters that pdfLaTeX's fonts build from parts (or lack): Unicode -> drawing
 MAC = {c: r"\=" + (r"\i" if c == "ī" else b) for c, b in zip("āīūōēĀĪŪŌĒ", "aiuoeAIUOE")}

@@ -49,6 +49,7 @@ def make():
         sys.argv = ["x", "SC", CJK, str(c.UP / "zh-glyphs.tex"), "-"] + [str(t) for t in texts if t.stem.endswith("-zh") or t.stem in ("cover", "contents", "back")] + [str(BUILD / "zhmain.txt")]; d["main"]()
         z = (c.UP / "zh-glyphs.tex").read_text(encoding="utf-8")
         z = re.sub(r"\\GC\{(201C|201D|2014|2026|00B7)\}", r"\\GW{\1}", z); (c.UP / "zh-glyphs.tex").write_bytes(z.encode()); forms.append(r"\input{zh-glyphs}")
+    for f in sorted(c.UP.glob("*-glyphs.tex")): c.ofl().put(f)                 # the licence of the font data stands in each file that holds it
     (c.UP / "forms.tex").write_bytes(("\n".join(forms) + "\n").encode())
     (c.UP / "main.tex").write_bytes((r"""%% al-Battani, al-Zij al-Sabi'. Compile with pdfLaTeX until the references settle.
 \pdfminorversion=7
