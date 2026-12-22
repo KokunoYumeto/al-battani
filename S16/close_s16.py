@@ -150,24 +150,17 @@ GAPS = [  # id, scope, gap, exact boundary, in its place, record
      "master PDF 1-862 (Parts I and II): the source gate has a second copy for Part III only",
      "every reading of Parts I and II rests on SRC01; Part III readings were checked in both copies where the "
      "sessions say so", "S01/controls/03_SOURCE_WITNESS_GATE.tsv (SRC01, SRC02)"),
-    ("G04", "AB01", "unresolved readings (S01)",
-     "11 entries of S01/ledgers/unresolved_readings.tsv (master PDF 1-89): 10 with the status "
-     "DISPOSED_IMAGE_FALLBACK, whose character interpretation is not settled, and 1 DOCUMENTED_SOURCE_LOSS (the "
-     "frontispiece's edges, truncated in the scan)", "the exact source images are kept in the edition",
-     "S01/ledgers/unresolved_readings.tsv"),
-    ("G05", "AB01", "an unresolved reading and an uncertified check (S02 v009)",
-     "2 entries of S02/candidate_v009_print001-053/ledgers/unresolved_readings.tsv: S02-v009-U001, a damaged "
-     "character at AB01-PDF0140-body-L001 kept as an exact crop; S02-v009-VISUAL, the final visual check of "
-     "pp. 44-53 (master PDF 133-142) is not certified by that package",
-     "the reading stands as transcribed, with the crop; outside the package, Claude read every line of pp. 44-48 "
-     "(S02/candidate_print044-048/S02_P044_048_CHECK.md) and of pp. 49-53 (S02/candidate_v009_print001-053/"
-     "INDEPENDENT_CHECK_v009.md) against the scan on 2026-09-26; the readings those checks corrected are in the "
-     "edition",
-     "S02/candidate_v009_print001-053/ledgers/unresolved_readings.tsv"),
-    ("G06", "AB01", "S01's philological reading audit not performed",
-     "master PDF 1-89 (S01 v003): S01's status is «SOURCE_REVISED_CANDIDATE; INDEPENDENT_COLD_SOURCE_AUDIT_"
-     "OUTSTANDING»", "S01's own technical audit (47 checks) replayed on the complete package: 47 pass",
-     "S01/receipts/cumulative_checkpoint.json; S16/audit/s01_technical_audit_replay.json"),
+    ("G04", "AB01", "a loss of the scan (S01)",
+     "1 entry of S01/ledgers/unresolved_readings.tsv: the edges of the frontispiece (master PDF 2), truncated in the "
+     "scan", "the surviving picture is kept; the ten readings of S01 and the one of S02 that had been kept as pictures "
+     "were read on the enlarged scan on 22 December 2026 and entered (G05 of the earlier list is closed)",
+     "S01/ledgers/unresolved_readings.tsv; S01/ledgers/scan_corrections_20261222.tsv; "
+     "S02/candidate_v009_print001-053/ledgers/scan_corrections_20261222.tsv"),
+    ("G06", "AB01", "no reading of S01 by a second agent or a person",
+     "master PDF 1-89 (S01 v003)", "on 22 December 2026 the text of S01 was compared line by line with two OCR texts of "
+     "the scan, every place where both read otherwise and every word in Arabic, Greek and Syriac letters was looked at "
+     "on the enlarged scan, and 119 corrections were entered (Claude Opus 5.6 at effort max)",
+     "S01/ledgers/scan_corrections_20261222.tsv"),
     ("G07", "AB02", "the manuscript not consulted",
      "Ankara, Ismail Saib 199/2, ff. 27v-42v (the unique manuscript)",
      "the Arabic edition by G. Saliba in Suhayl 9 (SRC06), transcribed from the article's page images",
@@ -177,11 +170,10 @@ GAPS = [  # id, scope, gap, exact boundary, in its place, record
      "PAL's transcription (SRC07, commit 762614d9), converted and checked against PAL's files (0 differences); "
      "the Berlin folio correspondences as PAL records them",
      "S14/commentarius/checkpoint.json; S01/controls/07_PRIOR_OUTPUT_CONTINUITY_AND_GAPS.tsv (GAP03)"),
-    ("G09", "AB01-AB03", "no target-language edition",
-     "no monolingual translation of AB01, AB02 or AB03; the translation and source-check loop of "
-     "S01/controls/09_MULTILINGUAL_QA_FEEDBACK_LOOP.txt has not started",
-     "the canonical checkpoint a translation starts from is named in S16/checkpoint.json",
-     "S16/checkpoint.json"),
+    ("G09", "AB02-AB03", "no translation of the astrological history and of the commentary on the Tetrabiblos",
+     "AB02 (S15) and AB03 (S14)", "AB01 is translated into English in EN/: the 57 chapters from the Arabic with "
+     "Nallino's Latin as the check, and Nallino's own Latin and the tables from the Latin",
+     "EN/README.md"),
     ("G10", "AB01-AB06", "the cold audit is not independent of the producer",
      "S16/audit/cold_audit.py is a separate read-only program, but it was written and run by the same AI "
      "(Claude Opus 5.5 at effort max) that produced and integrated the edition, in the same session; no separate agent and no person "

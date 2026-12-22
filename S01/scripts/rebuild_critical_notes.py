@@ -20,6 +20,7 @@ def text(s):
  out.append(esc(str(s)[pos:]));return ''.join(out)
 num_resolved=sum(x['status']=='RESOLVED_RETAINED' for x in notes)
 num_image=sum(x['status']=='DISPOSED_IMAGE_FALLBACK' for x in notes)
+num_settled=sum(x['status']=='SETTLED_ON_SCAN_20261222' for x in notes)
 num_text=sum(x['category']=='digital_transcription' for x in changes)
 num_fallback=sum(x['category']=='source_image_fallback' for x in changes)
 out=[r'''\documentclass[11pt]{article}
@@ -31,7 +32,7 @@ out=[r'''\documentclass[11pt]{article}
 \setmainfont{Linux Libertine O}
 \newfontfamily\arabicfont{Amiri}[Script=Arabic]
 \newfontfamily\greekfont{FreeSerif}[Script=Greek]
-\newfontfamily\syriacfont{Noto Sans Syriac}[Script=Syriac]
+\IfFontExistsTF{Noto Sans Syriac}{\newfontfamily\syriacfont{Noto Sans Syriac}[Script=Syriac]}{\newfontfamily\syriacfont{Segoe UI Historic}[Script=Syriac]}
 \usepackage{fancyhdr}
 \usepackage[unicode,hidelinks]{hyperref}
 \hypersetup{pdftitle={S01 v003 - Critical notes and source limitations},pdfauthor={Digital editorial apparatus; AI-assisted production}}
@@ -42,16 +43,16 @@ out=[r'''\documentclass[11pt]{article}
 \begin{document}
 \begin{center}{\Large Critical notes and source limitations}\par
 {\large Nallino, Part I: front matter and apparatus}\par
-S01 v003 — 25 September 2026\end{center}
+S01 v003 — 25 September 2026; readings settled on 22 December 2026\end{center}
 These notes belong to the digital production, not to Nallino's historical prose. The historical reader is a separate artifact. Intrinsic quotations in Nallino retain their original languages; no new parallel translation has been generated.
 
 The first-pass transcription covers the complete S01 range. This successor records a targeted reread of recovered proof material, not a new independently audited full transcription. Historical wording and errors remain distinguished from errors introduced by the digital transcription.
-''',text(f'The ledger contains {len(changes)} successor decisions: {num_text} digital text repairs and {num_fallback} new image-fallback substitutions. Of the {len(notes)} critical entries, {num_resolved} now retain source-supported character readings, {num_image} preserve unresolved character distinctions through exact source images, and one records truncation already present in the frontispiece. Image preservation does not settle the interpretation of an uncertain character.'),r'''
+''',text(f'The ledger contains {len(changes)} successor decisions: {num_text} digital text repairs and {num_fallback} new image-fallback substitutions. Of the {len(notes)} critical entries, {num_resolved} now retain source-supported character readings, {num_settled} were kept as pictures in v003 and were read on the enlarged scan on 22 December 2026, {num_image} preserve unresolved character distinctions through exact source images, and one records truncation already present in the frontispiece. Image preservation does not settle the interpretation of an uncertain character.'),r'''
 Source identifiers are physical pages of the pinned master, SRC01, not the reader's pagination. Every figure crop has a native-image rectangle and checksum. Nallino's own printed addenda are transcribed and routed, never silently applied to the earlier text.
 ''']
 for x in notes:
  n=int(x['source_anchor'].split('PDF')[1]);reader=2 if n==2 else n-9
- label={'RESOLVED_RETAINED':'source reading retained','DISPOSED_IMAGE_FALLBACK':'exact-image disposition; interpretation limited','DOCUMENTED_SOURCE_LOSS':'source loss documented'}.get(x['status'],x['status'].replace('_',' ').lower())
+ label={'RESOLVED_RETAINED':'source reading retained','DISPOSED_IMAGE_FALLBACK':'exact-image disposition; interpretation limited','DOCUMENTED_SOURCE_LOSS':'source loss documented','SETTLED_ON_SCAN_20261222':'read on the enlarged scan, 22 December 2026'}.get(x['status'],x['status'].replace('_',' ').lower())
  out += [r'\par\noindent\begin{minipage}{\linewidth}',r'\subsection*{'+esc(x['apparatus_id']+' — '+x['source_anchor'])+'}',r'\textit{'+esc(label+f'; reader p. {reader}')+'}',text(x['reason'])]
  oids=x.get('object_ids',[])
  if oids:
@@ -62,7 +63,8 @@ for x in notes:
     out.append(r'\includegraphics[height=6mm]{'+oid+r'.png}\hspace{4mm}')
   out.append(r'\par')
  else:out.append(r'\textbf{Reading.} '+text(x['diplomatic_reading'])+'.')
- if x['status']!='RESOLVED_RETAINED':out.append(r'\textbf{Interpretive limit.} '+text(x['bounded_alternatives'])+'.')
+ if x['status'].startswith('SETTLED'):out.append(r'\textbf{Reading.} '+text(x['diplomatic_reading'])+'.')
+ elif x['status']!='RESOLVED_RETAINED':out.append(r'\textbf{Interpretive limit.} '+text(x['bounded_alternatives'])+'.')
  out.append(r'\textbf{Location.} {\small\texttt{'+esc(x['line_id'])+r'}}. '+('Individual crop coordinates and object hashes are recorded in the figure ledger.' if oids else esc(x['coordinate_granularity'])+'.'))
  out.append(r'\end{minipage}\par\smallskip')
 out += [r'''\section*{Version history, preservation and audit status}

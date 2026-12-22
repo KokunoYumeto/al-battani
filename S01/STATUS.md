@@ -4,7 +4,7 @@
 
 The package contains the 80-page historical Nallino reader, separate four-page critical apparatus, editable TeX and page JSON, source evidence, 85 new recorded decisions, and preservation history. Physical dispositions cover PDF1–89; owned units are PDF2, PDF10, and PDF12–89.
 
-There are 71 text repairs and 14 new exact-image substitutions, affecting 79 source lines on 50 pages. All 3,996 line anchors remain stable. Three prior reading entries are confirmed and retained; ten preserve unresolved character interpretation through exact images; one documents source loss.
+There are 71 text repairs and 14 new exact-image substitutions, affecting 79 source lines on 50 pages. All 3,996 line anchors remain stable. Three prior reading entries are confirmed and retained; ten preserved unresolved character interpretation until 22 December 2026, when they were read on the enlarged scan (ledgers/scan_corrections_20261222.tsv) through exact images; one documents source loss.
 
 Both artifacts have two clean byte-identical builds. Consult `receipts/technical_audit_v003.json` for the actual read-only technical result. Technical verification is not independent philological verification.
 

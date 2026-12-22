@@ -332,7 +332,7 @@ def objects(checks):
                  "S01/ledgers/figure_provenance.tsv"))
     rows.append(("S01", "table", count_tsv("S01/ledgers/table_provenance.tsv"), "S01/ledgers/table_provenance.tsv"))
     rows.append(("S01", "unresolved reading (open)", count_tsv("S01/ledgers/unresolved_readings.tsv"),
-                 "S01/ledgers/unresolved_readings.tsv: character interpretations not settled; the exact source "
+                 "S01/ledgers/unresolved_readings.tsv: a loss at the edges of the frontispiece in the scan; the source "
                  "images are kept in the edition"))
     v9 = "S02/candidate_v009_print001-053/ledgers/"
     rows.append(("S02", "formula (pp. 1-53, v009: pp. 41-53 new; pp. 1-40 in v002's ledger)",
@@ -342,7 +342,7 @@ def objects(checks):
     rows.append(("S02", "figure or exact image object (pp. 41-53)", len(vis) if isinstance(vis, list) else
                  len(vis.get("objects", vis)), v9 + "new_visual_objects.json"))
     rows.append(("S02", "unresolved reading (open)", count_tsv(v9 + "unresolved_readings.tsv"),
-                 v9 + "unresolved_readings.tsv: one damaged character kept as an exact crop; one statement that the "
+                 v9 + "unresolved_readings.tsv: none since 22 December 2026; before that, one damaged character and one statement that the "
                  "final visual check of pp. 44-53 is not certified by that package"))
     for folder in ("S02/versio", "S03/versio", "S04/versio", "S05/versio", "S07/adnotationes", "S09/glossarium",
                    "S09/indices"):

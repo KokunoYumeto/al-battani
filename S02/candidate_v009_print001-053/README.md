@@ -27,7 +27,7 @@ This is not completion of S02. User scan verification is credited as such;
 restored line-anchored continuation pages are candidates, not newly certified
 philological readings. A successful technical build is not a visual reading audit.
 The current export does not assert that the newly generated render has received
-final visual inspection. One damaged glyph at PDF140l1 is preserved as an image;
+final visual inspection. One damaged glyph at PDF140l1 was preserved as an image until 22 December 2026;
 the hidden part is not guessed. Printed mathematical/reference discrepancies stay
 in the text and are documented separately.
 
@@ -46,3 +46,7 @@ it precedes the responsibility/status updates recorded by `finalize.py`.
 Continue at physical PDF143 / printed page54. See
 `receipts/cumulative_checkpoint.json` for granular verification, not merely a
 single inherited last-verified value.
+
+## Corrections of 22 December 2026
+
+The text of pp. 1–53 was compared line by line with two OCR texts of the scan (the text layer of the scan and a new Tesseract run), and every place where both read otherwise was looked at on the enlarged scan. Every word in Arabic, Greek and Syriac letters was looked at enlarged as well. The damaged first word of p. 51 is read («in»), and so are the damaged number of p. 12, n. 4 (59° 36′, which the printed sum 72° 2′ confirms) and the damaged Arabic word of p. 18, n. 11. The corrections, with the text before and after, are in [ledgers/scan_corrections_20261222.tsv](ledgers/scan_corrections_20261222.tsv). The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max. The OCR comparison does not reach formulas and a few very short lines; these were looked at in the pictures of the pages.

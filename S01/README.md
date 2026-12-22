@@ -30,7 +30,7 @@ The source-line identifiers remain unchanged at **3,996 anchors**. The **47 math
 
 ## Reading dispositions and images
 
-The separate apparatus has 14 entries: three readings were confirmed and retained; ten have exact-image dispositions while character interpretation remains unresolved; one records the frontispiece’s already-truncated source edges. An image disposition preserves visible evidence. It is not a claim that every damaged character has been deciphered.
+The separate apparatus has 14 entries: three readings were confirmed and retained; ten were kept as exact images until 22 December 2026, when they were read on the enlarged scan; one records the frontispiece’s already-truncated source edges. An image disposition preserves visible evidence. It is not a claim that every damaged character has been deciphered.
 
 The visual-object ledger contains 24 records. Of these, 22 objects are included in the reader: four figures/ornaments and 18 glyph or text-region images. Two older crops remain evidence-only after earlier encoding resolution. Fourteen image objects are new in v003. Their raw and presentation PNGs are byte-identical integer crops from the authoritative native image. The frontispiece retains an untouched original JPX and decoded evidence image, as well as its conservative presentation crop. No inpainting, generative restoration, resampling of source crops, altered geometry, added labels, or strengthened strokes has been used.
 
@@ -74,3 +74,7 @@ Do not run historical first-pass mutation scripts in `history/v002/scripts/` as 
 Nallino, C. A. (Ed. & Trans.). (1903). *Al-Battānī sive Albatenii opus astronomicum: Pars prima, versio capitum cum animadversionibus*. Ulrichus Hoepli. (Pubblicazioni del Reale Osservatorio di Brera in Milano, N. XL, Parte I.)
 
 This citation identifies the historical Part I edition being transcribed. The supplied Google/Princeton scan is the source witness, not the author. The project’s access and provenance instructions are preserved in `controls/`.
+
+## Corrections of 22 December 2026
+
+The front matter was compared line by line with two OCR texts of the scan (the text layer of the scan and a new Tesseract run), and every place where both read otherwise was looked at on the enlarged scan. Every word in Arabic, Greek and Syriac letters was looked at enlarged as well. The ten readings that had been kept as pictures of the print are now read; their pictures stay in `source/presentation/`. The corrections, with the text before and after, are in [ledgers/scan_corrections_20261222.tsv](ledgers/scan_corrections_20261222.tsv). The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max. The OCR comparison does not reach formulas and a few very short lines; these were looked at in the pictures of the pages.

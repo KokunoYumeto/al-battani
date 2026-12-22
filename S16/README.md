@@ -13,6 +13,8 @@ Each volume opens with a cover that names the commit of its sources and a conten
 
 **Bound again on 10 December 2026.** The two volumes were assembled again from the current parts with `assemble.py --commit 9242f7f`, the last commit that changed a bound part. In the Latin volume, the weekday-sign tables of Part II (pp. 7-8), the equation tables (pp. 78-83) and the mean-motion tables of pp. 104 and 107 were set again with wider or narrower columns, so that no head runs past its column and no table past the text block; their numbers and words are unchanged. The Arabic volume now has the reading of 23 October on p. 188 of Part III (page 198 of the volume); the covers name the AI models of the transcriptions with their settings; no other page changed. `volumes.tsv`, the inspection images and `MANIFEST_SHA256.tsv` describe the current files; the cold audit, `checkpoint.json` and the receipts record the state at commit 8ce5021.
 
+**Bound again on 22 December 2026** with `assemble.py --commit @@C@@`, after the corrections of that day to S01, S02, S03 and S07 ([S01](../S01/ledgers/scan_corrections_20261222.tsv), [S02](../S02/candidate_v009_print001-053/ledgers/scan_corrections_20261222.tsv)). The Latin volume has the same pages and bookmarks as before.
+
 ## Integration (`integration/`)
 
 `python coverage_ab01.py`, `python compare_duplicates.py`, then `python integrate.py`; 15 checks, all pass (`integration_receipt.json`).
@@ -26,7 +28,7 @@ Each volume opens with a cover that names the commit of its sources and a conten
 | `anchors_summary.tsv` | 42,388 stable anchors in 16 ledgers, unique across the corpus, each on a page its session edits |
 | `roles_map.tsv`, `roles_by_kind.tsv` | every role tag and line kind of the records mapped to the roles of the project contract |
 | `works.tsv` | AB01–AB06: payload, attribution, status; AB04 held as source-unacquired and attribution-questioned; AB05 and AB06 mapped by their anchors to chapters 54 and 55 of the *Zīj*, not duplicated |
-| `ledgers_index.tsv`, `corrections_index.tsv`, `objects_index.tsv` | the ledgers of every session by kind; the correction ledgers (26, none open); the formulas, figures and tables, and the 13 unresolved readings kept open in S01 and S02 |
+| `ledgers_index.tsv`, `corrections_index.tsv`, `objects_index.tsv` | the ledgers of every session by kind; the correction ledgers (26, none open); the formulas, figures and tables, and the one unresolved reading left open in S01 (the edges of the frontispiece, lost in the scan) |
 | `canonical_versions.tsv` | the canonical artifact and status of every source range |
 | `canonical_receipt.tsv`, `session_digests.tsv` | every tracked file of S01–S15 (3,923) with its SHA-256; one digest per session |
 
@@ -56,7 +58,7 @@ Result on commit 8ce5021: 16 checks, 0 failures (`audit_report.md`, `audit_repor
 
 - [receipts/coverage.tsv](receipts/coverage.tsv): every work, its source units and their dispositions.
 - [receipts/status.tsv](receipts/status.tsv): the status of every work, every source range and its canonical artifact, both volumes, and every check of the integration and the audit.
-- [receipts/gaps.tsv](receipts/gaps.tsv): every known gap with its exact boundary: AB04 unacquired; the codex of the *Zīj* not collated; Parts I and II read in one scan copy; the unresolved readings of S01 and S02 and S01's outstanding philological audit; the manuscripts of AB02 and AB03 not consulted; no target-language edition; the audit not independent of the producer.
+- [receipts/gaps.tsv](receipts/gaps.tsv): every known gap with its exact boundary: AB04 unacquired; the codex of the *Zīj* not collated; Parts I and II read in one scan copy; a loss of the scan at the edges of the frontispiece; no second reader for S01; the manuscripts of AB02 and AB03 not consulted; no translation of AB02 and AB03; the audit not independent of the producer.
 - [checkpoint.json](checkpoint.json): the cumulative checkpoint, with the canonical checkpoint (commit and session digests) from which a translation starts.
 - [MANIFEST_SHA256.tsv](MANIFEST_SHA256.tsv): every file of S16 with its size and SHA-256.
 

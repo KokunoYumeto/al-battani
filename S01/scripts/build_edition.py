@@ -70,7 +70,7 @@ preamble=r'''\documentclass[11pt]{article}
 \setmainfont{Linux Libertine O}[Ligatures=TeX]
 \newfontfamily\greekfont{FreeSerif}[Script=Greek]
 \newfontfamily\arabicfont{Amiri}[Script=Arabic,Scale=1.0]
-\newfontfamily\syriacfont{Noto Sans Syriac}[Script=Syriac,Scale=0.9]
+\IfFontExistsTF{Noto Sans Syriac}{\newfontfamily\syriacfont{Noto Sans Syriac}[Script=Syriac,Scale=0.9]}{\newfontfamily\syriacfont{Segoe UI Historic}[Script=Syriac]}
 \graphicspath{{../source/presentation/}}
 \hypersetup{pdftitle={Nallino: Praefatio, conspectus, addenda et emendanda. S01 v003},pdfauthor={Carlo Alfonso Nallino},pdfsubject={Historical Nallino layer. Source-first transcription candidate; unresolved readings documented separately.}}
 \pagestyle{fancy}\fancyhf{}
