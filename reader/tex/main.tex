@@ -1,0 +1,50 @@
+% al-Battani, al-Zij al-Sabi. One run of pdfLaTeX on main.tex sets the book: onepass.sty takes the page numbers, links and bookmarks from the two frozen files.
+% After a change of the text, take out the line \usepackage{onepass} and run pdfLaTeX until the references settle.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=26mm,right=26mm,top=21.5mm,bottom=20.5mm,headheight=16pt,headsep=11pt,footskip=25pt]{geometry}
+\input{preamble}
+\usepackage{onepass}
+\begin{document}
+\pagestyle{zij}
+\Enter{en}\pagestyle{guide}\input{cover}
+\input{contents}\pagestyle{zij}
+\Enter{ar}\thispagestyle{zijfirst}
+\begin{RightToLeft}{AR}\ArText
+\ArTitle{النصّ العربيّ}{كتاب الزيج الصابئ}{تأليف ابي عبد اللّٰه محمّد بن سنان بن جابر الحرّانيّ المعروف بالبتّانيّ}{Arabic: \86\103\86\052\86\047\86\050 \86\047\86\104\86\062\86\112\86\054 \86\047\86\104\86\065\86\047\86\050\86\046}
+\input{zij-ar}
+\end{RightToLeft}
+\marks\UnMarks{\unexpanded{\AR{الجداول}}}
+\input{zijtab-ar}
+\Enter{la}\thispagestyle{zijfirst}\LatinHyphens
+\LangTitle{VERSIO LATINA}{Opus astronomicum}{Latine versum, adnotationibus instructum a Carolo Alphonso Nallino}{Latin: Opus astronomicum, translated by C. A. Nallino}
+\pagestyle{nal}\NalPart{pre}{Praefatio}{Praefatio}\input{pre-la}
+\clearpage\pagestyle{zij}\input{zij-la}
+\clearpage\pagestyle{nal}\NalPart{com}{Adnotationes ad versionem}{Adnotationes ad versionem}\input{com-la}
+\clearpage\PartTwo\clearpage\pagestyle{nal}\NalPart{int}{Praefatio Partis II}{Praefatio Partis II}\input{int-la}
+\WidePages\marks\UnMarks{Tabulae}\input{tab-la}\NormalPages
+\clearpage\PartTwo\clearpage\pagestyle{nal}\NalPart{not}{Adnotationes ad tabulas}{Adnotationes ad tabulas}\input{not-la}
+\clearpage\PartTwo\clearpage\pagestyle{nal}\NalPart{glo}{Glossarium}{Glossarium}{\linespread{1.17}\selectfont\input{glo-la}\par}
+\clearpage\PartTwo\clearpage\pagestyle{nal}\NalPart{ind}{Indices}{Indices}\begin{multicols}{2}\InCols \input{ind-la}\end{multicols}\clearpage\PartOne\pagestyle{zij}\EnglishHyphens
+\Enter{en}\thispagestyle{zijfirst}
+\LangTitle{ENGLISH TRANSLATION}{The Sabian Zīj}{translated from the Arabic; Nallino's Latin was used as a check on the meaning}{English: the Sabian Zij}
+\input{zij-en}
+\input{zijtab-en}
+\WidePages\marks\UnMarks{Number tables}\input{tab-en}\NormalPages\PartOne\pagestyle{zij}
+\clearpage\pagestyle{nal}\renewcommand{\thefootnote}{\TNote{footnote}}
+\clearpage\PartOne\NalPart{pre}{Nallino’s preface}{Nallino\9040\031s preface}\input{pre-en}
+\clearpage\PartOne\NalPart{nte}{Nallino’s notes to his translation}{Nallino\9040\031s notes to his translation}\input{nte-en}
+\clearpage\PartOne\NalPart{com}{Nallino’s commentary}{Nallino\9040\031s commentary}\input{com-en}
+\clearpage\PartTwo\NalPart{int}{Nallino’s preface to Part II}{Nallino\9040\031s preface to Part II}\input{int-en}
+\clearpage\PartTwo\NalPart{not}{Nallino’s notes on the tables}{Nallino\9040\031s notes on the tables}\input{not-en}
+\clearpage\PartTwo\NalPart{glo}{Nallino’s glossary}{Nallino\9040\031s glossary}{\linespread{1.17}\selectfont\input{glo-en}\par}
+\clearpage\PartTwo\NalPart{ind}{Nallino’s indexes}{Nallino\9040\031s indexes}\begin{multicols}{2}\InCols \input{ind-en}\end{multicols}
+\clearpage\PartOne\pagestyle{zij}\renewcommand{\thefootnote}{\arabic{footnote}}
+\Enter{zh}\begingroup\ToChinese\thispagestyle{zijfirst}
+\LangTitle{中文译本}{《萨比积尺》}{译自阿拉伯文，并以纳利诺的拉丁文译本核对文意}{\9116\055\9145\207: \9060\012\9204\050\9153\324\9171\357\9134\072\9060\013}
+\input{zij-zh}
+\input{zijtab-zh}
+\WidePages\marks\UnMarks{数表}\input{tab-zh}\NormalPages\PartOne\pagestyle{zij}
+\clearpage\endgroup
+\Enter{en}\pagestyle{guide}\input{back}
+\end{document}

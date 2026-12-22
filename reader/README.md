@@ -1,0 +1,33 @@
+# The Sabian Zīj in one book: Arabic, Latin, English, Chinese
+
+[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,120 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
+
+| Part | From page | What it holds |
+|---|---|---|
+| Arabic | 6 | al-Battānī's text (57 chapters and the eight short chapters after them) and the tables of Nallino's Part III |
+| Latin | 211 | Nallino's prefaces, his translation with its notes, the commentary, the number tables with his notes, the glossary, the indexes |
+| English | 958 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then all that Nallino wrote, translated from his Latin |
+| Chinese | 1802 | the book and its tables, translated from the Arabic |
+| Appendix | 2086 | glossary (Arabic, Latin, English, with references to works in English), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, sources and credits |
+
+The contents on page 2 give every chapter and every group of tables in the four languages. The printed page numbers in the margins and the line at the head of each page lead to the same place in the other languages. The Arabic and the Latin stand as printed, misprints included; the lists of misprints, and of numbers that differ from the computation, are with the parts of the transcription (S01–S13).
+
+The transcriptions and translations are AI-made; the page on the edition at the end of the book says which model made what. No person has proofread them.
+
+## The LaTeX
+
+[tex/](tex/) sets the book with one run of pdfLaTeX on `main.tex`. No font files are needed beyond a normal TeX distribution: the shapes of the Arabic, Chinese, Syriac, Hebrew, Coptic and Ethiopic letters are written into the source (from Amiri and Noto, SIL Open Font License), while the text itself is ordinary Unicode that can be searched and copied. After a change of the text, take the line `\usepackage{onepass}` out of `main.tex` and run pdfLaTeX until the references settle.
+
+To translate the book into another language, start from `zij-en.tex`, with `zij-ar.tex` and `zij-la.tex` beside it, and then take `zijtab-en.tex`, `tab-en.tex` and the files of Nallino's writings (`pre-la`, `com-la`, `not-la` and so on, with their English). Build a glossary with references in the target language. Leave the commands `\Ar`, `\Nal`, `\PrNote` and `\Go` and all formulas where they stand, because they carry the pages and the links, and compare each paragraph with the original.
+
+## The scripts
+
+[scripts/](scripts/) write this LaTeX from the transcriptions and translations in this repository. They need Python with fontTools, uharfbuzz and PyMuPDF, a TeX distribution, and the font Noto Serif CJK SC (found with `kpsewhich`).
+
+```
+cd reader/scripts
+python build.py ar,en,zh,la --front --passes=3     # writes out/ and sets the book in out/build
+python freeze.py                                   # writes ../tex with the page numbers frozen
+```
+
+`style.tex`, `preamble.tex`, `glyphsource.sty` and `back.tex` in [tex/](tex/) are written by hand; `build.py` takes them from there.

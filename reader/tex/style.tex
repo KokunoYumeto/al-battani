@@ -1,0 +1,205 @@
+% The look of the Noether reading edition, extended to four languages.
+\definecolor{Ink}{HTML}{182D3E}\definecolor{Sea}{HTML}{185966}\definecolor{Ochre}{HTML}{88471F}\definecolor{Hairline}{HTML}{A8BCC0}\definecolor{Faint}{HTML}{8A9AA3}
+\newcommand{\Pre}{Battani-}
+\hypersetup{pdflinkmargin=0pt,pdftitle={al-Battānī, al-Zīj al-Ṣābiʾ. Opus astronomicum, edited and translated by C. A. Nallino},
+ pdfsubject={Arabic text and Nallino's Latin translation, commentary, tables, glossary and indexes, with an English and a Chinese translation. Generated under the coordination of Floris Alderliefste.},
+ pdfauthor={al-Battānī; edited by Carlo Alfonso Nallino},pdfdisplaydoctitle=true,pdfstartview=FitH,linkcolor=Sea,urlcolor=Sea}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\renewcommand*{\HyperDestNameFilter}[1]{\Pre#1}
+\makeatletter
+% ---- characters and scripts
+\newcommand{\Uni}[2]{\ifmmode\text{\Real{#1}{#2}}\else\Real{#1}{#2}\fi}
+\newcommand{\Real}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\newcommand{\DotB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-.52ex}{.}\hss}}#1}
+\newcommand{\BrB}[1]{\setbox0\hbox{#1}\rlap{\hbox to\wd0{\hss\raisebox{-1.45ex}{\u{}}\hss}}#1}
+\newcommand{\Ast}[1]{{\normalfont\upshape#1}}
+\newcommand{\Vulg}[2]{\textsuperscript{#1}\kern-.1em/\kern-.12em\textsubscript{#2}}
+\newcommand{\Asterism}{\raisebox{-.35ex}{\shortstack{\(\ast\)\\[-.9ex]\(\ast\,\ast\)}}}
+\TeXXeTstate=1
+\newdimen\Sc@dim
+\newcommand{\ScaleText}[1]{\Sc@dim=#1\dimexpr\f@size\p@\relax\Sc@dim=2\Sc@dim\Sc@cnt=\numexpr\Sc@dim/65536\relax\Sc@dim=.5\dimexpr\Sc@cnt\p@\relax\fontsize{\strip@pt\Sc@dim}{\f@baselineskip}\selectfont}
+\newcount\Sc@cnt
+\newcommand{\RtoL}[1]{\leavevmode{\GS@rtltrue\beginR#1\endR}}
+\newcommand{\AR}[1]{\leavevmode{\ScaleText{1.14}\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
+\newcommand{\Wd}[2]{\leavevmode\begingroup\GlyphFace{#1}\ifcsname GS@u@#1@\detokenize{#2}\endcsname\edef\GS@word{\csname GS@u@#1@\detokenize{#2}\endcsname}\else\def\GS@word{#2}\fi\GS@flush\endgroup}
+\newcommand{\WK}[3]{\expandafter\gdef\csname GS@u@#1@\detokenize{#2}\endcsname{#3}}
+\newcommand{\Gr}[1]{{\fontencoding{LGR}\selectfont\hyphenchar\font=-1 #1}}
+\DeclareFontFamily{U}{eur}{\skewchar\font'177}\DeclareFontShape{U}{eur}{m}{n}{<-6>eurm5<6-8>eurm7<8->eurm10}{}
+\newcommand{\ThetaTwo}{{\fontencoding{U}\fontfamily{eur}\fontseries{m}\fontshape{n}\selectfont\char35}}
+\newcommand{\Over}[1]{\leavevmode\vbox{\hrule\@height.4\p@\kern1.1\p@\hbox{#1}}}
+% ---- anchors and links
+\newcommand{\AtKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\PageFor}[1]{\zref@extractdefault{#1}{abspage}{--}}
+\newcommand{\Go}[2]{\hyperlink{#1}{\textcolor{Sea}{#2}}}
+\newcommand{\Drop}[3]{\AtKey{#1}\bookmark[dest=\Pre#1,level=#2]{#3}}
+\newcommand{\Rule}{{\color{Hairline}\hrule height .48pt}}
+\newcommand{\Series}[1]{{\sffamily\small\bfseries\color{Ochre}\textls[97]{#1}}}
+\newcommand{\Banner}[2]{\par\noindent\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\Subhead}[1]{\par\addvspace{12pt}\needspace{5\baselineskip}\noindent{\large\bfseries\color{Ink}#1}\par\nobreak\smallskip}
+% ---- the four languages
+\newmarks\ArMarks\newmarks\NaMarks\newmarks\UnMarks\newif\ifFirstPage
+\newcommand{\Here}{en}\newcommand{\HereName}{English}
+\newcommand{\LangName}[1]{\csname L@#1\endcsname}
+\def\L@ar{Arabic}\def\L@la{Latin}\def\L@en{English}\def\L@zh{Chinese}
+\newcommand{\Enter}[1]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\HereName}{\LangName{#1}}\setcounter{footnote}{0}}
+\newcommand{\CurMark}[1]{\ifFirstPage\firstmarks#1\else\topmarks#1\fi}\let\Cur\CurMark
+\newcommand{\HeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\bfseries al-Battānī}\quad #1\hfil #2}\kern4pt\Rule}}
+\newcommand{\OtherLinks}[1]{\@for\LC:=ar,la,en,zh\do{\ifx\LC\Here\else\quad\edef\@tempa{\LC-a#1}\Go{\@tempa}{\LangName{\LC}}\fi}}
+\def\ps@zij{\def\@oddhead{\HeadLine{\HereName\enspace\textcolor{Hairline}{/}\enspace\Cur\UnMarks}{\Go{contents}{Contents}\quad\textcolor{Hairline}{\textbar}\enspace Arabic p.~\Cur\ArMarks\OtherLinks{\Cur\ArMarks}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@zijfirst{\ps@zij\def\@oddhead{\FirstPagetrue\HeadLine{\HereName}{\Go{contents}{Contents}}}}
+\def\ps@guide{\def\@oddhead{\HeadLine{}{\Go{contents}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{notation}{Notation}\quad\Go{edition}{Edition}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
+\long\def\@makefntext#1{\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
+\makeatother
+% ---- the margins: pages of the print (Arabic to the right, Nallino's Latin to the left), at the height of the line
+\newcommand{\SideR}[1]{\vbox to 0pt{\vss\hbox to\hsize{\hfil\rlap{\hskip 4.5mm\normalfont\sffamily\footnotesize #1}}\kern\dp\strutbox}}
+\newcommand{\SideLand}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip 3mm}\hfil}\kern\dp\strutbox}}% on the sideways pages the number stands at the left
+\AddToHook{env/landscape/begin}{\let\SideR\SideLand}
+\newlength{\SideGap}\setlength{\SideGap}{4.5mm}
+\newcommand{\SideL}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip\SideGap}\hfil}\kern\dp\strutbox}}
+\newcommand{\ArBack}{ar}
+\newcommand{\Ar}[1]{\leavevmode\strut\AtKey{\Here-a#1}\marks\ArMarks{#1}\vadjust{\SideR{\Go{\ArBack-a#1}{#1}}}}
+\newcommand{\ArRep}[1]{\leavevmode\strut\marks\ArMarks{#1}\vadjust{\SideR{\Go{\ArBack-a#1}{#1}}}}
+\newcommand{\ArSay}[1]{\leavevmode\marks\ArMarks{#1}\Go{\ArBack-a#1}{\LangName{arp}#1}}
+\newcommand{\ArHid}[1]{\AtKey{\Here-a#1}\marks\ArMarks{#1}}
+\newcommand{\ArAlso}[1]{\leavevmode\AtKey{\Here-a#1}\marks\ArMarks{#1}\Go{\ArBack-a#1}{\LangName{arp}#1}}
+\newcommand{\Ln}[1]{\leavevmode\strut\vadjust{\SideL{\scriptsize\textcolor{Faint}{#1}}}}
+% ---- headings
+\newcommand{\UnitHead}[5]{\par\setcounter{footnote}{0}\addvspace{20pt plus 6pt minus 4pt}\needspace{7\baselineskip}\noindent\Drop{\Here-c#2}{1}{#5}\marks\UnMarks{\unexpanded{#1}}%
+ {\interlinepenalty=10000 \noindent\Series{\MakeUppercase{#1}}\par\nobreak\vskip 4pt\noindent{\large\bfseries\color{Ink}\raggedright\strut#3#4\par}}\nobreak\vskip 7pt\nobreak}
+\newcommand{\Lead}[1]{{\bfseries\color{Ink}#1}}
+\newcommand{\LatinHyphens}{\ifcsname l@latin\endcsname\language\csname l@latin\endcsname\fi\lefthyphenmin=2 \righthyphenmin=2 }
+\newcommand{\EnglishHyphens}{\ifcsname l@english\endcsname\language\csname l@english\endcsname\fi\lefthyphenmin=2 \righthyphenmin=3 }
+\setlength\parindent{1.35em}\setlength\emergencystretch{3em}\setlength{\skip\footins}{12pt plus 3pt minus 3pt}
+\widowpenalty=3000 \clubpenalty=3000 \brokenpenalty=2500 \raggedbottom \frenchspacing
+% inside a text from right to left: a note in Latin letters runs from left to right
+\makeatletter\newcommand{\EndRtl}{\GS@rtlfalse\def\GS@rpar{}}\makeatother
+% ---- the translation of the Zij
+\newcommand{\ChItem}[3]{\par\noindent\hangindent=2.3em\hangafter=1 \hbox to 2.3em{\Go{\Here-c#1}{#2.}\hss}#3{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil\hbox{\sffamily\footnotesize\Go{\Here-c#1}{\PageFor{\Here-c#1}}}\parfillskip=0pt \finalhyphendemerits=0 \par}}
+\newcommand{\NoteComma}{\textsuperscript{,\kern.08em}}
+\newcommand{\NB}{\unskip\nobreak}
+\newcommand{\PartTitle}[3]{\clearpage\setcounter{footnote}{0}\noindent\Drop{\Here-#1}{1}{#3}\marks\UnMarks{\unexpanded{#2}}{\huge\color{Ink}#2\par}\vspace{8pt}\Rule\vspace{12pt}}
+\newcommand{\TabHead}[3]{\setcounter{footnote}{0}\noindent\Drop{\Here-#1}{2}{#3}{\large\bfseries\color{Ink}#2\par}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcommand{\LangTitle}[4]{\noindent\Drop{\Here-start}{0}{#4}\Series{#1}\par\vspace{7pt}{\huge\color{Ink}\noindent #2\par}\vskip 5pt{\large\noindent #3\par}\vspace{9pt}\Rule\vspace{12pt}}
+% ---- Chinese signs of full width
+\makeatletter
+\newcommand{\ZL}{\GS@char{201C}}\newcommand{\ZR}{\GS@char{201D}}\newcommand{\ZP}{\GS@char{00B7}}\newcommand{\ZE}{\mbox{\GS@char{2026}\GS@char{2026}}\hskip\z@skip}
+\newcommand{\ZD}{\mbox{\GS@char{2014}\kern-.02em\GS@char{2014}}\hskip\z@skip}
+\newcommand{\ToChinese}{\GlyphFace{SC}\linespread{1.16}\selectfont\ifcsname l@nohyphenation\endcsname\language\csname l@nohyphenation\endcsname\fi}
+\makeatother
+% ---- the Arabic text. The words of the head and foot lines are those of the language of each part.
+\makeatletter
+\def\DefWords#1#2#3#4#5#6#7{\@namedef{W@#1@cont}{#2}\@namedef{W@#1@arp}{#3}\@namedef{W@#1@ar}{#4}\@namedef{W@#1@la}{#5}\@namedef{W@#1@en}{#6}\@namedef{W@#1@zh}{#7}}
+\DefWords{en}{Contents}{Arabic p.~}{Arabic}{Latin}{English}{Chinese}
+\DefWords{la}{Index}{Arab.\ p.~}{Arabice}{Latine}{Anglice}{Sinice}
+\DefWords{zh}{\ZhW{目录}}{\ZhW{阿文}\,}{\ZhW{阿拉伯文}}{\ZhW{拉丁文}}{\ZhW{英文}}{\ZhW{中文}}
+\DefWords{ar}{\AR{الفهرس}}{\AR{صفحة} }{\AR{العربيّة}}{\AR{اللاتينيّة}}{\AR{الإنجليزيّة}}{\AR{الصينيّة}}
+\newcommand{\ZhW}[1]{{\GlyphFace{SC}#1}}
+\renewcommand{\LangName}[1]{\csname W@\Here @#1\endcsname}
+\def\AraCode{ar}
+\renewcommand{\Enter}[1]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\HereName}{\LangName{#1}}\setcounter{footnote}{0}\marks\UnMarks{}\renewcommand{\ArBack}{ar}\ifx\Here\AraCode\renewcommand{\ArBack}{en}\fi}
+\newcommand{\UnitWord}{\if\relax\detokenize\expandafter{\firstmarks\UnMarks}\relax\else\enspace\textcolor{Hairline}{/}\enspace\firstmarks\UnMarks\fi}
+\def\ps@zij{\def\@oddhead{\HeadLine{\HereName\UnitWord}{\Go{contents}{\LangName{cont}}\quad\textcolor{Hairline}{\textbar}\enspace\LangName{arp}\Cur\ArMarks\OtherLinks{\Cur\ArMarks}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@zijfirst{\ps@zij\def\@oddhead{\HeadLine{\HereName}{\Go{contents}{\LangName{cont}}}}}
+% a note of the print: its number, the page of the print, the text
+\newcommand{\PrMark}[1]{\nobreak\hbox{\textsuperscript{\normalfont\footnotesize#1)}}}
+\newcommand{\PrText}[3]{\begingroup\def\@thefnmark{}\long\def\@makefntext##1{\EndRtl\normalfont\linespread{1}\footnotesize\noindent\hangindent=1.7em\hangafter=1 ##1}\@footnotetext{\hbox to 1.7em{#1)\hss}{\sffamily\scriptsize[#2]}\enspace #3}\endgroup}
+\newcommand{\PrNote}[3]{\PrMark{#1}\PrText{#1}{#2}{#3}}
+\newcommand{\Name}[1]{\textls[60]{#1}}
+\newcommand{\Fo}[1]{*\vadjust{\SideR{\hskip 1.9em\textcolor{Ochre}{\scriptsize#1}}}}
+\newcommand{\FoOnly}[1]{\vadjust{\SideR{\hskip 1.9em\textcolor{Ochre}{\scriptsize#1}}}}
+\newcommand{\ArText}{\fontsize{13.5}{21}\selectfont\emergencystretch=2em \parindent=0pt \parskip=5pt plus 2pt}
+\newcommand{\ArHead}[5]{\par\setcounter{footnote}{0}\addvspace{22pt plus 6pt minus 4pt}\needspace{5\baselineskip}%
+ \begingroup\interlinepenalty=10000 \leftskip=0pt plus 5em \begingroup\color{Ochre}\noindent\Drop{ar-c#2}{1}{#4}\marks\UnMarks{\unexpanded{#5}}#1\par\endgroup\nobreak\vskip-2pt
+ \begingroup\fontsize{15}{22}\selectfont\bfseries\color{Ink}\noindent#3\par\endgroup\endgroup\nobreak\vskip 5pt\nobreak}
+% in text that runs from right to left a colour is set for whole paragraphs only
+\newcommand{\ArTitle}[4]{\begingroup\color{Ochre}\noindent\Drop{\Here-start}{0}{#4}{\large\bfseries#1}\par\endgroup\vspace{4pt}\begingroup\color{Ink}\noindent{\fontsize{27}{36}\selectfont#2}\par\endgroup\vskip 3pt\noindent{\large#3}\par\vspace{9pt}\Rule\vspace{12pt}}
+\newcommand{\ArItem}[2]{\par\hangindent=-2.6em\hangafter=1 \noindent\hbox to 2.6em{\beginR\Over{#2}\hss\endR}\def\ArItemKey{#1}}
+% (a link cannot stand in text that runs from right to left; the page number stands in the margin)
+\newcommand{\ArItemEnd}{\strut\vadjust{\SideL{\Go{ar-c\ArItemKey}{\PageFor{ar-c\ArItemKey}}}}\par}
+\newcommand{\ArCenter}[1]{\par\addvspace{8pt}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent\large#1\par}\addvspace{6pt}}
+\newcommand{\ArFig}[1]{\par\addvspace{8pt}\hbox to\hsize{\hfil\beginL\GS@rtlfalse #1\endL\hfil}\par\addvspace{8pt}}
+\newcommand{\ArLab}[1]{\AR{#1}}
+\makeatother
+% ---- a printed page of tables as one page: set at the width of the edition's table books and fitted to the page
+\newsavebox{\TPbox}\newcommand{\TPkey}{}
+\newcommand{\TabKey}[2]{\gdef\TPkey{\Drop{\Here-#1}{2}{#2}}}
+\newcommand{\TabHere}[2]{\Drop{\Here-#1}{2}{#2}}
+\newenvironment{TablePage}[2]{\par\addvspace{9mm}\marks\ArMarks{#1}\setcounter{footnote}{0}\def\TPmark{\Ar{#1}}\def\TPafter{\marks\ArMarks{#1}}\begin{lrbox}{\TPbox}\begin{minipage}[t]{#2}\setlength{\parindent}{0pt}\raggedbottom\TPset}%
+ {\end{minipage}\end{lrbox}\setbox\TPbox\hbox{\adjustbox{max width=\linewidth,max totalheight=.965\textheight}{\usebox{\TPbox}}}%
+ \noindent\vbox{\hsize=\linewidth\noindent\TPkey\TPmark\par\nobreak\vskip-\baselineskip\noindent\hbox to\linewidth{\hfil\box\TPbox\hfil}}\par\TPafter\gdef\TPkey{}}
+\newcommand{\TPset}{\ifx\Here\AraCode\renewcommand{\arraystretch}{1.3}\else\renewcommand{\arraystretch}{1.18}\fi}
+% ---- Nallino's Latin: pages and lines of the print, formulas, figures, printed blocks
+% the volume of Nallino's print: his Part II counts its pages anew
+\newmarks\NbMarks\newcommand{\NV}{}\newcommand{\NVshow}{}\newcommand{\PartTwo}{\renewcommand{\NV}{II.}\renewcommand{\NVshow}{II, }}\newcommand{\PartOne}{\renewcommand{\NV}{}\renewcommand{\NVshow}{}}
+\newcommand{\NalKey}[1]{\AtKey{\Here-n\NV#1}\marks\NaMarks{\NV#1}\marks\NbMarks{\NVshow#1}}
+\def\LaCode{la}\newcommand{\NalGo}[1]{\ifx\Here\LaCode\Go{en-n\NV#1}{#1}\else\Go{la-n\NV#1}{#1}\fi}
+\newcommand{\Nal}[1]{\leavevmode\strut\NalKey{#1}\vadjust{\SideL{\bfseries\NalGo{#1}}}}
+\newcommand{\NalHid}[1]{\leavevmode\AtKey{\Here-n\NV#1}}
+\newcommand{\NalAt}[1]{\leavevmode\AtKey{\Here-nII.#1}}
+\newcommand{\Sic}[1]{{\itshape[in textu #1]} }
+\newcommand{\LDisp}[2]{\par\addvspace{5pt plus 2pt}\noindent\hbox to\linewidth{\hbox to 0pt{#1\hss}\hfil\adjustbox{max width=.93\linewidth}{#2}\hfil}\par\addvspace{5pt plus 2pt}}
+\newcommand{\LFig}[1]{\par\addvspace{9pt}\noindent\hbox to\linewidth{\hfil\adjustbox{max width=.86\linewidth,max totalheight=.72\textheight}{#1}\hfil}\par\addvspace{9pt}}
+\newcommand{\LStarHead}[1]{\par\addvspace{5pt}\needspace{3\baselineskip}{\centering#1\par}\nobreak}
+\newcommand{\LCenter}[1]{\par\addvspace{6pt}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#1\par}\nobreak\addvspace{4pt}}
+\newcommand{\LHead}[1]{\par\addvspace{14pt}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent\large\bfseries\color{Ink}#1\par}\nobreak\addvspace{7pt}}
+\newcommand{\LRule}{\par\addvspace{5pt}\noindent\hbox to\linewidth{\hfil\vrule width 18mm height .4pt\hfil}\par\addvspace{5pt}}
+\newcommand{\LHang}{\noindent\hangindent=2em\hangafter=1 }
+\newcommand{\LMark}[1]{\par\noindent#1\par\nobreak\vskip-\baselineskip\nobreak}
+\newcommand{\LArab}[1]{\par\addvspace{5pt}\begin{RightToLeft}{AR}\fontsize{12}{19}\selectfont\noindent #1\par\end{RightToLeft}\addvspace{5pt}}
+\newcommand{\LVerse}[2]{\par\noindent\hbox to\linewidth{\hfil#2\hskip 9mm#1\hfil}\par}
+\newcommand{\DL}[1]{\par\noindent\strut#1\strut\par}
+\newcommand{\CenterLine}[1]{\makebox[\linewidth][c]{#1}}
+\newcommand{\Indent}{\hspace*{1.6em}}
+\newcommand{\qfrac}[2]{{}^{#1}\!/_{#2}}
+\newlength{\FullSourceWidth}\newlength{\GutterOffset}\setlength{\FullSourceWidth}{188mm}\newsavebox{\LBbox}
+\newenvironment{LBlock}[2]{\par\addvspace{7pt}\def\LBl{#1}\def\LBr{#2}\begin{lrbox}{\LBbox}\begin{minipage}[t]{188mm}\setlength{\parindent}{0pt}\def\bfdefault{b}\fontsize{10.2}{13.8}\selectfont}%
+ {\end{minipage}\end{lrbox}\noindent\hbox to\linewidth{\hfil\adjustbox{max width=\linewidth,max totalheight=.96\textheight}{\hbox{\hskip-\LBl\usebox{\LBbox}\hskip-\LBr}}\hfil}\par\addvspace{7pt}}
+\newcommand{\LOldTable}[1]{\par\addvspace{8pt}\noindent\hbox to\linewidth{\hfil\adjustbox{max width=\linewidth}{\begin{minipage}{118mm}\centering#1\end{minipage}}\hfil}\par\addvspace{8pt}}
+\newcommand{\ComHead}[4]{\par\addvspace{22pt plus 6pt minus 4pt}\needspace{8\baselineskip}\noindent\Drop{\Here-#2}{1}{#4}\marks\UnMarks{\unexpanded{#1}}{\large\bfseries\color{Ink}\strut#3#1\par}\nobreak\vskip 5pt\nobreak}
+\newcommand{\ComPar}[4]{\par\ifnum\lastpenalty=10000 \else\addvspace{9pt plus 3pt}\needspace{4\baselineskip}\fi\noindent\if\relax#1\relax\else\AtKey{\Here-#1}\fi#4{\bfseries\itshape\color{Ochre}#2)}\enspace{\itshape #3}\par\nobreak\vskip 2pt\nobreak}
+\makeatletter
+\newcommand{\NalLangs}{la,en}\newcommand{\NalLinks}[1]{\@for\LC:=\NalLangs\do{\ifx\LC\Here\else\quad\edef\@tempa{\LC-n#1}\Go{\@tempa}{\LangName{\LC}}\fi}}
+\def\ps@nal{\def\@oddhead{\HeadLine{\HereName\UnitWord}{\Go{contents}{\LangName{cont}}\quad\textcolor{Hairline}{\textbar}\enspace Nallino \Cur\NbMarks\NalLinks{\Cur\NaMarks}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\makeatother
+\providecommand{\MoonFont}{}
+\newcommand{\ARsign}{\mbox{\clipbox{0pt 0pt {.48\width} 0pt}{A}\kern-.10em R}}
+\newcommand{\EndVal}[1]{{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfil\hbox{#1}\parfillskip=0pt\finalhyphendemerits=0\par}}
+\newcommand{\LTab}[2]{\par\addvspace{5pt}\noindent\hbox to\linewidth{\hfil\adjustbox{max width=\linewidth}{\begin{tabular}[t]{#1}#2\end{tabular}}\hfil}\par\addvspace{5pt}}
+\newcommand{\NalPart}[3]{\setcounter{footnote}{0}\marks\UnMarks{\unexpanded{#2}}\noindent\Drop{\Here-part-#1}{1}{#3}\thispagestyle{zijfirst}{\huge\color{Ink}#2\par}\vspace{8pt}\Rule\vspace{12pt}}
+\newcommand{\NHead}[3]{\par\addvspace{16pt plus 5pt minus 3pt}\needspace{5\baselineskip}\noindent\ifx\relax#1\relax\else\Drop{\Here-#1}{2}{#3}\fi{\large\bfseries\color{Ink}\raggedright\strut#2\par}\nobreak\vskip 5pt\nobreak}
+\newcommand{\LEnt}{\noindent\hangindent=1.6em\hangafter=1 }
+\newcommand{\InCols}{\footnotesize\setlength{\columnsep}{7mm}\raggedcolumns\renewcommand{\LEnt}{\noindent\hangindent=1.1em\hangafter=1 }\renewcommand{\Nal}[1]{\leavevmode\NalKey{##1}{\sffamily\scriptsize\bfseries[\NalGo{##1}]}\enspace}}
+\newcommand{\LIn}{\noindent\hangindent=2em\hangafter=0 \hspace*{1.35em}}
+\newcommand{\AcK}{\leavevmode\hbox{\ooalign{\hidewidth\'{}\hidewidth\cr κ\cr}}}
+\newcommand{\RawBlock}[1]{\par\vspace{3pt}\noindent#1\par\vspace{3pt}}
+\newcommand{\sa}{\textsuperscript{\textit{a}}}\newcommand{\sm}{\textsuperscript{\textit{m}}}\newcommand{\sd}{\textsuperscript{\textit{d}}}
+\newcommand{\ArOver}[1]{\Over{#1}}
+\newcommand{\NalOnly}[1]{\leavevmode\NalKey{#1}}
+% ---- the tables of Nallino's Part II: a printed page is one page here
+% the ten-point design of Latin Modern at every size: narrower letters for the small heads of the tables
+\DeclareFontFamily{T1}{lmten}{}\DeclareFontShape{T1}{lmten}{m}{n}{<-> ec-lmr10}{}\DeclareFontShape{T1}{lmten}{m}{it}{<-> ec-lmri10}{}\DeclareFontShape{T1}{lmten}{m}{sl}{<-> ec-lmri10}{}\DeclareFontShape{T1}{lmten}{b}{n}{<-> ec-lmb10}{}\DeclareFontShape{T1}{lmten}{bx}{n}{<-> ec-lmb10}{}\DeclareFontShape{T1}{lmten}{b}{it}{<-> ec-lmb10}{}\DeclareFontShape{T1}{lmten}{bx}{it}{<-> ec-lmb10}{}
+\DeclareFontFamily{TS1}{lmten}{}\DeclareFontShape{TS1}{lmten}{m}{n}{<-> ts1-lmr10}{}\DeclareFontShape{TS1}{lmten}{m}{it}{<-> ts1-lmri10}{}\DeclareFontShape{TS1}{lmten}{m}{sl}{<-> ts1-lmri10}{}\DeclareFontShape{TS1}{lmten}{b}{n}{<-> ts1-lmb10}{}\DeclareFontShape{TS1}{lmten}{bx}{n}{<-> ts1-lmb10}{}\DeclareFontShape{TS1}{lmten}{b}{it}{<-> ts1-lmb10}{}\DeclareFontShape{TS1}{lmten}{bx}{it}{<-> ts1-lmb10}{}
+\DeclareFontFamily{LGR}{lmten}{}\DeclareFontShape{LGR}{lmten}{m}{n}{<-> grmn1000}{}\DeclareFontShape{LGR}{lmten}{m}{it}{<-> grmi1000}{}\DeclareFontShape{LGR}{lmten}{m}{sl}{<-> grmi1000}{}\DeclareFontShape{LGR}{lmten}{b}{n}{<-> grxn1000}{}\DeclareFontShape{LGR}{lmten}{bx}{n}{<-> grxn1000}{}\DeclareFontShape{LGR}{lmten}{b}{it}{<-> grxn1000}{}\DeclareFontShape{LGR}{lmten}{bx}{it}{<-> grxn1000}{}
+\newlength{\Dw}\newlength{\Mw}\def\NTlib{S}\newcommand{\NTn}{}
+\newcommand{\NTfonts}[2]{\def\NTx{#1}\fontfamily{lmten}\selectfont\ifx\NTx\NTlib\def\bfdefault{b}\def\normalsize{\fontsize{10.1}{13.4}\selectfont}\def\small{\fontsize{9.2}{11.8}\selectfont}\def\footnotesize{\fontsize{8.3}{10.6}\selectfont}\def\scriptsize{\fontsize{7.35}{9.3}\selectfont}\def\tiny{\fontsize{5.6}{6.8}\selectfont}\def\large{\fontsize{11}{13.6}\selectfont}\fi\normalsize\settowidth{\Dw}{#2}\settowidth{\Mw}{00}}
+\newenvironment{NTab}[4]{\clearpage\setcounter{footnote}{0}\def\NTn{#1}\begin{lrbox}{\TPbox}\begin{minipage}[t]{#2}\setlength{\parindent}{0pt}\renewcommand{\arraystretch}{1.18}\NTfonts{#3}{#4}}%
+ {\end{minipage}\end{lrbox}\noindent\TPkey\Nal{\NTn}\par\nobreak\vskip-\baselineskip\noindent\hbox to\linewidth{\hfil\adjustbox{max width=\linewidth,max totalheight=.965\textheight}{\usebox{\TPbox}}\hfil}\par\gdef\TPkey{}}
+\newcommand{\WidePages}{\clearpage\setlength{\SideGap}{2.5mm}\newgeometry{left=14mm,right=14mm,top=19.5mm,bottom=17mm,headheight=16pt,headsep=9pt,footskip=20pt}\renewcommand{\NalLangs}{la,en,zh}\PartTwo\pagestyle{nal}\let\Cur\firstmarks}
+\newcommand{\NormalPages}{\clearpage\setlength{\SideGap}{4.5mm}\let\Cur\CurMark\restoregeometry\renewcommand{\NalLangs}{la,en}}
+% the translator's notes in Nallino's English: a, b, ... z, aa, ab, ...
+\makeatletter\newcommand{\TNote}[1]{\ifnum\value{#1}>26 \@alph{\numexpr(\value{#1}-14)/26\relax}\@alph{\numexpr\value{#1}-26*((\value{#1}-14)/26)\relax}\else\@alph{\value{#1}}\fi}\makeatother
+\newcommand{\MoonSym}{\ifmmode\text{☾}\else ☾\fi}\newcommand{\SunSym}{\ifmmode\text{⊙}\else ⊙\fi}
+% ---- cover, contents, appendix
+\newcommand{\Work}[2]{\par\noindent\hangindent=1.4em\hangafter=1 \AtKey{w-#1}#2\par\vskip 3pt}
+\newcommand{\Cell}[2]{\vtop{\hsize=#1\parindent=0pt\raggedright\strut#2\strut}}
+\newcommand{\CPage}[1]{\hbox to 11.5mm{\hfil\if\relax\detokenize{#1}\relax\textcolor{Hairline}{–}\else\Go{#1}{\PageFor{#1}}\fi}}
+\newcommand{\CHead}{{\sffamily\footnotesize\bfseries\color{Ink}\hbox to\linewidth{\hfil\hbox to 11.5mm{\hfil Arabic}\hbox to 11.5mm{\hfil Latin}\hbox to 11.5mm{\hfil English}\hbox to 11.5mm{\hfil Chin.}}}}
+\newcommand{\CSub}[1]{\par\addvspace{8pt}\needspace{3\baselineskip}\noindent{\bfseries\color{Ink}#1}\par\nobreak\vskip 2pt\nobreak}
+\newcommand{\CRow}[6]{\par\noindent\hbox to\linewidth{\hbox to 7mm{#1\hfil}\Cell{101mm}{\hangindent=1em\hangafter=1 #2}\hfil\CPage{#3}\CPage{#4}\CPage{#5}\CPage{#6}}\par}
+\newcommand{\GRow}[5]{\par\noindent\hbox to\linewidth{\Cell{39mm}{\AR{}#1\\\emph{#2}}\hskip2mm\Cell{34mm}{#3}\hskip2mm\Cell{48mm}{#4}\hskip2mm\Cell{31mm}{#5}\hfil}\par\vskip 1.5pt\Rule\vskip 1.5pt}
+\newcommand{\ZRow}[4]{\par\noindent\hbox to\linewidth{\Cell{48mm}{#1}\hskip2mm\Cell{40mm}{\emph{#2}}\hskip2mm\Cell{24mm}{#3}\hskip2mm\Cell{40mm}{#4}\hfil}\par\vskip 1pt\Rule\vskip 1pt}
+\newcommand{\NRow}[3]{\par\noindent\hbox to\linewidth{\Cell{48mm}{#1}\hskip2mm\Cell{42mm}{#2}\hskip2mm\Cell{62mm}{#3}\hfil}\par\vskip 1pt\Rule\vskip 1pt}
+\newcommand{\SRow}[2]{\par\noindent\hbox to\linewidth{\Cell{45mm}{#1}\hskip5mm\vtop{\hsize=108mm\parindent=0pt\strut#2\strut}\hfil}\par\vskip 3pt\Rule\vskip 3pt}
+\newcommand{\GSsize}[2]{\fontsize{#1}{#2}\selectfont}

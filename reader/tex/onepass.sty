@@ -1,0 +1,12 @@
+% onepass.sty: sets this edition in one run of pdfLaTeX. The page numbers and links are read from frozen-aux.tex, the .aux file of a
+% complete build of the same text, the bookmarks from frozen-bookmarks.tex; nothing is written. To rebuild after a change of the text,
+% take out the line \usepackage{onepass} in main.tex and run pdfLaTeX until the references settle.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{onepass}[2026/12/22 one pass from frozen auxiliary files]
+\nofiles
+\let\OnePass@input\@input
+\def\@input#1{\ifnum\pdfstrcmp{#1}{\jobname.aux}=\z@\OnePass@input{frozen-aux.tex}\else\OnePass@input{#1}\fi}
+% #1 destination, #2 number of entries below it (negative: closed), #3 title as a hexadecimal PDF string
+\newcommand{\OnePassBookmark}[3]{\pdfoutline goto name{#1} count #2 {\pdfunescapehex{#3}}}
+\AtEndDocument{\OnePass@input{frozen-bookmarks.tex}}
+\endinput
