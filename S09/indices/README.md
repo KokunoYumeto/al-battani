@@ -46,3 +46,7 @@ xelatex p2_indices.tex
 The fonts are those of the glossary: Linux Libertine O, Amiri, FreeSerif, Frank Ruhl Hofshi, Segoe UI Historic, Ebrima and Noto Serif.
 
 This is not a human proofread.
+
+## Corrections of 22 December 2026
+
+The text was compared line by line with two OCR texts of the scan, and every place where neither reads as this edition does was looked at on the enlarged scan. The page numbers of the entries were checked by looking up the names on the pages they cite (7,147 numbers; 6,483 names found, the others compared with the print). Two corrections came out of it; they are in [scan_corrections_20261222.tsv](scan_corrections_20261222.tsv). The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max.

@@ -26,7 +26,7 @@ The transcription covers all of the notes, from the half-title (p. 189) to the o
 - Greek, Arabic, Hebrew, Syriac and Ethiopic are transcribed in their own scripts, with the vowel signs that are printed. The transliterations follow Nallino's system as printed (*ǵ*, *ḥ*, *ṭ*, *‘*, *’*).
 - Greek, Arabic, Syriac and Hebrew words, numbers, abbreviations and diacritics were read on enlarged images of the scan (400 to 2,400 dpi).
 - The rule over the footnotes is printed 115 points (40.6 mm) long and centred; the edition sets it so.
-- A reading that departs from what one expects is kept as printed and described in the page record. An observation names the line or lines it concerns; `check_observations.py` reports the quoted words that stand on another line of the page. Its five remaining reports quote the context of the observation.
+- A reading that departs from what one expects is kept as printed and described in the page record. An observation names the line or lines it concerns; `check_observations.py` reports the quoted words that stand on another line of the page. Its four remaining reports quote the context of the observation.
 
 **The addenda of Part II.** The Addenda et emendanda printed in the front matter of Part II (pp. XXVII–XXX) that concern these pages are recorded as observations on the pages they concern, with what was checked, and every entry is routed in [S05/versio/corrigenda_routing.tsv](../../S05/versio/corrigenda_routing.tsv); the printed text is kept.
 

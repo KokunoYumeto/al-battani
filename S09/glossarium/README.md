@@ -2,7 +2,7 @@
 
 Nallino's *Glossarium* of al-Battānī's technical vocabulary: Arabic headwords, often vowelled, with their Latin, Greek and Arabic explanations and with references to the pages and lines of the Arabic text (Part III), printed in Arabic-Indic numerals. The edition is diplomatic and line-anchored, in the format of the S07 edition of the notes on the tables: every printed line is one line of the edition, with its hyphenation, its punctuation, its letter-spaced names and its italics, and every line has a stable anchor.
 
-The transcription is complete: pp. 319–358, from the title page of the glossary (p. 319) to the short rule that closes it (p. 358), with the introduction (pp. 319–321) and the entries from ابد to يوم; 40 printed pages, 1,690 anchored lines, 487 observations on the print.
+The transcription is complete: pp. 319–358, from the title page of the glossary (p. 319) to the short rule that closes it (p. 358), with the introduction (pp. 319–321) and the entries from ابد to يوم; 40 printed pages, 1,690 anchored lines, 488 observations on the print.
 
 ## Read
 
@@ -38,7 +38,7 @@ The transcription is complete: pp. 319–358, from the title page of the glossar
 - The zero sign of the tables, which Nallino also prints inside Arabic quotations (p. 328), is transcribed `{0}` and set in `fonts/NallinoSigns.otf`.
 - The signs of the Sun and the Moon (p. 338) are transcribed ⊙ and ☾, as in the Adnotationes (S07).
 - A reversed apostrophe (head on top, tail down to the right) is transcribed ‛ where it is printed: for the hamza of al-Bannā‛ and as the closing mark of an Arabic quotation (p. 345). The ordinary apostrophe ’ has its tail down to the left.
-- A reading that departs from what one expects is kept as printed and described in the page record (for example «دراع» printed without the dot of dhāl on p. 319).
+- A reading that departs from what one expects is kept as printed and described in the page record (for example «الحاصّة» printed without the dot of the khāʾ on p. 328).
 
 **The addenda of Part II.** The Addenda et emendanda printed in the front matter of Part II (p. XXX) that concern these pages are recorded as observations on the pages they concern, with what was checked, and every entry is routed in [S05/versio/corrigenda_routing.tsv](../../S05/versio/corrigenda_routing.tsv); the printed text is kept.
 
@@ -52,3 +52,7 @@ xelatex p2_glossarium.tex
 The fonts are those of S07: Linux Libertine O, Amiri, FreeSerif, Frank Ruhl Hofshi, Segoe UI Historic, Ebrima and Noto Serif.
 
 This is not a human proofread.
+
+## Corrections of 22 December 2026
+
+The text was compared line by line with two OCR texts of the scan, and every place where neither reads as this edition does was looked at on the enlarged scan. Every Arabic and Greek passage was compared with the print, enlarged, beside the typeset page; the page and line numbers of the references were checked against the Arabic text (Part III), and those that differ were looked at again. The corrections, with the text before and after, are in [scan_corrections_20261222.tsv](scan_corrections_20261222.tsv). Several remarks that called a word misprinted were themselves misreadings and have been taken out. The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max.

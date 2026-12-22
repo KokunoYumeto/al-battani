@@ -10,8 +10,7 @@
   "body L1, L2, L4, L26: the shadda and the fatḥa of «المعدَّل» (L1, L2), «معدَّل» (L4) and «الرَّامِي» (L26) are cast as one sign (4.2-4.3 by 4.0-4.2 points), as in «مقوَّم» on p. 344.",
   "body L3: «مُعَدِّلُ» has the kasra under the shadda of the dāl, a fatḥa on the ʿayn and a damma on the final lām.",
   "body L4: the o of «non» is printed open at the top; transcribed as the letter.",
-  "body L6, L8, L9, L17: «٢١» (L6, L9) is a 2 with one crest touching a 1 that rises above it (6.1 points together); «٣٦» (L8, L9) has two crests and a 6 flush with them (7.4-7.6 points), as «٢٦٠» (L17) has one crest and a flush 6.",
-  "body L9: the references «٣٠{12}, ٢١{13}» are printed in this order.",
+  "body L6, L8, L9, L17: «٣١» (L6, L9) is a 3 touching the 1 beside it (6.1 points together); «٣٦» (L8, L9) has two crests and a 6 flush with them (7.4-7.6 points), as «٢٦٠» (L17) has one crest and a flush 6.",
   "body L10: «s v.» is printed without a full stop after the s; transcribed as printed.",
   "body L11: a speck (0.7 point) is printed between «supputatio» and «locorum»; not transcribed.",
   "body L13: «الانتقاليّة» has the shadda alone; «القِرانات» a kasra under the qāf.",
@@ -24,7 +23,8 @@
   "notes_left L2: «ويسمَّى» has a fatḥa with the shadda of the mīm.",
   "notes_left L3: the gloss «(i. e. علم الازياج)» is set inside the Arabic quotation: «تعديلًا» stands left of it, «للوقت المفروض لهذه الصناعة» right of it; given in reading order.",
   "notes_left L4: «علم» is printed with an elongated join (kashīda), not transcribed. No quotation mark is printed before it.",
-  "notes_right L3: the full stop after «الخير» is followed by a reversed apostrophe (2.6 by 3.4 points, head on top, tail down to the right), which closes the quotation; transcribed ‛, as in body L15."
+  "notes_right L3: the full stop after «الخير» is followed by a reversed apostrophe (2.6 by 3.4 points, head on top, tail down to the right), which closes the quotation; transcribed ‛, as in body L15.",
+  "notes_left L2: the first letter of «للكواكب» has the foot of a lām, which does not reach the next letter; one expects «الكواكب»."
  ],
  "source_authority": "Controlling master page image. Embedded text is not the authority for a reading.",
  "transcription_convention": "Source line breaks, hyphenation, quotation signs and word-level type distinctions retained. L numbers count text-bearing lines.",
@@ -76,8 +76,8 @@
     {
      "id": "AB01-PDF0794-body-L006",
      "source_line_no": 6,
-     "tex": "\\hspace*{21.28pt}\\textgreek{ἰσημερινὴ ὥρα}, \\textit{hora aequinoctialis} quae 15° aequatoris complectitur, {\\arabicfont ٢١}\\textsubscript{12}, {\\arabicfont ٤٢}, {\\arabicfont ٤٣}\\textsubscript{9}, {\\arabicfont ٤٥}\\textsubscript{15} etc.",
-     "transcription": "ἰσημερινὴ ὥρα, *hora aequinoctialis* quae 15° aequatoris complectitur, ٢١{sub:12}, ٤٢, ٤٣{sub:9}, ٤٥{sub:15} etc.",
+     "tex": "\\hspace*{21.28pt}\\textgreek{ἰσημερινὴ ὥρα}, \\textit{hora aequinoctialis} quae 15° aequatoris complectitur, {\\arabicfont ٣١}\\textsubscript{12}, {\\arabicfont ٤٢}, {\\arabicfont ٤٣}\\textsubscript{9}, {\\arabicfont ٤٥}\\textsubscript{15} etc.",
+     "transcription": "ἰσημερινὴ ὥρα, *hora aequinoctialis* quae 15° aequatoris complectitur, ٣١{sub:12}, ٤٢, ٤٣{sub:9}, ٤٥{sub:15} etc.",
      "semantic_anchor": null,
      "source_role": "NALLINO_GLOSSARIUM"
     },
@@ -100,8 +100,8 @@
     {
      "id": "AB01-PDF0794-body-L009",
      "source_line_no": 9,
-     "tex": "\\hspace*{21.28pt}\\ArabicRun{مغرب الاعتدال}, {\\arabicfont ٣٦}\\textsubscript{14}. — \\ArabicRun{النَّهار المُعْتَدِل} \\textgreek{ἡ ἰσημερινὴ ἡμέρα}, \\textit{dies aequinoctialis} {\\arabicfont ٣٠}\\textsubscript{12}, {\\arabicfont ٢١}\\textsubscript{13}.",
-     "transcription": "{ar:مغرب الاعتدال}, ٣٦{sub:14}. — {ar:النَّهار المُعْتَدِل} ἡ ἰσημερινὴ ἡμέρα, *dies aequinoctialis* ٣٠{sub:12}, ٢١{sub:13}.",
+     "tex": "\\hspace*{21.28pt}\\ArabicRun{مغرب الاعتدال}, {\\arabicfont ٣٦}\\textsubscript{14}. — \\ArabicRun{النَّهار المُعْتَدِل} \\textgreek{ἡ ἰσημερινὴ ἡμέρα}, \\textit{dies aequinoctialis} {\\arabicfont ٣٠}\\textsubscript{12}, {\\arabicfont ٣١}\\textsubscript{13}.",
+     "transcription": "{ar:مغرب الاعتدال}, ٣٦{sub:14}. — {ar:النَّهار المُعْتَدِل} ἡ ἰσημερινὴ ἡμέρα, *dies aequinoctialis* ٣٠{sub:12}, ٣١{sub:13}.",
      "semantic_anchor": null,
      "source_role": "NALLINO_GLOSSARIUM"
     },
@@ -321,8 +321,8 @@
     {
      "id": "AB01-PDF0794-notes_left-L002",
      "source_line_no": null,
-     "tex": "p. 427) hic est: \\ArabicRun{ويسمَّى استخراج مواضع الكواكب}",
-     "transcription": "p. 427) hic est: {ar:ويسمَّى استخراج مواضع الكواكب}",
+     "tex": "p. 427) hic est: \\ArabicRun{ويسمَّى استخراج مواضع للكواكب}",
+     "transcription": "p. 427) hic est: {ar:ويسمَّى استخراج مواضع للكواكب}",
      "semantic_anchor": null,
      "source_role": "NALLINO_APPARATUS"
     },
