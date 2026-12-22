@@ -119,7 +119,7 @@ The project rules and the 16 session prompts are in [S01/controls/](S01/controls
 
 ## The Chinese translation
 
-巴塔尼《萨比积尺》中文全译本。 A complete translation into modern Chinese, from the Arabic: [the canons and the tables of Part III, 175 pp.](ZH/zij_zh.pdf) and [the number tables of Part II with Chinese heads, 117 pp.](ZH/tables_part2/tables_zh.pdf), with a [guide](ZH/README.md), a [dictionary of 243 terms](ZH/DICTIONARY_ZH.tsv) and a [list of names](ZH/names_zh.tsv). AI-translated by Claude Opus 5.6 at effort max; no person has proofread it. The earlier trilingual selection contains Chinese summaries.
+巴塔尼《萨比积尺》中文全译本。 A complete translation into modern Chinese, from the Arabic: [the canons and the tables of Part III, 176 pp.](ZH/zij_zh.pdf) and [the number tables of Part II with Chinese heads, 117 pp.](ZH/tables_part2/tables_zh.pdf), with a [guide](ZH/README.md), a [dictionary of 243 terms](ZH/DICTIONARY_ZH.tsv) and a [list of names](ZH/names_zh.tsv). AI-translated by Claude Opus 5.6 at effort max; no person has proofread it. The earlier trilingual selection contains Chinese summaries.
 
 ## Earlier work (June 2026)
 

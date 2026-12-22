@@ -275,7 +275,7 @@ def stars(en, errors):
             rows.insert(at, r)
         else:
             rows.append(r)
-    spec = "L{44mm}L{12mm}R{7mm}R{5mm}R{6mm}R{5mm}L{4.7mm}L{18mm}L{29.3mm}"
+    spec = "L{44mm}L{12mm}R{7mm}R{5mm}R{6mm}R{5mm}L{7mm}L{13mm}L{32mm}"
     span = r"\multicolumn{8}{>{\raggedright\arraybackslash}p{98mm}}"
     out = [head("星表", "stars")]
     state = {"open": False, "colhead": None, "page": None, "pending": None}
@@ -362,7 +362,7 @@ def status_1211(en, errors):
     errors += coverage("status_1211", p3, en, lambda r: f"{r['pdf']}:{r['line']}")
     if errors:
         return ""
-    spec = ("R{5mm}L{40mm}L{12mm}" + "R{6.5mm}R{5.5mm}" + "L{3.5mm}" + "R{6.5mm}R{5.5mm}" * 4 + "R{7.8mm}R{5.5mm}" + "L{13mm}L{53.7mm}")
+    spec = ("R{5mm}L{40mm}L{12mm}" + "R{6.5mm}R{5.5mm}" + "L{6mm}" + "R{6.5mm}R{5.5mm}" * 4 + "R{7.8mm}R{5.5mm}" + "L{13mm}L{51.2mm}")
     heads = ("距赤道的距离", "在中天的高度",
              "在地上停留时间的一半", "与它们同时中天的度",
              "与它们同升的度", "与它们同没的度")

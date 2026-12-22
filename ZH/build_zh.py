@@ -309,7 +309,7 @@ def main():
             carry = ""
             last_page = pages[-1] if pages else last_page
             text = "".join(b["text"])
-            notes = r"\textsuperscript{,}".join(r"\footnote{" + inline(x) + "}" for x in b["notes"])
+            notes = (r"\xeCJKnobreak " if b["notes"] else "") + r"\textsuperscript{,}".join(r"\footnote{" + inline(x) + "}" for x in b["notes"])
             if b["kind"] == "h":
                 body.append(r"\ChapterHead{" + inline(text) + "}{" + f"{n:02d}" + "}{" + mark + "}{" + notes + "}")
             elif b["kind"] == "s":
