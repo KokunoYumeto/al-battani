@@ -7,7 +7,7 @@
  "blank": false,
  "signature": null,
  "observations": [
-  "body L28: «11° 2/8» is printed so: the denominator has the closed form of 8, unlike the 3 of «5° 2/3» before it.",
+  "body L28: the 3 of «11° 2/3» is filled with ink and looks like an 8.",
   "body L29: the h of «14ʰ» is printed in italic, raised.",
   "notes_left L1: «Veneri 43ᵖ 1/2» is printed so; the radius of the epicycle of Venus is 43ᵖ 10′ in the table of p. 244."
  ],
@@ -237,8 +237,8 @@
     {
      "id": "AB01-PDF0705-body-L028",
      "source_line_no": 28,
-     "tex": "curium vespere 11° $\\qfrac{2}{8}$. Factae sunt hae observationes in climate Phoeniciae, cuius longissimus",
-     "transcription": "curium vespere 11° {sfrac:2/8}. Factae sunt hae observationes in climate Phoeniciae, cuius longissimus",
+     "tex": "curium vespere 11° $\\qfrac{2}{3}$. Factae sunt hae observationes in climate Phoeniciae, cuius longissimus",
+     "transcription": "curium vespere 11° {sfrac:2/3}. Factae sunt hae observationes in climate Phoeniciae, cuius longissimus",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },

@@ -11,7 +11,7 @@
   "body L5: the second t of «Supputatio» is printed broken.",
   "body L6: the o of «quolibet» is printed broken.",
   "body L10: the final e of «sexagesimae» is printed without its bar, like c.",
-  "body L23: «Mercurio 8/4» is printed so, with 8 for 3: the inclination of Mercury's deferent is 3/4 of a degree (45′, L25-L26)."
+  "body L23: the 3 of «Mercurio 3/4» is filled with ink and looks like an 8; the inclination of Mercury's deferent is 3/4 of a degree (45′, L25-L26)."
  ],
  "source_authority": "Controlling master page image. Embedded text is not the authority for a reading.",
  "transcription_convention": "Source line breaks, hyphenation, quotation signs and word-level type distinctions retained. L numbers count text-bearing lines.",
@@ -199,8 +199,8 @@
     {
      "id": "AB01-PDF0703-body-L023",
      "source_line_no": 23,
-     "tex": "T. I, p. 116, iubet auctor Veneri $\\qfrac{1}{6}$, Mercurio $\\qfrac{8}{4}$ accipi partium sexagesimarum quas ex",
-     "transcription": "T. I, p. 116, iubet auctor Veneri {sfrac:1/6}, Mercurio {sfrac:8/4} accipi partium sexagesimarum quas ex",
+     "tex": "T. I, p. 116, iubet auctor Veneri $\\qfrac{1}{6}$, Mercurio $\\qfrac{3}{4}$ accipi partium sexagesimarum quas ex",
+     "transcription": "T. I, p. 116, iubet auctor Veneri {sfrac:1/6}, Mercurio {sfrac:3/4} accipi partium sexagesimarum quas ex",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },
