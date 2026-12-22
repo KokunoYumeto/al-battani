@@ -4,6 +4,7 @@ No new target-language translation is generated. System fonts are not distribute
 from pathlib import Path
 import hashlib,json,os,re,shutil,subprocess,tempfile
 import fitz
+nopath=lambda b:re.sub(rb'[A-Z]:[\\/]Users[\\/][^\\/\r\n]{1,20}[\\/]AppData[\\/]Local[\\/](Programs[\\/])?MiKTeX',b'<MiKTeX>',b)      # no local folder names in the receipts
 R=Path(__file__).resolve().parents[1];name='S01_CRITICAL_NOTES_v003'
 notes=json.loads((R/'ledgers/critical_findings.json').read_text())
 changes=json.loads((R/'ledgers/v003_changes.json').read_text())
@@ -90,9 +91,9 @@ for label in ['A','B']:
   wd=Path(td);shutil.copyfile(R/'tex'/f'{name}.tex',wd/f'{name}.tex')
   for run in [1,2]:
    cp=subprocess.run(['xelatex','-interaction=nonstopmode','-halt-on-error',f'{name}.tex'],cwd=wd,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
-   (R/'receipts'/f'critical_build_{label}_pass{run}.txt').write_bytes(cp.stdout)
+   (R/'receipts'/f'critical_build_{label}_pass{run}.txt').write_bytes(nopath(cp.stdout))
    if cp.returncode:raise RuntimeError(cp.stdout.decode(errors='replace')[-5000:])
-  data=(wd/f'{name}.pdf').read_bytes();log=(wd/f'{name}.log').read_text();(R/'receipts'/f'critical_build_{label}.log').write_text(log)
+  data=(wd/f'{name}.pdf').read_bytes();log=(wd/f'{name}.log').read_text();(R/'receipts'/f'critical_build_{label}.log').write_text(nopath(log.encode()).decode())
   d=fitz.open(stream=data,filetype='pdf')
   receipts.append({'build':label,'passes':2,'clean_directory':True,'pdf_sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'pages':len(d),'missing_characters':log.count('Missing character'),'overfull_boxes':log.count('Overfull'),'font_warnings':log.count('Font Warning'),'raster_hashes_36dpi':{str(i+1):hashlib.sha256(d[i].get_pixmap(matrix=fitz.Matrix(.5,.5)).samples).hexdigest() for i in range(len(d))}})
   if label=='B':(R/'pdf'/f'{name}.pdf').write_bytes(data)

@@ -1,6 +1,7 @@
 """Two clean, two-pass XeLaTeX builds. Requires system fonts; embeds but never distributes font files."""
 from pathlib import Path
-import os,subprocess,tempfile,hashlib,json,shutil,sys
+import os,re,subprocess,tempfile,hashlib,json,shutil,sys
+nopath=lambda b:re.sub(rb'[A-Z]:[\\/]Users[\\/][^\\/\r\n]{1,20}[\\/]AppData[\\/]Local[\\/](Programs[\\/])?MiKTeX',b'<MiKTeX>',b)      # no local folder names in the receipts
 import fitz
 R=Path(__file__).resolve().parents[1]; name='S01_NALLINO_SOURCE_v003'
 subprocess.run([sys.executable,str(R/'scripts/build_edition.py')],check=True)
@@ -11,9 +12,9 @@ for label in ['A','B']:
   wd=Path(td);shutil.copyfile(R/'tex'/f'{name}.tex',wd/f'{name}.tex')
   for run in [1,2]:
    cp=subprocess.run(['xelatex','-interaction=nonstopmode','-halt-on-error',f'{name}.tex'],cwd=wd,env=ENV,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,check=True)
-   (R/'receipts'/f'build_{label}_pass{run}.txt').write_bytes(cp.stdout)
+   (R/'receipts'/f'build_{label}_pass{run}.txt').write_bytes(nopath(cp.stdout))
   data=(wd/f'{name}.pdf').read_bytes();log=(wd/f'{name}.log').read_text()
-  (R/'receipts'/f'build_{label}.log').write_text(log)
+  (R/'receipts'/f'build_{label}.log').write_text(nopath(log.encode()).decode())
   doc=fitz.open(stream=data,filetype='pdf')
   raster_hashes={str(i+1):hashlib.sha256(doc[i].get_pixmap(matrix=fitz.Matrix(.5,.5)).samples).hexdigest() for i in range(len(doc))}
   results.append({'build':label,'clean_directory':True,'passes':2,'pdf_sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data),'pages':len(doc),'missing_characters':log.count('Missing character'),'overfull_boxes':log.count('Overfull'),'source_line_overflows':log.count('SOURCEWIDTH'),'font_warnings':log.count('Font Warning'),'raster_hashes_36dpi':raster_hashes})
