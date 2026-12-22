@@ -11,9 +11,9 @@
   "body L10, L23, L28: the hyphens of «Bouché-Le-», «Pseudo-Procli» and «Pseudo-Ptolemaeus» are printed longer, like en dashes; transcribed -.",
   "body L13-L15, L36: the Syriac words are printed in Serto type, with the plural points over ܩ and over ܪ; set in the Syriac font of the edition.",
   "body L23: «Ὑπόκενται» is printed so.",
-  "body L24: «ζοδιακῷ» and «κύκλω» are printed so.",
+  "body L24: «ζοδιακῷ» is printed so, for ζῳδιακῷ.",
   "body L26: the stigma of «λϛʹ» (36) is printed in the form of a final sigma.",
-  "body L29: «τά» and «ἑκάστω» are printed so.",
+  "body L29: the grave accent of «τὰ» and the iota subscript of «ἑκάστῳ» are printed small.",
   "body L31: the d of «quemdam» is printed broken (its stem and a point).",
   "body L34: the x of «fixas» is printed broken.",
   "body L24: Nallino's addenda et emendanda in Part II (p. XXX; AB01-PDF0447-body-L026) read «ζωδιακῷ» for the printed «ζοδιακῷ», which is kept.",
@@ -213,8 +213,8 @@
     {
      "id": "AB01-PDF0761-body-L024",
      "source_line_no": 24,
-     "tex": "\\textgreek{δεκανοῖς οἱ εἰρημένοι ἐν τῷ ζοδιακῷ κύκλω παρανατέλλοντες} « subiacent his decanis [stellae] quae",
-     "transcription": "δεκανοῖς οἱ εἰρημένοι ἐν τῷ ζοδιακῷ κύκλω παρανατέλλοντες « subiacent his decanis [stellae] quae",
+     "tex": "\\textgreek{δεκανοῖς οἱ εἰρημένοι ἐν τῷ ζοδιακῷ κύκλῳ παρανατέλλοντες} « subiacent his decanis [stellae] quae",
+     "transcription": "δεκανοῖς οἱ εἰρημένοι ἐν τῷ ζοδιακῷ κύκλῳ παρανατέλλοντες « subiacent his decanis [stellae] quae",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },
@@ -253,8 +253,8 @@
     {
      "id": "AB01-PDF0761-body-L029",
      "source_line_no": 29,
-     "tex": "\\textgreek{δυνεύει τά παρανατέλλοντα ἑκάστω δεκανῷ δηλοῦν τὴν προαίρεσιν τοῦ γεννωμένου καὶ τὴν τέχνην ἣν}",
-     "transcription": "δυνεύει τά παρανατέλλοντα ἑκάστω δεκανῷ δηλοῦν τὴν προαίρεσιν τοῦ γεννωμένου καὶ τὴν τέχνην ἣν",
+     "tex": "\\textgreek{δυνεύει τὰ παρανατέλλοντα ἑκάστῳ δεκανῷ δηλοῦν τὴν προαίρεσιν τοῦ γεννωμένου καὶ τὴν τέχνην ἣν}",
+     "transcription": "δυνεύει τὰ παρανατέλλοντα ἑκάστῳ δεκανῷ δηλοῦν τὴν προαίρεσιν τοῦ γεννωμένου καὶ τὴν τέχνην ἣν",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },

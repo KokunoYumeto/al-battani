@@ -7,9 +7,9 @@
  "blank": false,
  "signature": null,
  "observations": [
-  "body L3-L5: the Arabic verses are transcribed with the vowel signs as printed; the third verse has no vowel on the ت of أكتبرح, the second none on the first ي of يليز and on the hamza of وهاء.",
+  "body L3-L5: the Arabic verses are transcribed with the vowel signs as printed; the third verse has no vowel on the ت of أكتبرح, the second none on the first ي of يليز.",
   "body L8: «zabaḥ» is printed with a dot under the h, against the ه of زبه in the verse (h = 5).",
-  "body L11: the Syriac word is printed in Serto with a vowel sign over the resh, transcribed as zqapha.",
+  "body L11: the Syriac word is printed in Serto with a vowel sign over the resh, transcribed as zqapha, and a line over the alaph (L13), the sign of a silent letter.",
   "body L18: «adp. C» is printed so, for «adn. C»."
  ],
  "source_authority": "Controlling master page image. Embedded text is not the authority for a reading.",
@@ -38,16 +38,16 @@
     {
      "id": "AB01-PDF0652-body-L003",
      "source_line_no": 3,
-     "tex": "\\CenterLine{\\makebox[56mm][c]{\\textarabic{يَنَّيرَ آ فَابْرَائرَدْ وَمَرْصَدِ}}\\hspace{8mm}\\makebox[56mm][c]{\\textarabic{وَمَنْ يُرِدْ مَدْخَلَ شَهْرٍ يُنْشِدِ}}}",
-     "transcription": "وَمَنْ يُرِدْ مَدْخَلَ شَهْرٍ يُنْشِدِ | يَنَّيرَ آ فَابْرَائرَدْ وَمَرْصَدِ",
+     "tex": "\\CenterLine{\\makebox[56mm][c]{\\textarabic{يَنَّيْرَ آ فَابْرَائرَدْ وَمَرْصَدِ}}\\hspace{8mm}\\makebox[56mm][c]{\\textarabic{وَمَنْ يُرِدْ مَدْخَلَ شَهْرٍ يُنْشِدِ}}}",
+     "transcription": "وَمَنْ يُرِدْ مَدْخَلَ شَهْرٍ يُنْشِدِ | يَنَّيْرَ آ فَابْرَائرَدْ وَمَرْصَدِ",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },
     {
      "id": "AB01-PDF0652-body-L004",
      "source_line_no": 4,
-     "tex": "\\CenterLine{\\makebox[56mm][c]{\\textarabic{يلْيُزْ أَغُشْتَجَّ شُتَنْبِرَوْ فُهِ}}\\hspace{8mm}\\makebox[56mm][c]{\\textarabic{أَبْرِيلَ زِ مَايَبْ وَهَاء يُنْيُهِ}}}",
-     "transcription": "أَبْرِيلَ زِ مَايَبْ وَهَاء يُنْيُهِ | يلْيُزْ أَغُشْتَجَّ شُتَنْبِرَوْ فُهِ",
+     "tex": "\\CenterLine{\\makebox[56mm][c]{\\textarabic{يلْيُزْ أَغُشْتَجَّ شُتَنْبِرَوْ فُهِ}}\\hspace{8mm}\\makebox[56mm][c]{\\textarabic{أَبْرِيلَ زِ مَايَبْ وَهَاءَ يُنْيُهِ}}}",
+     "transcription": "أَبْرِيلَ زِ مَايَبْ وَهَاءَ يُنْيُهِ | يلْيُزْ أَغُشْتَجَّ شُتَنْبِرَوْ فُهِ",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },
@@ -118,8 +118,8 @@
     {
      "id": "AB01-PDF0652-body-L013",
      "source_line_no": 13,
-     "tex": "his repetita sunt: \\textit{teshrī qdem} (vel \\textit{qdīm}), \\textit{teshrī ḥrāy} (\\textsyriac{ܐܚܪܳܝ}), \\textit{kānūn qdem} (vel \\textit{qdīm}), \\textit{kānūn}",
-     "transcription": "his repetita sunt: *teshrī qdem* (vel *qdīm*), *teshrī ḥrāy* (ܐܚܪܳܝ), *kānūn qdem* (vel *qdīm*), *kānūn*",
+     "tex": "his repetita sunt: \\textit{teshrī qdem} (vel \\textit{qdīm}), \\textit{teshrī ḥrāy} (\\textsyriac{ܐ}̄\\textsyriac{ܚܪܳܝ}), \\textit{kānūn qdem} (vel \\textit{qdīm}), \\textit{kānūn}",
+     "transcription": "his repetita sunt: *teshrī qdem* (vel *qdīm*), *teshrī ḥrāy* (ܐ̄ܚܪܳܝ), *kānūn qdem* (vel *qdīm*), *kānūn*",
      "semantic_anchor": null,
      "source_role": "NALLINO_ADNOTATIONES"
     },

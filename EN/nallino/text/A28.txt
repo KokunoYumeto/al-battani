@@ -43,7 +43,7 @@ Other equinoctial and solstitial observations of the Arabs, made at Damascus and
 @f 302.1 0302nl001..0302nl003
 A word that Rudloff and Hochheim, al-Jaghmīnī pp. 238, 240, 248 and in many places, translate «Rectification».
 @f 302.2 0302nl004..0302nl009
-But when the moon and the other planets are concerned, al-Battānī almost always uses the word الحاصة *al-ḥāṣṣa*, «the [motion] falling to [the planet]», as does al-Bīrūnī, *India* (see Sachau's note in the translation, II, 363); others the word الخاصة *al-khāṣṣa*, «the proper or peculiar [motion]».
+But when the moon and the other planets are concerned, al-Battānī almost always uses the word الحاصّة *al-ḥāṣṣa*, «the [motion] falling to [the planet]», as does al-Bīrūnī, *India* (see Sachau's note in the translation, II, 363); others the word الخاصّة *al-khāṣṣa*, «the proper or peculiar [motion]».
 @f 302.3 0302nl010..0302nl012
 In present-day astronomy the angle that the radius vector makes with the major axis of the elliptical orbit is called the *true anomaly*.
 @p 0302b020..0302b025
@@ -83,7 +83,7 @@ But in his formula the hundredths of the seconds are not absolutely certain.
 @p 0304b007
 II. — *The method of computing the longitude of the apogee of the sun.*
 @p 0304b008..0304b020
-As he himself admits on p. 43, l. 11, al-Battānī follows the method of Ptolemy, which depends on knowing the equinoxes and the summer solstice, and also the length of the tropical year, from which the mean daily motion of the sun is derived. Let the mean motion of the sun in the spring of a given year be *v*, in the following summer *a*; the eccentricity of the orbit of the sun, or the greatest anomaly, is $FE = \sqrt{FS^2 + ES^2}$, where from al-Battānī's proof, with the radius of the eccentric = 60ᵖ = *R*, it is clear that
+As he himself admits on p. 43, l. 11, al-Battānī follows the method of Ptolemy, which depends on knowing the equinoxes and the summer solstice, and also the length of the tropical year, from which the mean daily motion of the sun is derived. Let the mean motion of the sun in the spring of a given year be *v*, in the following summer *a*; the eccentricity of the orbit of the sun, or the greatest anomaly, is $FE = \sqrt{\overline{FS}^2 + \overline{ES}^2}$, where from al-Battānī's proof, with the radius of the eccentric = 60ᵖ = *R*, it is clear that
 \[ FS = \sin\Bigl[v - \Bigl(90^\circ + \frac{(v + a) - 180^\circ}{2}\Bigr)\Bigr] = \sin\frac{v - a}{2}, \]
 \[ ES = \sin\frac{(v + a) - 180^\circ}{2} = -\cos\frac{v + a}{2}. \]
 We can therefore write:

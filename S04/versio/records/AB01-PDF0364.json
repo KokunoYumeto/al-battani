@@ -8,7 +8,7 @@
  "signature": null,
  "margin_locators": [],
  "observations": [
-  "body L1-L4: the upper right corner of the leaf is lost in the master scan: the scan is blank there, along a line that runs from x 451 pt at the rule under the running head (whose page number 275 is lost with it) to x 459 pt at L4, and the ends of L1-L4, 35 to 42 pt of print each (about eight letters), are lost. The visible text is transcribed and a light grey bar marks each lost end, its length that of the lost print at the scale of the edition; nothing is supplied. After «paulo» (L1) only the left side of a round letter of x-height is left at the edge (x 452.1-453.5 pt). The sense asks for «dimidium» there (7/24 of 2° is 35′, a little more than half a degree, and L2 goes on «et saepe ne dimidium quidem attingunt»), and for «provenit error» and «luminarium» at the ends of L3 and L4; the lost end of L2 opened the parenthesis that «ab)» closes in L3. The master scan is the Internet Archive file of the three parts (the same bytes); no second copy of Part I has been found to supply the lost ends.",
+  "body L1-L4: the upper right corner of the leaf is lost in the master scan: the scan is blank there, along a line that runs from x 451 pt at the rule under the running head (whose page number 275 is lost with it) to x 459 pt at L4, and the ends of L1-L4, 35 to 42 pt of print each (about eight letters), are lost. The ends «dimidium» (L1), «ab (vel» (L2), «provenit error;» (L3) and «luminarium.» (L4) are supplied from other copies of the printed book: Google Books gives the text of this page in eight scanned copies (among them IztAAQAAMAAJ, z5U1AQAAMAAJ and sdQnAQAAIAAJ), and it was read there as text on 22 December 2026, not from the page image. The dash at the end of L4 stands in the text of one of them (VIjM-bcciP8C), there after «Schiaparelli.]», and fits the length of the gap (about 32 pt, the width of «um. —»).",
   "body L5, L7-L8, L18-L20, L33-L35: heavy brackets close Schiaparelli's addition begun on p. 274, L24 (L5) and open and close those of a) (L8, L18) and b) (L20, L33); the addition of c), begun in L35, goes on to p. 276. The dashes after «a)», «b)» and «c)» measure 10.1, 9.2 and 9.6 pt, those of «39—pag.» and «22—pag.» 9.7 and 9.2 pt, those before «Schiaparelli» (L18, L33) 10.1 and 10.2 pt; «al–Battānī» (L8) is letter-spaced, with a long dash (5.3 pt).",
   "body L8-L16: the first figure stands on the right of these lines and is redrawn from the print: the shadow about O (radius 52.9 pt), its outline printed with two gaps, at the upper right and on the right, which are kept; the Moon at a, b and c (radius 16.4 pt), a and c touching the shadow inside, within 0.6 pt; the path of the Moon, solid from a to c and dashed beyond, dash by dash; the line from A through K and b to O, with the dot at O; the italic letters. AK = 12.6 pt, the radius of the shadow less Ob and the radius of the Moon; ab and bc measure 26.8 and 26.9 pt, so bc is half the path ca.",
   "body L10, L12, L16-L17: the t's of «totalitatis» (L10), of «talis» (L12) and the second t of «totam» (L16) print without their crossbars, like an l; the m of «minuta» (L11) and of «moram» (L17) prints broken, like ın. A speck below the line before «98» (L10), 1.2 by 2.6 pt, is not a comma.",
@@ -26,8 +26,8 @@
     {
      "id": "AB01-PDF0364-body-L001",
      "source_line_no": null,
-     "tex": "elongatio pendit a sola aequatione Solis, et summum 2° est; ergo eius $\\qfrac{7}{24}$ paulo \\textcolor{black!22}{\\rule[-.2ex]{19.2mm}{1.6ex}}",
-     "transcription": "elongatio pendit a sola aequatione Solis, et summum 2° est; ergo eius {sfrac:7/24} paulo {lost:19.2}",
+     "tex": "elongatio pendit a sola aequatione Solis, et summum 2° est; ergo eius $\\qfrac{7}{24}$ paulo dimidium",
+     "transcription": "elongatio pendit a sola aequatione Solis, et summum 2° est; ergo eius {sfrac:7/24} paulo dimidium",
      "semantic_anchor": null,
      "margin_locator": null,
      "printed_line_number": null,
@@ -36,8 +36,8 @@
     {
      "id": "AB01-PDF0364-body-L002",
      "source_line_no": null,
-     "tex": "gradum excedunt, et saepe ne dimidium quidem attingunt. Unde consequitur re vera \\textcolor{black!22}{\\rule[-.2ex]{17.8mm}{1.6ex}}",
-     "transcription": "gradum excedunt, et saepe ne dimidium quidem attingunt. Unde consequitur re vera {lost:17.8}",
+     "tex": "gradum excedunt, et saepe ne dimidium quidem attingunt. Unde consequitur re vera \\textit{ab} (vel",
+     "transcription": "gradum excedunt, et saepe ne dimidium quidem attingunt. Unde consequitur re vera *ab* (vel",
      "semantic_anchor": null,
      "margin_locator": null,
      "printed_line_number": null,
@@ -46,8 +46,8 @@
     {
      "id": "AB01-PDF0364-body-L003",
      "source_line_no": null,
-     "tex": "loca circa \\textit{ab}) esse puncta in quibus, a neglectis iis $\\qfrac{7}{24}$ elongationis, maximus proveni\\textcolor{black!22}{\\rule[-.2ex]{17.3mm}{1.6ex}}",
-     "transcription": "loca circa *ab*) esse puncta in quibus, a neglectis iis {sfrac:7/24} elongationis, maximus proveni{lost:17.3}",
+     "tex": "loca circa \\textit{ab}) esse puncta in quibus, a neglectis iis $\\qfrac{7}{24}$ elongationis, maximus provenit error;",
+     "transcription": "loca circa *ab*) esse puncta in quibus, a neglectis iis {sfrac:7/24} elongationis, maximus provenit error;",
      "semantic_anchor": null,
      "margin_locator": null,
      "printed_line_number": null,
@@ -56,8 +56,8 @@
     {
      "id": "AB01-PDF0364-body-L004",
      "source_line_no": null,
-     "tex": "hic autem $\\qfrac{1}{8}$ gradus vel $\\qfrac{1}{4}$ horae circiter (1) est in motu relativo duorum luminari\\textcolor{black!22}{\\rule[-.2ex]{16.1mm}{1.6ex}}",
-     "transcription": "hic autem {sfrac:1/8} gradus vel {sfrac:1/4} horae circiter (1) est in motu relativo duorum luminari{lost:16.1}",
+     "tex": "hic autem $\\qfrac{1}{8}$ gradus vel $\\qfrac{1}{4}$ horae circiter (1) est in motu relativo duorum luminarium. —",
+     "transcription": "hic autem {sfrac:1/8} gradus vel {sfrac:1/4} horae circiter (1) est in motu relativo duorum luminarium. —",
      "semantic_anchor": null,
      "margin_locator": null,
      "printed_line_number": null,

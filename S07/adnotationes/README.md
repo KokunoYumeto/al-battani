@@ -40,3 +40,7 @@ xelatex p2_adnotationes.tex
 The fonts are Linux Libertine O, Amiri, FreeSerif (Greek and the astronomical signs), Frank Ruhl Hofshi (Hebrew), Segoe UI Historic (Syriac), Ebrima (Ethiopic) and Noto Serif (the capitulum ⸿ of the Spanish quotations).
 
 This is not a human proofread.
+
+## Corrections of 22 December 2026
+
+The text was compared line by line with two OCR texts of the scan, and every place where both read otherwise was looked at on the enlarged scan. The formulas, the marks of degrees, minutes and seconds that neither OCR text confirms, the tables and every word in Arabic, Greek or Syriac letters were looked at enlarged as well. The corrections, with the text before and after, are in [scan_corrections_20261222.tsv](scan_corrections_20261222.tsv). The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max.

@@ -47,3 +47,7 @@ xelatex p1_versio.tex
 The fonts are Linux Libertine O, Amiri and FreeSerif (Greek), with those of the shared preamble.
 
 This is AI-integrated work; no person has reviewed it.
+
+## Corrections of 22 December 2026
+
+The text was compared line by line with two OCR texts of the scan, and every place where both read otherwise was looked at on the enlarged scan. The formulas, the marks of degrees, minutes and seconds that neither OCR text confirms, the tables and every word in Arabic, Greek or Syriac letters were looked at enlarged as well. The corrections, with the text before and after, are in [scan_corrections_20261222.tsv](scan_corrections_20261222.tsv). The comparison and the corrections were made by AI: Claude Opus 5.6 (Anthropic) at effort max.

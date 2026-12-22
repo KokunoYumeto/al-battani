@@ -159,7 +159,7 @@ GAPS = [  # id, scope, gap, exact boundary, in its place, record
     ("G06", "AB01", "no reading of S01 by a second agent or a person",
      "master PDF 1-89 (S01 v003)", "on 22 December 2026 the text of S01 was compared line by line with two OCR texts of "
      "the scan, every place where both read otherwise and every word in Arabic, Greek and Syriac letters was looked at "
-     "on the enlarged scan, and 119 corrections were entered (Claude Opus 5.6 at effort max)",
+     "on the enlarged scan, and 121 corrections were entered (Claude Opus 5.6 at effort max)",
      "S01/ledgers/scan_corrections_20261222.tsv"),
     ("G07", "AB02", "the manuscript not consulted",
      "Ankara, Ismail Saib 199/2, ff. 27v-42v (the unique manuscript)",

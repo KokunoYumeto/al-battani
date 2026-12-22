@@ -67,7 +67,7 @@ and, when the anomaly lies between 90° and 180°[^n],
 @fig AB01-PDF0343-F01 AB01-PDF0343-body-F01
 @p 0343b003..0343b011
 Ptolemy does not have these formulas; but they are very easily deduced by this construction. Let E be the centre of the earth and of the ecliptic, F the centre of the eccentric, G the place of the moon, so that HG is an anomaly less than 90 degrees; plainly
-\[ EG = \sqrt{(AE + AM)^{2} + MG^{2}}\,. \]
+\[ EG = \sqrt{(AE + AM)^{2} + \overline{MG}^{2}}\,. \]
 Into this formula let the values
 \[ AM = \frac{AG \times \cos HAG}{R} = \frac{e\cos\psi}{R}, \]
 \[ MG = \frac{AG \times \cos MGA}{R} = \frac{e\sin\psi}{R}, \]
