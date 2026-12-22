@@ -8,7 +8,7 @@ The English should say everything the Arabic says, in the order in which al-Batt
 
 - **Every sentence is translated.** Nothing is summarised or left out, and no explanation is worked into the text. Every number, example and step of a procedure stands as al-Battānī gives it. Each paragraph of the English carries the anchors of the Arabic lines it translates. A script checks that every line of the Arabic text is covered once.
 - **Modern English, not the English of older translations.** Short sentences where the Arabic chains clauses with *wa-* and *fa-*. No archaisms, and no calques of Latin syntax. Mathematical statements are put the way a reader of today expects them, without changing what they say: «multiply it by itself» stays a multiplication, a sine stays «the half of the chord of twice the arc» where al-Battānī defines it so, and is called the sine once he has defined it.
-- **Exact technical terms, used consistently.** One English term for each Arabic term, recorded in [glossary.tsv](glossary.tsv) with Nallino's Latin equivalent. Where an English term is not self-explanatory, the glossary says what it means. The standard modern name is used where it means exactly the same thing: «the ecliptic» for *falak al-burūj*, «the equator» for *falak muʿaddil al-nahār*. A literal rendering is used where al-Battānī's notion differs from the modern one: «the horizontal shadow» and «the vertical shadow» for *al-ẓill al-mabsūṭ* and *al-ẓill al-qāʾim*, not cotangent and tangent.
+- **Exact technical terms, used consistently.** One English term for each Arabic term, recorded in [glossary.tsv](glossary.tsv) with Nallino's Latin equivalent and, where one was found, a place in a standard work in English that uses the term or explains the thing (see [The works cited in the glossary](#the-works-cited-in-the-glossary)). Where an English term is not self-explanatory, the glossary says what it means. The standard modern name is used where it means exactly the same thing: «the ecliptic» for *falak al-burūj*, «the equator» for *falak muʿaddil al-nahār*. A literal rendering is used where al-Battānī's notion differs from the modern one: «the horizontal shadow» and «the vertical shadow» for *al-ẓill al-mabsūṭ* and *al-ẓill al-qāʾim*, not cotangent and tangent.
 - **Numbers in numerals.** Al-Battānī writes most numbers in words. The translation gives them in figures with their units (23° 35′, 365 days 5 hours), since the value is what matters and figures are easier to check. Sexagesimal fractions keep their places as written (minutes, seconds, thirds).
 - **Figures.** The figures are redrawn from the measurements made for the Arabic edition, at the printed size and in the printed orientation. Their letters are transliterated (ا A, ب B, ج G, د D, ه H, و W, ز Z, ح Ḥ, ط Ṭ, ي Y, ك K, ل L, م M, ن N, س S, ع ʿ, ف F, ص Ṣ, ق Q, ر R, ش Sh, ت T, ث Th, خ Kh, ذ Dh, ض Ḍ, ظ Ẓ, غ Gh, and لا, lām-alif, LA), and the words on them are translated. Dark halves are hatched as printed. A figure that fills most of a page stands at the top of a page, with its notes under it.
 - **Brackets for additions.** Words that the English needs only to be grammatical are not marked. Words added for the sense stand in square brackets, sparingly.
@@ -23,6 +23,16 @@ The English should say everything the Arabic says, in the order in which al-Batt
 - [tools/sources.py](tools/sources.py) writes, for any chapter, the Arabic lines and Nallino's Latin of the same chapter in reading order. This is the working view for translating and checking a chapter.
 
 The work runs chapter by chapter. First the Arabic is read with Nallino's apparatus, then translated paragraph by paragraph. Each paragraph is compared with Nallino's Latin. Every number is checked against the Arabic. Then the chapter is reread once as English.
+
+## The works cited in the glossary
+
+The column «reference» leads to one of these works. Where it uses another word than this translation, that word stands in brackets. A term without a reference was found in none of them; its English follows the Arabic.
+
+- **van Dalen:** Benno van Dalen, *Ptolemaic Tradition and Islamic Innovation: The Astronomical Tables of Kūshyār ibn Labbān* (Ptolemaeus Arabus et Latinus, Texts 2), Turnhout: Brepols, 2021. Open access at [ptolemaeus.badw.de](https://ptolemaeus.badw.de/publications). Cited from its glossary of Arabic terms, pp. 553–565.
+- **Wright:** al-Bīrūnī, *The Book of Instruction in the Elements of the Art of Astrology*, translated by R. Ramsay Wright, London: Luzac, 1934. Cited by section.
+- **Sachau:** al-Bīrūnī, *The Chronology of Ancient Nations*, translated by C. Edward Sachau, London, 1879.
+- **Dreyer:** J. L. E. Dreyer, *History of the Planetary Systems from Thales to Kepler*, Cambridge University Press, 1906.
+- **Allen:** Richard Hinckley Allen, *Star-Names and Their Meanings*, New York, 1899.
 
 ## Status
 
@@ -43,7 +53,7 @@ Al-Battānī's astrological history, *Kitāb fī dalāʾil al-qirānāt wa-l-kus
 | `tables/*.tsv`, `build_tables.py` | the English of the tables of Part III, one file per table, keyed to the rows transcribed in [S13](../S13/); `build_tables.py` checks that every row is translated once and sets the tables with their numbers from S13 |
 | `alignment.tsv` | every block of the English with its Arabic lines and pages |
 | `tables_part2/` | the tables of Part II that Part III does not print, with English in place of Nallino's Latin heads ([README](tables_part2/README.md)) |
-| `glossary.tsv` | the technical terms: Arabic, transliteration, English, Nallino's Latin |
+| `glossary.tsv` | the technical terms: Arabic, transliteration, English, Nallino's Latin, a note, a reference |
 | `tools/sources.py` | the Arabic and Nallino's Latin of a chapter side by side |
 | `checks/rules.py` | numerical checks of the mathematical claims in the notes (chapters 12, 18, 24, 25, 28, 30, 32, 33, 36, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 50, 51, 52, 53, 54, 55, 56 and 57, with the short chapters after 57, the date of the star catalogue and the latitude of the tables of 1211), with their output in `rules.out.txt` |
 | `checkpoint.json` | the chapters done and a checksum over the chapter files |
