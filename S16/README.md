@@ -13,7 +13,7 @@ Each volume opens with a cover that names the commit of its sources and a conten
 
 **Bound again on 10 December 2026.** The two volumes were assembled again from the current parts with `assemble.py --commit 9242f7f`, the last commit that changed a bound part. In the Latin volume, the weekday-sign tables of Part II (pp. 7-8), the equation tables (pp. 78-83) and the mean-motion tables of pp. 104 and 107 were set again with wider or narrower columns, so that no head runs past its column and no table past the text block; their numbers and words are unchanged. The Arabic volume now has the reading of 23 October on p. 188 of Part III (page 198 of the volume); the covers name the AI models of the transcriptions with their settings; no other page changed. `volumes.tsv`, the inspection images and `MANIFEST_SHA256.tsv` describe the current files; the cold audit, `checkpoint.json` and the receipts record the state at commit 8ce5021.
 
-**Bound again on 22 December 2026** with `assemble.py --commit 6ff0a4f`, after the corrections of that day to S01–S05 and S07 (the file `scan_corrections_20261222.tsv` of each part; links in the [README](../README.md)). The Latin volume has the same pages and bookmarks as before.
+**Bound again on 22 December 2026** with `assemble.py --commit 7966dbd`, after the corrections of that day to S01–S07 and S09 (the file `scan_corrections_20261222.tsv` of each part; links in the [README](../README.md)). The Latin volume has the same pages and bookmarks as before.
 
 ## Integration (`integration/`)
 

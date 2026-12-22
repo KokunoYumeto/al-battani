@@ -1,13 +1,13 @@
 work	source_range	artifact	version	status	pdf_sha256_16
-AB01	master PDF 1-89 (Part I front matter)	S01/pdf/S01_NALLINO_SOURCE_v003.pdf	S01 v003	edited; S01's README records that its independent cold audit is outstanding	81e0c3809fac94df
-AB01	PDF 90-142 (Part I pp. 1-53)	S02/candidate_v009_print001-053/pdf/S02_NALLINO_SOURCE_v009.pdf	S02 v009 candidate	edited; supersedes v002 (pp. 1-30) and v006 (pp. 1-40); the package states that the final visual check of pp. 44-53 is not certified	a25649ce58e34792
+AB01	master PDF 1-89 (Part I front matter)	S01/pdf/S01_NALLINO_SOURCE_v003.pdf	S01 v003	edited; S01's README records that its independent cold audit is outstanding	6b71d88c6abca4d4
+AB01	PDF 90-142 (Part I pp. 1-53)	S02/candidate_v009_print001-053/pdf/S02_NALLINO_SOURCE_v009.pdf	S02 v009 candidate	edited; supersedes v002 (pp. 1-30) and v006 (pp. 1-40); the package states that the final visual check of pp. 44-53 is not certified	580a58b40ba753e0
 AB01	PDF 143-198 (Part I pp. 54-109)	S02/versio/p1_versio.pdf	S02/versio	edited	0dde6bfef0d7e548
-AB01	PDF 199-307 (Part I pp. 110-218)	S03/versio/p1_versio.pdf	S03/versio	edited	880a99f5991c4f19
-AB01	PDF 308-416 (Part I pp. 219-327)	S04/versio/p1_versio.pdf	S04/versio	edited	3159fc5be31e6c75
+AB01	PDF 199-307 (Part I pp. 110-218)	S03/versio/p1_versio.pdf	S03/versio	edited	1fd6e103e13de794
+AB01	PDF 308-416 (Part I pp. 219-327)	S04/versio/p1_versio.pdf	S04/versio	edited	feef6fe3689d5eb2
 AB01	PDF 417-449 (Part II front matter)	S05/versio/p1_versio.pdf	S05/versio	edited	ed8697fc2de6a924
 AB01	PDF 450-637 (Part II tables)	S06/*/p2_*.pdf, S13/*/p2_*.pdf	S06, S13	edited	
-AB01	PDF 638-767 (Part II notes)	S07/adnotationes/p2_adnotationes.pdf	S07	edited; the table pages inside the notes are canonical in S06/S13 (coverage_ab01.tsv)	6d6a01c22e58c7dd
-AB01	PDF 768-862 (glossary, indexes)	S09/glossarium/p2_glossarium.pdf, S09/indices/p2_indices.pdf	S09	edited	26dd5c65a4e8c75b 8571d849bbb27ede
+AB01	PDF 638-767 (Part II notes)	S07/adnotationes/p2_adnotationes.pdf	S07	edited; the table pages inside the notes are canonical in S06/S13 (coverage_ab01.tsv)	dcc6ecd15b77b74b
+AB01	PDF 768-862 (glossary, indexes)	S09/glossarium/p2_glossarium.pdf, S09/indices/p2_indices.pdf	S09	edited	92029d17119a8e87 eccc0fc8486d8042
 AB01	PDF 863-872, 1152-1162 (dispositions, Part III titles, corrigenda)	S09/indices/page_disposition.tsv, S10/textus	S09, S10	edited or disposed	
 AB01	PDF 926-1151, 1153 (Arabic text, chapters list, title)	S10/textus, S11/textus, S12/textus (p3_textus.pdf)	S10-S12	edited	
 AB01	PDF 873-925 (Arabic tables, notice)	S13/*/p3_*.pdf	S13	edited	
