@@ -15,6 +15,8 @@ Each volume opens with a cover that names the commit of its sources and a conten
 
 **Bound again on 22 December 2026** with `assemble.py --commit 7966dbd`, after the corrections of that day to S01–S07 and S09 (the file `scan_corrections_20261222.tsv` of each part; links in the [README](../README.md)). The Latin volume has the same pages and bookmarks as before.
 
+**Bound again on 23 December 2026** with `assemble.py --commit 41ffd08`. In the Latin volume three pages of the star tables changed (S13: the sign for 20 in two notes of the star catalogue, and a number that stood twice in the tables for 1211). The pages and bookmarks are the same.
+
 ## Integration (`integration/`)
 
 `python coverage_ab01.py`, `python compare_duplicates.py`, then `python integrate.py`; 15 checks, all pass (`integration_receipt.json`).
@@ -30,7 +32,7 @@ Each volume opens with a cover that names the commit of its sources and a conten
 | `works.tsv` | AB01–AB06: payload, attribution, status; AB04 held as source-unacquired and attribution-questioned; AB05 and AB06 mapped by their anchors to chapters 54 and 55 of the *Zīj*, not duplicated |
 | `ledgers_index.tsv`, `corrections_index.tsv`, `objects_index.tsv` | the ledgers of every session by kind; the correction ledgers (26, none open); the formulas, figures and tables, and the one unresolved reading left open in S01 (the edges of the frontispiece, lost in the scan) |
 | `canonical_versions.tsv` | the canonical artifact and status of every source range |
-| `canonical_receipt.tsv`, `session_digests.tsv` | every tracked file of S01–S15 (3,923) with its SHA-256; one digest per session |
+| `canonical_receipt.tsv`, `session_digests.tsv` | every tracked file of S01–S15 (3,934) with its SHA-256; one digest per session |
 
 ### The figure on Part II p. 299
 
