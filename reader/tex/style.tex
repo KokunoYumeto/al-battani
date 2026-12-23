@@ -191,6 +191,14 @@
 % the translator's notes in Nallino's English: a, b, ... z, aa, ab, ...
 \makeatletter\newcommand{\TNote}[1]{\ifnum\value{#1}>26 \@alph{\numexpr(\value{#1}-14)/26\relax}\@alph{\numexpr\value{#1}-26*((\value{#1}-14)/26)\relax}\else\@alph{\value{#1}}\fi}\makeatother
 \newcommand{\MoonSym}{\ifmmode\text{☾}\else ☾\fi}\newcommand{\SunSym}{\ifmmode\text{⊙}\else ⊙\fi}
+% ---- Nallino's notes under the tables: a note and its row in the English table lead to each other
+\makeatletter\newcommand{\TnKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}}\makeatother
+\newcommand{\TnPage}[1]{\leavevmode\strut\marks\NaMarks{\NV#1}\marks\NbMarks{\NVshow#1}\vadjust{\SideL{\bfseries\NalGo{#1}}}}
+\newcommand{\TnHead}[2]{\par\addvspace{9pt plus 3pt}\needspace{3\baselineskip}\noindent\TnKey{en-tc-#1}{\bfseries\color{Ink}#2}\par\nobreak\vskip 2pt\nobreak}
+\newcommand{\TnNote}[3]{\par\noindent\hangindent=1.6em\hangafter=1 \leavevmode#1{\bfseries#2.}\enspace #3\par}
+\newcommand{\TnRow}[2]{\leavevmode\TnKey{en-row-#1}\Go{en-tn-#1}{#2}}
+\newcommand{\TnStar}[2]{\leavevmode\TnKey{en-row-#1}\llap{\Go{en-tn-#1}{\sffamily\scriptsize #2}\hskip 1.3mm}\ignorespaces}
+\newcommand{\TnPlain}[1]{\leavevmode\llap{\textcolor{Faint}{\sffamily\scriptsize #1}\hskip 1.3mm}\ignorespaces}\newcommand{\TnNone}{}
 % ---- cover, contents, appendix
 \newcommand{\Work}[2]{\par\noindent\hangindent=1.4em\hangafter=1 \AtKey{w-#1}#2\par\vskip 3pt}
 \newcommand{\Cell}[2]{\vtop{\hsize=#1\parindent=0pt\raggedright\strut#2\strut}}

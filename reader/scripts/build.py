@@ -19,7 +19,7 @@ def make():
         import nalt; zij.build(l); nalt.alias(l); nalt.build(l); files += ["zij-%s" % l, "zijtab-%s" % l, "tab-%s" % l]; k = INTRO[l]
         body.append("\\Enter{%s}%s\\thispagestyle{zijfirst}\n\\LangTitle{%s}{%s}{%s}{%s}\n\\input{zij-%s}\n\\input{zijtab-%s}\n\\WidePages\\marks\\UnMarks{%s}\\input{tab-%s}\\NormalPages\\PartOne\\pagestyle{zij}" % (l, r"\begingroup\ToChinese" if l == "zh" else "", k[0], k[1], k[2], c.pdfstr(k[3]), l, l, {"en": "Number tables", "zh": "数表"}[l], l) + ("\n\\clearpage\\endgroup" if l == "zh" else ""))
     if "en" in PARTS or "nal" in PARTS:
-        import enpart; files += enpart.build(); k = next((i for i, x in enumerate(body) if x.startswith("\\Enter{en}")), None); q = enpart.order()
+        import enpart, tnopart; files += enpart.build() + tnopart.build(); k = next((i for i, x in enumerate(body) if x.startswith("\\Enter{en}")), None); q = enpart.order()
         if k is None: body.insert(0, "\\Enter{en}" + q)
         else: body[k] += "\n" + q
     if "la" in PARTS:

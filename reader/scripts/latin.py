@@ -375,7 +375,7 @@ def notes_of(r):
         if it[0] == 'at':
             m = re.match(r'[\d.]+:' + MARK + r'(?: \| | )', it[1])
             if m: seg.append((m.group(1), [(it[0], '0:' + it[1][m.end():] if not re.match(r'[\d.]+[>^]?:', it[1][m.end():]) else it[1][m.end():], it[2], True, None, None)])); continue
-        elif m and m.group(2).isdigit() and int(m.group(2)) > 30: seg[-1][1].append(it)
+        elif m and m.group(2).isdigit() and int(m.group(2)) > 36: pass   # p. 125 of Part I has 36 notes; a line that begins with a larger number goes on with the note
         elif m: seg.append((m.group(2), [(it[0], it[1][m.end():], it[2], True, None, None)])); continue
         seg[-1][1].append(it)
     for k, its in seg:

@@ -1,14 +1,16 @@
 # The Sabian Zīj in one book: Arabic, Latin, English, Chinese
 
-[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,120 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
+[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,156 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
 
 | Part | From page | What it holds |
 |---|---|---|
 | Arabic | 6 | al-Battānī's text (57 chapters and the eight short chapters after them) and the tables of Nallino's Part III |
 | Latin | 211 | Nallino's prefaces, his translation with its notes, the commentary, the number tables with his notes, the glossary, the indexes |
-| English | 958 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then all that Nallino wrote, translated from his Latin |
-| Chinese | 1802 | the book and its tables, translated from the Arabic |
-| Appendix | 2086 | glossary (Arabic, Latin, English, with references to works in English), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, sources and credits |
+| English | 958 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then what Nallino wrote himself, translated in full from his Latin: notes under the tables of places and stars, prefaces, notes to his translation, commentary, notes on the tables, glossary, indexes. His Latin translation is not translated a second time |
+| Chinese | 1837 | the book and its tables, translated from the Arabic |
+| Appendix | 2121 | glossary (Arabic, Latin, English, with references to works in English), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, sources and credits |
+
+In the English tables of places and stars a coloured number opens Nallino's note on that row, and the number at the note leads back.
 
 The contents on page 2 give every chapter and every group of tables in the four languages. The printed page numbers in the margins and the line at the head of each page lead to the same place in the other languages. The Arabic and the Latin stand as printed, misprints included; the lists of misprints, and of numbers that differ from the computation, are with the parts of the transcription (S01–S13).
 

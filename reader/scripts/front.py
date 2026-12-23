@@ -38,7 +38,7 @@ def contents():
         q = KEY.get(k); row("", en, "ar-" + q if q else "", "la-tf-" + k, "en-" + (q or "tf-" + k), "zh-" + (q or "tf-" + k))
     row("", "The astrological figure", "ar-tab-astrological", "la-nII.299", "en-tab-astrological", "zh-tab-astrological")
     S("Nallino on the text and the tables"); row("", "Notes to his translation (in the Latin at the foot of the pages)", "", "la-n1", "en-part-nte", "")
-    row("", "Commentary on the chapters", "", "la-part-com", "en-part-com", ""); row("", "Preface to the tables; additions and corrections to the three parts", "", "la-part-int", "en-part-int", ""); row("", "Notes on the tables", "", "la-part-not", "en-part-not", "")
+    row("", "Commentary on the chapters", "", "la-part-com", "en-part-com", ""); row("", "Preface to the tables; additions and corrections to the three parts", "", "la-part-int", "en-part-int", ""); row("", "Notes under the tables of the places and the stars", "", "la-tf-places", "en-part-tno", ""); row("", "Notes on the tables", "", "la-part-not", "en-part-not", "")
     row("", "Glossary of al-Battānī's Arabic", "", "la-part-glo", "en-part-glo", ""); row("", "Indexes", "", "la-part-ind", "en-part-ind", "")
     (c.UP / "contents.tex").write_bytes((r"""\clearpage\Drop{contents}{0}{Contents}
 \Banner{CONTENTS}{The parts of the book, in four languages}
@@ -57,13 +57,13 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \vskip 3.5mm
 \noindent{\Large\color{Ink}Opus astronomicum\quad\textcolor{Hairline}{\textbar}\quad\ZhW{《萨比积尺》}\par}
 \vskip 5mm\Rule\vskip 5mm
-\noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of all of it; and a Chinese translation of the book and its tables.\par}
+\noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of the Arabic and of all that Nallino wrote around it; and a Chinese translation of the book and its tables.\par}
 \vskip 8mm
 \newcommand{\ReadingChoice}[3]{\par\vskip 7pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{16}{19}\selectfont #2}\kern 4pt\hbox{\normalsize\color{Ink}#3}}\hfil\raisebox{8pt}{\normalsize\sffamily p.~\PageFor{#1}\enspace{\large\(\longrightarrow\)}}}}\par\vskip 7pt\Rule}
 \noindent\Series{READ THE TEXT}\par\vskip 5pt\Rule
 \ReadingChoice{ar-start}{Arabic\enspace\AR{العربيّة}}{the text and the tables of the Escorial manuscript, as Nallino printed them}
 \ReadingChoice{la-start}{Latin}{Nallino's translation and all that he wrote on the book, with his tables}
-\ReadingChoice{en-start}{English}{the book translated from the Arabic, and Nallino's Latin writings on it translated}
+\ReadingChoice{en-start}{English}{the book from the Arabic, and Nallino's writings on it from his Latin}
 \ReadingChoice{zh-start}{Chinese\enspace\ZhW{中文}}{the book and its tables, translated from the Arabic}
 \vskip 9mm
 \noindent\begin{minipage}[t]{.47\linewidth}\Series{CONTENTS}\par\vskip 6pt\raggedright

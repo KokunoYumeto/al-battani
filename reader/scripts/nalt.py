@@ -87,7 +87,7 @@ def alias(lang):
                 for y in z:
                     if '&' in y and 'multicolumn' not in y:
                         if i in at:
-                            lead = re.match(r'(\s*(?:\\(?:hline|midrule|toprule|addlinespace)\s*)*)', y); y = lead.group(1) + r'\NalAt{%d}' % at[i] + y[lead.end():]; done += 1
+                            lead = re.match(r'(\*?\s*(?:\\(?:hline|midrule|toprule|addlinespace)\s*)*)', y); y = lead.group(1) + r'\NalAt{%d}' % at[i] + y[lead.end():]; done += 1
                         i += 1
                     w.append(y)
                 o.append(h + r'\endhead' + ''.join(w))

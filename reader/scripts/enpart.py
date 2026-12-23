@@ -141,6 +141,7 @@ def build():
 def order():
     o = [r"\clearpage\pagestyle{nal}\renewcommand{\thefootnote}{\TNote{footnote}}"]
     for f, part, title in PARTS:
+        if part == "T": import tnopart; o.append(r"\clearpage\PartTwo\NalPart{tno}{%s}{%s}\input{tno-en}" % (tnopart.TITLE.replace("'", "’"), c.pdfstr(tnopart.TITLE.replace("'", "’"))))
         h = (r"\PartTwo" if part in ("P2", "T", "G", "I") else r"\PartOne") + r"\NalPart{%s}{%s}{%s}" % (f[:3], title.replace("'", "’"), c.pdfstr(title.replace("'", "’")))
         if part == "I": o.append(r"\clearpage" + h + r"\begin{multicols}{2}\InCols \input{%s}\end{multicols}" % f)
         elif part == "G": o.append(r"\clearpage" + h + r"{\linespread{1.17}\selectfont\input{%s}\par}" % f)

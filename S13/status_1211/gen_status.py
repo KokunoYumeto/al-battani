@@ -172,7 +172,7 @@ def p2_document():
         if N:
             out.append(r"{\small")
             for n in N:
-                num = "" if n["no"] == "cont" else n["no"] + ". "
+                num = "" if n["no"] == "cont" or n["text"].startswith(n["no"] + " (") else n["no"] + ". "
                 out.append(r"\par\hangindent=12mm\hangafter=1 " + num + markup(n["text"]))
             out.append(r"\par}")
         for n in notes:
