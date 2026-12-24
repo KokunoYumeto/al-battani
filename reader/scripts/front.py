@@ -10,10 +10,10 @@ def gloss():
     G = rd("EN/glossary.tsv"); o = []
     for r in G:
         w = lambda k: arab(esc(r.get(k))); n = w("note"); ref = esc(r.get("reference"))
-        o.append(r"\GRow{%s}{%s}{%s}{%s}{%s}" % (r"\\".join(r"\AR{%s}" % x.strip() for x in r["arabic"].split("/")), w("transliteration"), w("nallino_latin"), w("english") + (r"\ {\footnotesize(%s)}" % n if n else ""), ref))
+        o.append(r"\GRow{%s}{%s}{%s}{%s}{%s}" % (r"\\".join(r"\AR{%s}" % c.mirror(x.strip()) for x in r["arabic"].split("/")), w("transliteration"), w("nallino_latin"), w("english") + (r"\ {\footnotesize(%s)}" % n if n else ""), ref))
     (c.UP / "glossary.tex").write_bytes(("\n".join(o) + "\n").encode())
     Z = rd("ZH/DICTIONARY_ZH.tsv"); N = rd("ZH/names_zh.tsv"); a = []
-    for r in Z: a.append(r"\ZRow{%s}{%s}{%s}{%s}" % (esc(r["english"]), esc(r["arabic"]), han(esc(r["chinese"])), han(esc(r["reference"])) + ((r"\ " if r["reference"] else "") + han(esc(r["note"])) if r["note"] else "")))
+    for r in Z: a.append(r"\ZRow{%s}{%s}{%s}{%s}" % (esc(r["english"]), c.mirror(esc(r["arabic"])), han(esc(r["chinese"])), han(esc(r["reference"])) + ((r"\ " if r["reference"] else "") + han(esc(r["note"])) if r["note"] else "")))
     b = [r"\NRow{%s}{%s}{%s}" % (esc(r["english"]), han(esc(r["chinese"])), han(esc(r["note"]))) for r in N]
     (c.UP / "glossary-zh.tex").write_bytes(("\n".join(a) + "\n").encode()); (c.UP / "names-zh.tex").write_bytes(("\n".join(b) + "\n").encode())
     return len(G), len(Z), len(N)
@@ -69,12 +69,28 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \noindent\begin{minipage}[t]{.47\linewidth}\Series{CONTENTS}\par\vskip 6pt\raggedright
 \Go{contents}{The parts of the book, in four languages}\par\end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}\Series{EDITORIAL APPENDIX}\par\vskip 6pt\raggedright
-\Go{glossary}{Glossary: Arabic, Latin, English}\par\smallskip\Go{glossaryzh}{The Chinese terms and names}\par\smallskip\Go{notation}{Numbers and signs}\par\smallskip\Go{edition}{Text, sources and credits}\par\end{minipage}\par
+\Go{glossary}{Glossary: Arabic, Latin, English}\par\smallskip\Go{glossaryzh}{The Chinese terms and names}\par\smallskip\Go{notation}{Numbers and signs}\par\smallskip\Go{made}{How the English was made}\par\smallskip\Go{edition}{Text, sources and credits}\par\end{minipage}\par
 \vfill
 \noindent\begin{minipage}{\linewidth}\raggedright\small The numbers in the right margin are the pages of Nallino's Arabic text; each opens the Arabic at that page, and from the Arabic the English. The bold numbers in the left margin are the pages of Nallino's Latin; each opens the same page in Latin or in English. The line at the head of each page leads to the same place in the other languages.\par\end{minipage}
 \vskip 3.5mm\Rule\vskip 3mm
 \noindent{\sffamily\small\color{Ink}Generated under the coordination of Floris Alderliefste}\par
 \clearpage
 """
+def made():
+    """how the English of the 57 chapters was made: the instruction on the voice as it was sent, God or Allah, one passage under the five prompts that were tried -> english-made.tex"""
+    def mk(s): s = s.replace("إنّ، قد، إنّما، أمّا … فـ، لكنّ، بل، فإنّ", "إنّ, قد, إنّما, أمّا … ف, لكنّ, بل, فإنّ"); return re.sub(r"\*([^*]+)\*", r"\\emph{\1}", arab(esc(re.sub(r"\{\{[^}]*\}\} ?", "", s))))
+    s = (B / "EN/voice/instructions_chapters.txt").read_text(encoding="utf-8")
+    r4 = re.search(r"(?m)^\d+\. (The author's voice is the heart.*)$", s)[1]; v = s[s.index("THE VOICE\n") + 10:]; v = v[:v.index("American spelling")].strip().split("\n")
+    o = [r"\clearpage\Drop{made}{0}{How the English was made}", r"\Banner{EDITORIAL APPENDIX\quad /\quad 4}{How the English was made}", r"\newcommand{\VoiceQ}[1]{\par{\leftskip=7mm\rightskip=7mm\noindent #1\par}\vskip 3pt}\newcommand{\VoiceI}[1]{\par{\leftskip=12mm\rightskip=7mm\parindent=-5mm\indent #1\par}\vskip 1pt}",
+        r"\noindent The 57 chapters and the eight short ones after them were translated from the Arabic on 24 December 2026 by an AI model, GPT-6.2 Sol of OpenAI, at its highest effort. A first translation of October 2026 was accurate, but stiff. It had been checked against the Arabic and against Nallino's Latin, so it served in the reading: six readers (Claude Opus 5.6 at effort high) compared the new English, sentence by sentence, with the Arabic and with the old one, and did every sum. To measure the reading, changes of meaning had been put into their copies at 19 places; they found all 19. Claude Opus 5.6 at effort max decided their other findings one by one. Where al-Battānī or his copyist has a slip, the English keeps it and a note says what is right. We know of no older English translation of the book that could stand beside ours.\par",
+        r"\Subhead{What the translator was asked}", r"\noindent The translator was given the text in whole paragraphs, a glossary, and rules: every sentence in full, nothing added, the numbers as they stand. About the voice it was told what follows. It is a general text; it says nothing about al-Battānī himself, and what he is like, the translator had to hear in his book. The complete files are on \href{https://github.com/KokunoYumeto/al-battani/tree/main/EN/voice}{GitHub}.\par\smallskip",
+        r"{\small"] + [r"\VoiceQ{%s}" % mk(r4)] + [(r"\VoiceI{%s}" if re.match(r"[a-j]\. ", x) else r"\VoiceQ{%s}") % mk(x) for x in v] + ["}", r"\medskip", r"""\noindent \textbf{God or Allah.} We were not sure whether the English should say “God” or “Allah”. It says “God”, because the translation that we preferred as a whole, among five trials, says so; \emph{in shāʾ Allāh} stays, as “inshallah”. If you know more about this than we do, please tell us, in \href{https://github.com/KokunoYumeto/al-battani/issues}{an issue on GitHub}. We are happy to change it to whatever is right.\par"""]
+    P = (B / "EN/voice/prompts_compared.md").read_text(encoding="utf-8"); P = P[P.index("### Al-Battānī on the length of the year"):]; P = P[:P.index("\n### ", 5)]; A = dict(re.findall(r"(?m)^\*\*(\d)\. [^*]*\*\* (.*)$", P)); assert sorted(A) == list("12345"), sorted(A)
+    T = [("1", "The general text; a page on how al-Battānī talks, with sentences of his and our English for them; a warning against the solemn voice of old translations"), ("2", "The same without the warning"), ("3", "The general text only"), ("4", "The general text and a list of things to avoid"), ("5", "The general text and the two sentences on imagery and formality, as printed above")]
+    o += [r"\Subhead{One passage under five prompts}", r"\noindent Before the book was translated, the same model was given seventeen passages of al-Khwārizmī and al-Battānī under five prompts, once each. Only the part about the voice differed. Here is al-Battānī on the length of the year, from \Go{en-c27}{chapter 27}, in the five versions. That is too little to measure anything, but here is what we saw when we read them side by side.\par\smallskip",
+        r"\noindent With the page about the author (1 and 2) he talks more than he does in Arabic: he calls an opinion unsound, and here it is “a rotten idea, and very plainly rotten”. With the general text alone (3) some of his images grew paler. With the list of prohibitions (4) the English was exact, and stiff in places. With the two sentences more (5) his images and the length of his sentences were there, and we took this one.\par"]
+    for n, t in T: o.append(r"\par\addvspace{7pt}\needspace{4\baselineskip}\noindent{\sffamily\footnotesize\bfseries\color{Ink}%s\quad %s}\par\nobreak\vskip 1pt\noindent %s\par" % (n, t, mk(A[n])))
+    o.append(r"\medskip\noindent\textbf{In the book} (the fifth prompt, a later run, read beside the Arabic): see p.~\Go{en-c27}{\PageFor{en-c27}}.\par"); (c.UP / "english-made.tex").write_bytes(("\n".join(o) + "\n").encode()); return len(v)
 def build():
+    print("how the English was made: paragraphs of the instruction", made())
     g = gloss(); n = contents(); (c.UP / "cover.tex").write_bytes(COVER.encode()); print("front: glossary rows", g, "contents rows", n)

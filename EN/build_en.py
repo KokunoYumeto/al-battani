@@ -22,7 +22,7 @@ Arabic text of the chapter (kinds display, text, h1, h2, cell, figure) belongs t
 (kind note) and the Latin title lines are not translated. The letters of the figures are transliterated: ا A, ب B,
 ج G, د D, ه H, و W, ز Z, ح Ḥ, ط Ṭ, ي Y, ك K, ل L, م M, ن N, س S, ع ʿ, ف F, ص Ṣ,
 ق Q, ر R, ش Sh, ت T, ث Th, خ Kh, ذ Dh, ض Ḍ, ظ Ẓ, غ Gh, and لا (lām-alif) LA.
-Inline: *...* emphasis; Arabic in «» is set in the Arabic font.
+Inline: *...* emphasis; Arabic in «» is set in the Arabic font; [p. N] in a paragraph: page N of the Arabic begins here.
 
 python build_en.py   (writes zij_en.tex, alignment.tsv and checkpoint.json; fails on any coverage error)"""
 import hashlib
@@ -132,6 +132,7 @@ def figure_geometry(anchor):
     raise SystemExit(f"{anchor}: no measured figure")
 
 
+PAGE = r"\[p\. (\d+)\] ?"      # in the text of a paragraph: here begins page N of the Arabic
 FLOAT_HEIGHT = 450      # points: a figure taller than this, about two thirds of the text height, floats
 MAX_WIDTH = 420         # points: a figure wider than this is drawn smaller, to fit the text width (425 pt)
 
@@ -269,12 +270,12 @@ def front(done, total_lines):
         r"\vspace{2mm}in Nallino's edition, Part III (Rome, 1899)\end{center}\vspace{8mm}",
         r"\noindent This is an English translation of the canons of al-Battānī's \emph{Zīj}, made from the Arabic "
         r"text as Nallino printed it. Every sentence of the Arabic is translated, in the order of the text; the "
-        r"numbers are given in figures. Words added for the sense stand in square brackets. The notes identify "
-        r"quotations, record where the translation follows a correction of Nallino's, and explain terms. The pages "
+        r"numbers stand in words or in figures, as he writes them. Words in square brackets are supplied. The notes identify "
+        r"quotations, record where the translation follows a correction of Nallino's and where the text has a slip, and explain terms. The pages "
         r"of the Arabic text are given in the margin. Nallino's Latin translation (Part I, Milan, 1903) was used as "
         r"a check on the meaning throughout; its wording is not followed.",
         r"\par\smallskip\noindent " + done + ". It is AI-translated "
-        r"(Claude Opus 5.5 at effort max), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).",
+        r"(the chapters by GPT-6.2 Sol at reasoning effort max, read beside the Arabic and corrected by Claude Opus 5.6 at effort max; the tables by Claude Opus 5.5 at effort max), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).",
         r"\par\clearpage"])
 
 
@@ -303,10 +304,12 @@ def main():
                 if p not in pages:
                     pages.append(p)
             nlines += sum(1 for i in range(a, z + 1) if rows[i]["kind"] in REQUIRED)
-            mark = carry + "".join(r"\ArPage{" + p + "}" for p in pages if p != last_page and p != "-")
+            text = " ".join(b["text"])
+            inside = re.findall(PAGE, text)                      # pages that begin inside the paragraph
+            errors += [f"{f.name}: block {k}: page {p} is not a page of its lines" for p in inside if p not in pages]
+            mark = carry + "".join(r"\ArPage{" + p + "}" for p in pages if p != last_page and p != "-" and p not in inside)
             carry = ""
             last_page = pages[-1] if pages else last_page
-            text = " ".join(b["text"])
             notes = r"\textsuperscript{,}".join(r"\footnote{" + inline(x) + "}" for x in b["notes"])
             if b["kind"] == "h":
                 body.append(r"\ChapterHead{" + inline(text) + "}{" + f"{n:02d}" + "}{" + mark + "}{" + notes + "}")
@@ -338,7 +341,7 @@ def main():
                 body.append(r"\par\noindent\hangindent=2em\hangafter=1 " + mark + r"\makebox[2em][l]{" + b["arg"] +
                             ".}" + inline(text) + notes + r"\par")
             else:
-                body.append(r"\par " + mark + inline(text) + notes + r"\par")
+                body.append(r"\par " + mark + re.sub(PAGE, r"\\ArPage{\1}", inline(text)) + notes + r"\par")
             align.append((f"EN-C{n:02d}-B{k:02d}", n, b["kind"], b["first"], b["last"], " ".join(pages),
                           len(text.split()), ""))
     if errors:

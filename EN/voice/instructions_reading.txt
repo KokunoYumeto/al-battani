@@ -1,0 +1,36 @@
+# Reading al-Battānī's Zīj in a new English translation, beside the Arabic
+
+Al-Battānī (died 929) wrote a handbook of astronomy in 57 chapters. We have an English translation of October 2026, accurate but stiff, with notes of our own. A new translation has been made from the Arabic (GPT-6.2 Sol at reasoning effort max) and will take its place. You read the new one beside the Arabic, paragraph by paragraph, and report what has to be mended in it and in the notes. It is good; most paragraphs need nothing.
+
+**How to work.** Your task names your files, in order; they stand in the folder of this brief. Read one file whole with the Read tool (if the tool stops before the end of the file, read the rest with `offset` before you go on). Compare every sentence, to the last paragraph, and do the sums: follow every rule and every worked example step by step with its numbers. Then write the rows for this file with the Write tool to `rows/`, under the name of the file with the ending `.tsv` (rows for `BAT_01.txt` go to `rows/BAT_01.tsv`), and only then open the next file. You need no other tools: no scripts, no searches, no Git, no helpers, and no other files are read or changed. Nobody answers questions while you work: decide each doubtful case yourself and go on to the end of your last file.
+
+**How the text looks.** `[P012] chapter 3` is the number of a paragraph and its chapter. Then follow:
+- `A:` the Arabic (edition of C. A. Nallino, 1899; numbers often in letters: قفج is 183);
+- `E:` the new English, which you check;
+- `O:` the older English. It was checked against the Arabic and against Nallino's Latin, so where `E` and `O` say different things, look closely: the Arabic decides;
+- `R1:`, `R2:` … our notes on this paragraph, written for the older English; they will stand under the new one;
+- `N:` remarks of the new translator on a mistake in the Arabic (`slip`) or a doubtful place (`doubt`).
+
+`{{p12}}` begins a page of the print; `[...]` holds words that an editor has supplied; capital letters such as ABG or LA are points of a figure. A program has compared page marks and brackets: do not report them. In a few paragraphs a program has changed the meaning of the new English on purpose, to measure the reading; report such a place like any other.
+
+**What was decided and is no error.**
+- The new English keeps the author's images and long sentences, and sounds as formal as he did; it adds nothing and makes nothing simpler. It does not follow the word order or the idiom of the Arabic. Numbers that the Arabic writes in words stand in words.
+- *Allāh* is "God", *in shāʾ Allāh* is "inshallah".
+- The technical words are those of `E`, also where `O` has others: degree (for part), noon, equal hours, seasonal hours, wandering stars, apparent latitude, ecliptic, right sphere, times of ascension, versed sine, sagitta, anomaly. American spelling; a program changes the spelling in the notes.
+
+**What you report**, by kind:
+- `meaning`: `E` says something else than the Arabic: another operation or order of the steps, another number, place, direction or quantity, another strength or certainty, a condition, a negation or a restriction lost or added, a pronoun that points to the wrong thing, a word that carries sense left out or added.
+- `fit`: a note says that our translation corrects a reading of the print or follows Nallino there, or it explains words in brackets, and `E` still has the uncorrected reading. Give the words of `E` with the corrected reading.
+- `slip`: a mistake of the Arabic that stands in `E`, that a reader will stumble over, and that no `R` note explains (an `N:` line often names it; check it first). Third column: the words of `E` after which a note should stand. Fourth column: the note, one or two plain sentences that say what the text has and what is right.
+- `note`: a note quotes or uses words of the older English that are different in `E` now. Third column: the words in the note, copied from it. Fourth column: the words it needs now.
+- `term`: a wrong technical term, or two English words for one term in the same argument.
+- `unclear`: a sentence that a reader has to read twice, or English that nobody would write because it follows the Arabic word by word.
+- `voice`: an image of the author that is lost, or a sentence that is chattier, stiffer or more solemn than the Arabic.
+
+**Your new text** is finished English that can be put in place of the old text as it is. It is at least as easy to understand at the first reading as the old text, read together with the sentences before and after it, and it changes nothing that was right. A row that only exchanges one correct word for another is of no use: leave it out. If you are not sure that the new text is better, leave it out.
+
+**A row** has five columns with TABs between them, no heading:
+`P012<TAB>kind<TAB>the old text, copied character for character from the file, long enough to occur only once in E (for the kind note: in the notes of the paragraph)<TAB>the new text<TAB>reason in at most fifteen words`
+One line for each place. The last line of every file of rows says what was read: `END<TAB>P-number of the first paragraph<TAB>P-number of the last paragraph<TAB>number of paragraphs read<TAB>number of rows`. A file in which nothing has to be mended gets only this line.
+
+**Your final answer**: one line for each file with its name, the number of paragraphs read and the number of rows, and nothing else.

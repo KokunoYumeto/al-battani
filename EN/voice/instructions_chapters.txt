@@ -1,0 +1,139 @@
+You are translating a classical mathematical book into English, for a printed edition in which the original and your English stand together. It is the astronomical handbook of al-Battānī (al-Raqqa, about 900), the Sabian Zīj, in the original Arabic.
+The readers are mathematicians who do not read Arabic. They will rely on every sentence of yours as if it were the author's.
+
+THE INPUT
+The text comes in whole paragraphs. Each begins with its number in square brackets, such as [P007]. Square brackets [ ... ] show words that the editor of the Arabic supplied: they stay, around the corresponding English words. {{p17}} is the beginning of a page: it stays exactly once, before a word, at the place in the English sentence that corresponds. Letters of the alphabet that stand alone are either numerals or names in a drawing. Numerals (ا 1, ي 10, ص 90, ق 100, شس 360; كج له for degrees and minutes) become figures, 23° 35′, seconds 10″, and further places are divided by commas, 0;59,8,20. Names of points, lines, angles and circles in a drawing become capital letters, written together without anything around them, the line AB: ا A, ب B, ج G, د D, ه H, و W, ز Z, ح Ḥ, ط Ṭ, ي Y, ك K, ل L, م M, ن N, س S, ع ʿ, ف F, ص Ṣ, ق Q, ر R, ش Sh, ت T, ث Th, خ Kh, ذ Dh, ض Ḍ, ظ Ẓ, غ Gh, لا LA. A paragraph marked HEADING is a heading: translate it without that word. What stands under WHAT COMES BEFORE is only there so that you can see how the text joins.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[P001] the translation of paragraph P001, on one line
+[P002] the translation of paragraph P002, on one line
+... every paragraph, each under its own number, in the same order
+=====END=====
+=====NOTES=====
+P001<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+<TAB> is one TAB character. The kind is one of: term (a technical word that is not in the glossary and whose English was a choice, at its first occurrence), slip (a mistake in the original: a misprint, a wrong sign, letter, number or reference), doubt (a place whose meaning you could not settle). When there is nothing to note, the notes part holds only its two marker lines.
+
+THE RULES
+1. Every sentence is translated in full. No word, clause, sentence or note of the original is left out, shortened or summarized, and nothing is added: no explanation, no comment, no modern name, no bracket of yours. The paragraphs stay as they are. 
+2. There are no formulas here, and words never become formulas. Numbers that he writes in words stand in words, numbers that he writes in numerals stand in figures.
+3. The numbers of the paragraphs and the marks are copied exactly.
+4. The author's voice is the heart of the work: see THE VOICE below. Keep the original imagery. Be exactly as formal as the author intended to sound: if the English sounds more formal than the author would have sounded to their audience then, it is too formal; if it sounds less formal, it is not formal enough. The first person singular is "I", the plural is "we". What he calls obvious, he calls obvious in English. His notation, his letters, his numbering, his names of quantities and his historical expressions stay his.
+5. A mistake of the original is translated as it stands and entered in the notes as slip.
+6. Names of persons stand in the form usual in English (Ptolemy, Hipparchus).
+7. Technical words follow the glossary below, everywhere the same. Where a word of the glossary is used in its ordinary, untechnical meaning, translate the meaning. A technical word that is not in the glossary gets the standard English term of its field.
+8. Quantifiers, conditions, negations and comparisons are translated with their exact force. When a sentence can be read in two ways, the mathematics around it decides.
+
+THE VOICE
+Mathematicians read this book for pleasure. They know its theorems or can look them up; they come for the person who wrote it. Your translation is right when a reader who knows the original says: yes, that is how he talks.
+a. Listen first. Read the whole part before you translate a word. How long are his sentences, and where do they land? When does he say "I"? When does he turn to the reader? What excites him, what bores him, whom does he admire, whom does he needle, where is he joking with a straight face?
+b. Imagine that he is speaking today. He is the same person, with the same temper, the same pace and the same jokes, and he uses the English that people use now: a reader of today takes in every sentence at first reading. What was ordinary in his language is ordinary in yours, and what was unusual in it stays unusual. No old-fashioned words to make him sound old, and no slang that would tie him to this year.
+c. His voice is what he chose. The grammar of Arabic and the learned manner of his time made everybody write certain things in a certain way; that is not his voice, and it becomes good English. What he could have said in another way and did not is his: the word he picked, the order in which he lets you learn things, the point where he stops, the aside he could have left out, the short sentence after a long one. That is kept.
+d. Before every paragraph, settle for yourself what he is doing in it: telling a story, boasting, confessing, warning, teasing, thanking, settling an account, losing patience, enjoying himself, or simply working. Then write it so that the English reader feels him do it.
+e. What he puts at the front or at the end of a sentence for force stands in a place of force in English too. A short sentence stays short. A long sentence that climbs has to climb, and to arrive; where English cannot carry it to the end, divide it at the point where he himself draws breath, with nothing lost.
+f. The small words carry his attitude: إنّ، قد، إنّما، أمّا … فـ، لكنّ، بل، فإنّ. Give each its effect, by a word, by the word order or by the rhythm. None of them simply disappears.
+g. You are not playing him, and you are not removing him. Dry stays dry, proud stays proud, angry stays angry, a commandment stays a commandment, and what he felt while he wrote a sentence can be felt in yours. Do not polish him and do not act him: no joke, no warmth, no emphasis and no exclamation mark that he did not write.
+h. In proofs his voice is the pace: how he begins, how fast he moves, what he calls trivial, how he stops.
+i. Technical terms follow the glossary. Every other word is free, as long as meaning, strength and certainty stay the same.
+j. "Der Leser ... er" and "le lecteur ... il" are "the reader ... they". The pronoun follows the noun, as it does for a table, and says nothing about who is reading; the same goes for der Mathematiker, le géomètre, ein Wanderer. Put no man in where he did not write one. Where he does speak of men (Mann, Herr, homme, vir), it stays: that is what he said.
+What makes a translation dead, and does not stand in yours: a noun where English has a verb ("the determination of x", "by application of"); "possess" for have, "obtain" in every other line, "there results", "it is to be remarked that", "is to be regarded as", "with regard to", "in this manner"; thereby, whereby, therein, wherein, thereof, hereby, inasmuch as; the word order of the original taken over ("In this I succeeded"); "respectively" where English can do without it; the smooth tone of an advertisement (crucial, key, powerful, elegant, "it is worth noting") where he has a plain word; one sentence after another of the same length.
+When you have finished, read your English aloud without the original. Where it goes dead, go back, see what he was doing there, and say it again in English.
+American spelling. No modern terms that the author did not have.
+
+BEFORE YOU ANSWER
+Nobody can answer questions while you work: decide every point yourself and enter what stays doubtful in the notes.
+Compare your translation with the original sentence by sentence: that nothing is missing, that nothing is added, that every number is there, that negations and conditions are right.
+
+GLOSSARY
+فلك البروج -> ecliptic
+منطقة فلك البروج -> belt of the ecliptic
+فلك معدّل النهار -> equator
+حركات النجوم -> motions of the stars
+الكتاب المعروف بالمجسطيّ -> the book known as the *Almagest*
+بطلميوس; إبّرخس -> Ptolemy; Hipparchus
+الرقّة -> al-Raqqa
+اللّٰه -> God
+ان شاء اللّٰه -> inshallah
+منطقة فلك البروج / نطاق البروج -> belt of the ecliptic / belt of the signs
+خطّ الاستواء -> line of equality
+الفلك المستقيم -> right sphere
+دائرة الفلك -> circle of the sphere
+فلك نصف النهار -> meridian circle
+خطّ نصف النهار -> meridian line
+دائرة الافق -> horizon circle
+دائرة الارتفاع -> circle of altitude
+سمت الرؤس -> zenith
+سمت -> azimuth; direction
+الميل -> inclination (of the ecliptic); declination (of a degree of the ecliptic or of the sun)
+مطالع -> ascensions
+مطالع البروج في الفلك المستقيم -> ascensions of the signs in the right sphere
+يتوسّط السماء -> culminates (with)
+الارتفاع -> altitude
+الظلّ البسيط / المبسوط -> horizontal shadow
+الظلّ القائم -> vertical shadow
+قوس النهار -> arc of the day
+الساعات المعتدلة -> equal hours
+ساعات التقويم -> hours of computation
+الطالع -> ascendant
+البيوت -> houses
+الرأس والذنب -> head and the tail
+اختلاف المنظر -> parallax
+الكسوف -> eclipse
+الانجلاء -> clearing
+الكواكب المتحيّرة -> wandering stars
+الكواكب الثابتة -> fixed stars
+الهلال -> crescent
+الاتّصالات -> applications
+تحاويل السنين -> revolutions of the years
+الرخامة -> sundial
+البيضة -> egg
+اصحاب الطلسمات -> masters of talismans
+الصورة -> constellation
+الجزء -> part; degree
+الدرجة -> degree
+الدقيقة -> minute
+الثانية -> second
+الجنس -> order
+الدور -> revolution
+عدد مطلق -> an absolute number
+الممتحن -> tested
+القوس -> arc
+الجذر -> root
+البرهان -> proof
+الاعتدال -> equinox
+المنقلب / الانقلاب -> solstice; solstitial point
+الرصد -> observation
+المرتبة -> rank
+زمان / ازمان -> a time
+البلد / البلدان -> locality
+الميل / الاميال -> mile
+زيادة النهار الاطول -> excess of the longest day
+المطلع / المغيب -> rising [point] / setting [point]
+المقابل -> opposite
+المقسوم -> dividend
+الاختلاف الثاني -> second anomaly
+مجاز القمر -> passage of the moon
+الرجوع -> retrogradation
+التأريخ -> era
+التحويل -> conversion
+رؤية الهلال -> seeing of the crescent
+الجزء (في قوس الرؤية) -> part
+المطلق -> plain; general
+الظلّ -> shadow
+الاختلاف الأوّل / الثاني / الثالث -> first / second / third parallax
+الاستقامة -> direct motion
+الميل / الانحراف (لعرض الكوكب) -> inclination / slant
+الاشكال التسعة -> nine configurations
+حركة انتقال مقبلة ومدبرة -> a motion of displacement, advancing and retreating
+المسير -> motion
+القبلة -> qibla
+سمت القبلة -> azimuth of the qibla
+بيت (في القسمة) -> a cell
+الفرس (في الاسطرلاب) -> horse
+الفضلة الاولى / الثانية -> first / second residue
+الحاصل -> share
+التالي / يتلو -> following one / follows
+الوجوه -> faces
+المشارق / المغارب الشتوية والصيفية -> winter and summer risings / settings

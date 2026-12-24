@@ -66,7 +66,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 الوتر التامّ	al-watar al-tāmm	the full chord	chorda integra	the chord of the arc itself
 الوتر الراجع	al-watar al-rājiʿ	the versed sine	sinus versus	literally «the returning chord»: 60 − Sin(90° − a) for an arc a	van Dalen, p. 558
 القوس الراجعة	al-qaws al-rājiʿa	the arc of a versed sine	arcus sinui verso respondens
-وتر ما يبقى لتمام القوس الى ربع الدائرة	watar mā yabqā li-tamām al-qaws ilā rubʿ al-dāʾira	the sine of what remains of the arc to complete a quarter of the circle	sinus complementi; cosinus	the cosine	van Dalen, p. 554 (complement)
+وتر ما يبقى لتمام القوس الى ربع الدائرة	watar mā yabqā li-tamām al-qaws ilā rubʿ al-dāʾira	the sine of the complement	sinus complementi; cosinus	the cosine; literally «the sine of what remains to complete the arc to a quarter of the circle»	van Dalen, p. 554 (complement)
 تقويس	taqwīs	taking the arc	arcuatio	finding the arc that belongs to a given chord or sine
 الجذر	al-jidhr	the root	radix	the square root
 البرهان	al-burhān	proof	demonstratio geometrica; probatio		van Dalen, p. 553
@@ -86,10 +86,10 @@ arabic	transliteration	english	nallino_latin	note	reference
 العمران	al-ʿumrān	the inhabited land	terra habitabilis; loca culta		van Dalen, p. 562 (the inhabited world)
 الربع المسكون	al-rubʿ al-maskūn	the inhabited quarter [of the earth]	terra habitabilis
 الميل / الاميال	al-mīl, pl. al-amyāl	the mile	milliarium	not to be confused with al-mayl, the declination, written with the same letters	Sachau, p. 41
-خليج	khalīj	gulf; strait; channel	sinus	a branch of a sea: the Persian Gulf, the Strait of Gibraltar, the Bosporus
+خليج	khalīj	gulf; strait	sinus	a branch of a sea: the Berber Gulf, the Strait of Gibraltar, the Bosporus
 الجزائر الخالدات	al-jazāʾir al-khālidāt	the Eternal Islands	insulae Aeternae	the Fortunate Islands, from which longitudes are counted	van Dalen, p. 555 (Fortunate Isles)
 قبّة الارض	qubbat al-arḍ	the dome of the earth	fornix (cupola) Terrae	the point of the equator midway in longitude across the inhabited earth
-القائمون	al-qāʾimūn	upright objects	res erectae	literally «those standing»; their noon shadows
+القائمون	al-qāʾimūn	people standing	res erectae	their noon shadows show on which side of the zenith the sun passes (chapter 6)
 دولابيّ / رحاويّ	dūlābī / raḥāwī	like a water-wheel / like a millstone	ut rota aquaria / ut mola	the turning of the sphere at the equator and at the pole
 زيادة النهار الاطول	ziyādat al-nahār al-aṭwal	the excess of the longest day	incrementum longissimi diei	its excess over 12 hours	van Dalen, p. 561 (equation of daylight)
 نصف قوس النهار	niṣf qaws al-nahār	half the arc of the day	arcus semidiurnus
@@ -105,7 +105,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 التعديل	al-taʿdīl	interpolation	interpolatio	in the use of the tables; also «correction», «equation»	van Dalen, p. 558
 اصحاب الحساب	aṣḥāb al-ḥisāb	the calculators	calculatores	those who compute tables
 اختلاف الافق	ikhtilāf al-ufuq	the difference of the horizon	differentia horizontis	in modern terms sin h · tan φ, always southern (chapter 11)
-العمود الموري	al-ʿamūd al-mūrī	the indicating rod	stilus	the rod set up at the centre of the meridian circle (chapter 12)
+العمود الموري	al-ʿamūd al-mūrī	the indicating rod	stilus	the rod set up at the center of the meridian circle (chapter 12)
 الارتفاع الذي لا ميل لسمته	al-irtifāʿ alladhī lā mayla li-samtihi	the altitude whose azimuth has no inclination	altitudo cuius azimuth declinatione caret	the altitude of the sun when it stands due east or due west
 نظير	naẓīr	the counterpart	nadir	the sign or degree opposite on the ecliptic
 المقابل	al-muqābil	the opposite	oppositus		Wright, § 373
@@ -125,7 +125,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 الوتر الزائد	al-watar al-zāʾid	the exceeding chord	sinus crescens	120 less the sine of the complement of the declination of the culminating degree (chapter 25)
 اختلاف الكوكب	ikhtilāf al-kawkab	the variation of the star	variatio stellae	the difference in right ascension between the culminating degree and the degree of the star (chapter 25)
 المقسوم	al-maqsūm	the dividend	divisum	a named intermediate quantity of chapter 25
-الفلك الخارج المركز	al-falak al-khārij al-markaz	the eccentric sphere	excentricus	a sphere whose centre is not the centre of the earth	van Dalen, p. 562
+الفلك الخارج المركز	al-falak al-khārij al-markaz	the eccentric sphere	excentricus	a sphere whose center is not the center of the earth	van Dalen, p. 562
 فلك التدوير	falak al-tadwīr	the epicycle	epicyclus	literally «the sphere of turning»	van Dalen, p. 562
 البعد الاقرب	al-buʿd al-aqrab	the nearest distance	perigeum	the perigee	van Dalen, p. 553
 الفلك الممثّل	al-falak al-mumaththal	the parecliptic sphere	circulus pareclipticus	the sphere concentric with the ecliptic in whose plane a deferent lies; literally «the sphere made like [the ecliptic]»
@@ -136,19 +136,19 @@ arabic	transliteration	english	nallino_latin	note	reference
 الفلك المائل	al-falak al-māʾil	the inclined sphere	circulus deflectens (obliquus)	the sphere of the moon inclined about 5 degrees to the ecliptic; it cuts the ecliptic at the nodes
 الاختلاف المفرد	al-ikhtilāf al-mufrad	the single anomaly	inaequalitas simplex	the first anomaly of the moon, which appears alone at the conjunctions and oppositions
 الاختلاف الثاني	al-ikhtilāf al-thānī	the second anomaly	altera inaequalitas	the anomaly of the moon that depends on its distance from the sun, now called the evection	Dreyer, p. 193 (second inequality)
-نصف قطر فلك التدوير المنحرف	niṣf quṭr falak al-tadwīr al-munḥarif	the radius of the displaced epicycle	semidiametrus epicycli declivis	the radius of the epicycle in parts of which the distance of its centre from the earth is 60	van Dalen, p. 564 (adjusted radius of the epicycle)
+نصف قطر فلك التدوير المنحرف	niṣf quṭr falak al-tadwīr al-munḥarif	the radius of the displaced epicycle	semidiametrus epicycli declivis	the radius of the epicycle in parts of which the distance of its center from the earth is 60	van Dalen, p. 564 (adjusted radius of the epicycle)
 البعد المضعّف	al-buʿd al-muḍaʿʿaf	the doubled distance	elongatio duplicata	twice the distance of the mean moon from the mean sun	van Dalen, p. 554 (double elongation)
-الظلّ الصنوبري	al-ẓill al-ṣanawbarī	the pine-shaped shadow	umbra pinea	the conical shadow of the earth
+الظلّ الصنوبري	al-ẓill al-ṣanawbarī	the pine-cone shadow	umbra pinea	the conical shadow of the earth
 قطر الظلّ	quṭr al-ẓill	the diameter of the shadow	diametrus umbrae	the apparent diameter of the earth's shadow where the moon passes through it	van Dalen, p. 562
 مجاز القمر	majāz al-qamar	the passage of the moon	transitus Lunae	the place where the moon passes through the shadow
 المحاق	al-muḥāq	the dark of the moon		the days about the conjunction when no light is seen in the moon
-الاجتماع المرئي	al-ijtimāʿ al-marʾī	the visible conjunction	coniunctio apparens	the conjunction as seen from the place of observation; the middle of an eclipse of the sun
-العرض المرئي	al-ʿarḍ al-marʾī	the visible latitude	latitudo apparens	the latitude of the moon as seen, altered by its parallax
+الاجتماع المرئي	al-ijtimāʿ al-marʾī	the apparent conjunction	coniunctio apparens	the conjunction as seen from the place of observation; the middle of an eclipse of the sun
+العرض المرئي	al-ʿarḍ al-marʾī	the apparent latitude	latitudo apparens	the latitude of the moon as seen, altered by its parallax
 ساعة زمانيّة	sāʿa zamāniyya	a seasonal hour	hora temporalis	a twelfth of the daytime or of the night	van Dalen, p. 558
 المكعّب	al-mukaʿʿab	the cube	cubus	the solid of the diameter; the sizes of the bodies are compared as the cubes of their diameters
 عظم الجرم	ʿiẓam al-jirm	the size of the body	magnitudo	the volume of the sun, the moon or the earth
-تعديل الحاصّة والمركز	taʿdīl al-ḥāṣṣa wa-l-markaz	the equation of the anomaly and the centre	aequatio anomaliae et centri	the equation produced by the eccentric, applied both to the centre and to the anomaly	van Dalen, p. 561 (equation of anomaly, equation of centre)
-المركز	al-markaz	the centre	centrum	the distance of the centre of the epicycle from the farthest distance of the eccentric	van Dalen, p. 557 (centrum)
+تعديل الحاصّة والمركز	taʿdīl al-ḥāṣṣa wa-l-markaz	the equation of the anomaly and the center	aequatio anomaliae et centri	the equation produced by the eccentric, applied both to the center and to the anomaly	van Dalen, p. 561 (equation of anomaly, equation of center)
+المركز	al-markaz	the center	centrum	the distance of the center of the epicycle from the farthest distance of the eccentric	van Dalen, p. 557 (centrum)
 الرجوع	al-rujūʿ	retrogradation	regressus		van Dalen, p. 557
 التأريخ	al-taʾrīkh	the era	aera	a count of years from an epoch	van Dalen, p. 553
 السنة الكبيسة	al-sana al-kabīsa	the leap year	annus bisextilis		Sachau, p. 15
@@ -163,13 +163,13 @@ arabic	transliteration	english	nallino_latin	note	reference
 قوس الرؤية	qaws al-ruʾya	the arc of seeing	arcus apparitionis	the arc of the equator that sets between sunset and moonset when the crescent is first seen: 11;45 on the mean (chapter 41)	Sachau, p. 391 (arc of vision)
 قوس الرؤية المعدّل	qaws al-ruʾya al-muʿaddal	the corrected arc of seeing	arcus apparitionis aequatus	corrected for the elongation and the distance of the moon (chapter 41)
 الجزء (في قوس الرؤية)	al-juzʾ	the part	portio	in chapter 41, the amount by which the arc of seeing is increased or decreased
-برسم الزيادة / برسم النقصان	bi-rasm al-ziyāda / bi-rasm al-nuqṣān	with the mark of the excess / of the shortfall	crescens / decrescens	a quantity labelled as an excess or a shortfall, to be subtracted or added later (chapter 41)	van Dalen, pp. 557, 564 (additive, subtractive)
+برسم الزيادة / برسم النقصان	bi-rasm al-ziyāda / bi-rasm al-nuqṣān	with the mark of the excess / of the shortfall	crescens / decrescens	a quantity labeled as an excess or a shortfall, to be subtracted or added later (chapter 41)	van Dalen, pp. 557, 564 (additive, subtractive)
 حصص أبعاد القمر	ḥiṣaṣ abʿād al-qamar	the shares of the distances of the moon	portiones longinquitatum Lunae	the column of minutes, 0 at the farthest and 60 at the nearest distance of the moon on its epicycle, that scales a correction
 أصابع الضوء	aṣābiʿ al-ḍawʾ	the digits of light	digiti luminis	twelfths of the visible half of the moon; one digit for each 15 degrees of elongation (chapters 30, 41)
 درج المغارب / ازمان المغارب	daraj al-maghārib / azmān al-maghārib	the degrees of the settings / the times of the settings	gradus occasuum / tempora occasuum	arcs of the equator that set with arcs of the ecliptic in a given clime
 المكث	al-makth	the stay	mora	the time a star spends above the earth; half the arc of the day is half its stay
 الشفق	al-shafaq	the twilight	crepusculum		Sachau, p. 8
-اعتدال الطرفين	iʿtidāl al-ṭarafayn	the levelness of the horns	cornuum aequalitas	of the crescent (chapter 41)
+اعتدال الطرفين	iʿtidāl al-ṭarafayn	the uprightness of the tips	cornuum aequalitas	of the crescent (chapter 41)
 ذات الصفائح	dhāt al-ṣafāʾiḥ	the astrolabe	astrolabium	literally «the one with the plates»	Sachau, p. 357
 العضادة	al-ʿiḍāda	the alidade	alhidada	the sighting rule of the astrolabe, with two holes
 المسطرة	al-misṭara	the ruler	regula
@@ -191,7 +191,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 الحاصّة المعدّلة	al-ḥāṣṣa al-muʿaddala	the corrected anomaly	anomalia aequata		van Dalen, p. 556
 التعديل الثاني	al-taʿdīl al-thānī	the second equation	secunda aequatio	the equation of the second anomaly of the moon	van Dalen, p. 561
 ساعات الاجتماع المطلقة	sāʿāt al-ijtimāʿ al-muṭlaqa	the plain hours of the conjunction	horae coniunctionis adproximatae	mean equal hours, before they are converted into hours of the irregular days
-الأيّام المختلفة	al-ayyām al-mukhtalifa	the irregular days	nychthemera inaequalia	the true solar days, as against the mean days
+الأيّام المختلفة	al-ayyām al-mukhtalifa	the unequal days	nychthemera inaequalia	the true solar days, as against the mean days; their hours are found from the mean ones by the equation of the days
 مذهب الدقائق	madhhab al-daqāʾiq	the method of minutes	methodus qua nychthemerum 60 minutorum esse ponitur	the day and night counted as 60 minutes, so that 2½ minutes are an hour
 حركة العرض	ḥarakat al-ʿarḍ	the motion in latitude	motus latitudinis	the motion of the moon counted from the northern node
 المطلق	al-muṭlaq	plain; general	generaliter; adproximatus	unqualified: a time not yet converted or refined, or a statement in general terms	van Dalen, p. 559 (absolute)
@@ -206,7 +206,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 تكسير	taksīr	the area	area; superficies
 السهم	al-sahm	the sagitta	sagitta	the height of a segment of a circle, from the chord to the arc	van Dalen, p. 558 (versed sine, literally arrow)
 الوتر المشترك	al-watar al-mushtarak	the common chord	sinus communis	the chord through the two intersections of the circles of the moon and the shadow
-مثلّثة القمر / مثلّثة الظلّ	muthallathat al-qamar / muthallathat al-ẓill	the triangle of the moon / of the shadow	triangulum Lunae / umbrae	the triangle on the common chord with its apex at the centre
+مثلّثة القمر / مثلّثة الظلّ	muthallathat al-qamar / muthallathat al-ẓill	the triangle of the moon / of the shadow	triangulum Lunae / umbrae	the triangle on the common chord with its apex at the center
 قوس القمر / قوس الظلّ	qaws al-qamar / qaws al-ẓill	the arc of the moon / of the shadow	arcus Lunae / umbrae	its area, the arc times the radius, is that of the sector
 انحراف الظلمة	inḥirāf al-ẓulma	the deviation of the darkening	inclinatio obscuritatis	the direction on the horizon of the point of the moon's edge where the eclipse begins or ends
 دائرة السمت	dāʾirat al-samt	the circle of the azimuths	imago azimuthorum	a diagram with seven circles for the seven climes
@@ -220,7 +220,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 جداول ثاون	jadāwil Thāwun	the tables of Theon	tabulae Theonis	Theon's tables of the parallax for the climes	Sachau, p. 12 (the Canon of Theon)
 الربع الشرقيّ / الربع الغربيّ	al-rubʿ al-sharqī / al-rubʿ al-gharbī	the eastern / the western quarter	quadrans orientalis / occidentalis	of the sphere above the horizon, on either side of the point 90 parts from the ascendant
 البعد الابعد (للكوكب)	al-buʿd al-abʿad	the farthest distance (of a star)	maxima distantia; apogeum	the apogee of the eccentric of a planet (chapter 45)	van Dalen, p. 553
-المركز المعدّل	al-markaz al-muʿaddal	the corrected centre	centrum aequatum		van Dalen, p. 557 (corrected centrum)
+المركز المعدّل	al-markaz al-muʿaddal	the corrected center	centrum aequatum		van Dalen, p. 557 (corrected centrum)
 دقائق اختلاف البعدين	daqāʾiq ikhtilāf al-buʿdayn	the minutes of the difference of the two distances	minuta differentiae duarum longinquitatum	the sixtieths that scale the equation between the mean and the extreme distances of the epicycle	van Dalen, p. 556 (interpolation minutes)
 تقويم الكوكب	taqwīm al-kawkab	the computed position of the star	correctio planetae	its true longitude as a number, before it is cast off in signs	van Dalen, p. 563 (true position)
 المقام الاوّل / المقام الثاني	al-maqām al-awwal / al-maqām al-thānī	the first / the second station	prima / secunda statio	the anomalies at which a planet turns retrograde and direct (chapter 46)	van Dalen, p. 563
@@ -228,7 +228,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 حصص العرض	ḥiṣaṣ al-ʿarḍ	the shares of the latitude	portiones latitudinis	the column of sixtieths, common to all the planets, that scales their latitudes (chapter 47)	van Dalen, p. 555
 افيجيون / فريجيون	afījiyūn / farījiyūn	afījiyūn / farījiyūn	afīǵiyūn / ferīǵiyūn	the Greek apogeion and perigeion, names of the columns of the northern and the southern latitude (chapter 47)
 الميل / الانحراف (لعرض الكوكب)	al-mayl / al-inḥirāf	the inclination / the slant	inclinatio / obliquitas	Ptolemy's enklisis and loxōsis, the two tilts of the epicycles of Venus and Mercury	van Dalen, pp. 555, 563 (slant, deviation)
-تشريق / تغريب	tashrīq / taghrīb	coming out in the east / going down in the west	ortus / occasus	the appearance and the disappearance of a star near the sun (chapter 48)	Wright, § 481 (orientality, occidentality)
+تشريق / تغريب	tashrīq / taghrīb	coming out in the east, easting / going down in the west, westing	ortus / occasus	the appearance and the disappearance of a star near the sun (chapter 48)	Wright, § 481 (orientality, occidentality)
 الاشكال الاربعة	al-ashkāl al-arbaʿa	the four configurations	quatuor figurae	of Venus and Mercury with the sun: evening rising and setting, morning rising and setting
 الاشكال التسعة	al-ashkāl al-tisʿa	the nine configurations	novem figurae	of a fixed star with the sun, Ptolemy's schēmatismoi (Almagest VIII 4; chapter 49)
 تشريق الغدوات / تغريب العشيّات	tashrīq al-ghadawāt / taghrīb al-ʿashiyyāt	the morning easting / the evening westing	ortus anterior antelucanus / occasus anterior vespertinus	the first and the ninth configuration	Wright, § 481 (orientality, occidentality)
@@ -244,24 +244,23 @@ arabic	transliteration	english	nallino_latin	note	reference
 الذؤابة	al-dhuʾāba	the Lock	Coma (Berenices)	the cluster that Ptolemy leaves out of his count of 1022 stars
 الفرد	al-fard	the Solitary One	Solitarius (α Hydrae)		Allen, p. 249
 المرزم	al-mirzam	al-Mirzam	al-Mirzam	a name the Arabs give to several stars that precede a bright one	Allen, p. 129
-الكواكب السحابيّة	al-kawākib al-saḥābiyya	the cloudy stars	stellae nebulosae	Ptolemy's nebulous stars, five in his catalogue	van Dalen, p. 557
-الكواكب المظلمة	al-kawākib al-muẓlima	the dark stars	stellae obscurae	Ptolemy's faint stars, nine in his catalogue
+الكواكب السحابيّة	al-kawākib al-saḥābiyya	the nebulous stars	stellae nebulosae	literally «cloudy»; five in Ptolemy's catalogue	van Dalen, p. 557
+الكواكب المظلمة	al-kawākib al-muẓlima	the faint stars	stellae obscurae	literally «dark»; nine in Ptolemy's catalogue
 مزاج (الكوكب)	mizāj	the temperament (of a star)	temperamentum	its astrological nature, likened to that of the planets	van Dalen, p. 563
 منازل القمر	manāzil al-qamar	the lunar mansions	mansiones lunares	the twenty-eight stations of the moon that divide the zodiac; chapter 51 names them by the signs in which they lie	Allen, p. 8; Sachau, p. 335 (lunar stations)
 الرشاء	al-rishāʾ	al-Rishāʾ, the Rope	ar-Rišāʾ	the last lunar mansion, added in chapter 51 after Nallino's emendanda	Allen, p. 342 (the Cord)
 الفرغ المقدّم / الفرغ المؤخّر	al-fargh al-muqaddam / al-fargh al-muʾakhkhar	the front Spout / the rear Spout	al-Farġ anterior / posterior	the twenty-sixth and twenty-seventh lunar mansions	Allen, p. 325 (the Fore Spout, the Second Spout)
 حركة انتقال مقبلة ومدبرة	ḥarakat intiqāl muqbila wa-mudbira	a motion of displacement, advancing and retreating	motus translationis prorsum et retrorsum	the trepidation of the fixed stars (chapter 52)	Dreyer, p. 251 (trepidation)
 الإقبال	al-iqbāl	the advance	progressio	the forward half of the trepidation	Dreyer, p. 251 (trepidation)
-استدرك على	istadraka ʿalā	to correct (an earlier observer) by	addere	the amount by which a later observer's value improves on an earlier one's, as a number of days
+استدرك على	istadraka ʿalā	to correct (an earlier observer)	addere	with the amount by which a later observer's value improves on an earlier one's, as a number of days
 بختنصّر الاوّل	Bukhtanaṣṣar al-awwal	Nabonassar	Nabonassar	the Arabic name of Nabonassar, whose era Ptolemy uses (chapters 32, 51, 52)	Sachau, p. 28
 الاسكندر الماقدوني	al-Iskandar al-Māqadūnī	Alexander the Macedonian	Alexander Macedo	his era in chapter 52 is the era from his death, the era of Philip	Sachau, p. 32
 زمان السنة	zamān al-sana	the length of the year	anni spatium		Dreyer, p. 203
 المسير	al-masīr	the motion	motus	a rate of motion, as of the fixed stars (chapter 52)	van Dalen, p. 555
 تحويل السنة	taḥwīl al-sana	the revolution of the year	revolutio anni	the moment at which the sun returns to its longitude at a birth or another beginning (chapter 53)	Wright, § 521 (anniversary)
 الأصل (للتحويل)	al-aṣl	the root	origo	the moment of the birth or other beginning from which revolutions are counted (chapter 53)	van Dalen, p. 553 (epoch value, literally root)
-سنو المواليد	sinū al-mawālīd	the years of nativities	anni nativitatum		van Dalen, p. 565 (nativity)
+سنو المواليد	sinū al-mawālīd	the years of nativities	anni nativitatum	counted from a birth (chapter 53)	van Dalen, p. 565 (nativity)
 يوم التقويم	yawm al-taqwīm	the day of computation	dies correctionis	the day with whose hours the mean motions are taken from the tables
-الايّام المختلفة	al-ayyām al-mukhtalifa	the unequal days	dies inaequales	the true days, whose hours are found from the mean ones by the equation of the days	van Dalen, p. 561 (equation of time)
 سباط	Subāṭ	Subāṭ	Subat (Februarius)	the month of the Rūmī year in which the leap day falls (chapter 32)	Sachau, p. 136 (Shubâṭ)
 المقابلة	al-muqābala	the opposition	oppositio	the aspect of six signs, 180° (chapter 54)	Wright, § 373
 التربيع	al-tarbīʿ	the quadrature	quadratura	the aspect of three signs, 90°	Wright, § 373 (quartile)
@@ -278,7 +277,7 @@ arabic	transliteration	english	nallino_latin	note	reference
 الوتر المعدّل	al-watar al-muʿaddal	the corrected chord	chorda aequata	a step of the long rule for the projected sextile (chapter 54)
 حصة التقويم	ḥiṣṣat al-taqwīm	the share of the correction	argumentum correctionis	a step of the same rule
 الضلع الثاني المعدّل	al-ḍilʿ al-thānī al-muʿaddal	the corrected second side	secundum latus aequatum	a step of the same rule
-الكرة التي تقع الدوائر على قطبيها	al-kura allatī taqaʿu l-dawāʾir ʿalā quṭbayhā	the sphere on whose poles the circles fall	globus super cuius polos circuli incidunt	a sphere with great circles drawn through its poles (chapter 54)
+الكرة التي تقع الدوائر على قطبيها	al-kura allatī taqaʿu l-dawāʾir ʿalā quṭbayhā	the sphere where the circles pass through its two poles	globus super cuius polos circuli incidunt	a sphere with great circles drawn through its poles (chapter 54)
 مطالع البروج فيما بين الاوتاد	maṭāliʿ al-burūj fīmā bayn al-awtād	the ascensions of the signs between the cardines	ascensiones signorum inter paxillos	the arcs of the equator that astrologers need for directions (chapter 55)	Wright, § 499
 وتد وسط السماء	watad wasaṭ al-samāʾ	the cardine of the middle of the sky	paxillus medii Caeli		Wright, § 503
 وتد الطالع / وتد الغارب	watad al-ṭāliʿ / watad al-ghārib	the cardine of the ascendant / of the setting point	paxillus ascendentis / occidentis		Wright, § 499

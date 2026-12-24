@@ -1,18 +1,18 @@
 # al-Battānī, *al-Zīj al-Ṣābiʾ* — an English translation
 
-An English translation of the canons of al-Battānī's *Zīj*: the list of the 57 chapters and the chapters themselves, translated from the Arabic text as Nallino printed it in Part III of his edition (Rome, 1899), which this repository transcribes line by line in [S10](../S10/textus/), [S11](../S11/textus/) and [S12](../S12/textus/). No complete translation of the *Zīj* into a modern language exists; Nallino's Latin translation (Part I, Milan, 1903) is the only complete one.
+An English translation of the canons of al-Battānī's *Zīj*: the list of the 57 chapters and the chapters themselves, translated from the Arabic text as Nallino printed it in Part III of his edition (Rome, 1899), which this repository transcribes line by line in [S10](../S10/textus/), [S11](../S11/textus/) and [S12](../S12/textus/). We know of no other complete translation of the *Zīj* into a modern language; Nallino translated it into Latin (Part I, Milan, 1903). The chapters were translated anew on 24 December 2026: [how, and with which instruction](voice/).
 
 ## What the translation aims at
 
-The English should say everything the Arabic says, in the order in which al-Battānī says it. It should also read as plain modern English. Concretely:
+The English should say everything the Arabic says, and let al-Battānī speak as he would today. Concretely:
 
 - **Every sentence is translated.** Nothing is summarised or left out, and no explanation is worked into the text. Every number, example and step of a procedure stands as al-Battānī gives it. Each paragraph of the English carries the anchors of the Arabic lines it translates. A script checks that every line of the Arabic text is covered once.
-- **Modern English, not the English of older translations.** Short sentences where the Arabic chains clauses with *wa-* and *fa-*. No archaisms, and no calques of Latin syntax. Mathematical statements are put the way a reader of today expects them, without changing what they say: «multiply it by itself» stays a multiplication, a sine stays «the half of the chord of twice the arc» where al-Battānī defines it so, and is called the sine once he has defined it.
+- **His voice.** The same person, with the same temper, in the English that people use now. His images stay, a long sentence that climbs is left to climb, and he sounds as formal as he meant to sound, no more and no less. Nothing is made simpler than it is, and nothing is added. Mathematical statements keep their form: «multiply it by itself» stays a multiplication, and a sine is «half the chord of twice the arc» where he defines it so.
 - **Exact technical terms, used consistently.** One English term for each Arabic term, recorded in [glossary.tsv](glossary.tsv) with Nallino's Latin equivalent and, where one was found, a place in a standard work in English that uses the term or explains the thing (see [The works cited in the glossary](#the-works-cited-in-the-glossary)). Where an English term is not self-explanatory, the glossary says what it means. The standard modern name is used where it means exactly the same thing: «the ecliptic» for *falak al-burūj*, «the equator» for *falak muʿaddil al-nahār*. A literal rendering is used where al-Battānī's notion differs from the modern one: «the horizontal shadow» and «the vertical shadow» for *al-ẓill al-mabsūṭ* and *al-ẓill al-qāʾim*, not cotangent and tangent.
-- **Numbers in numerals.** Al-Battānī writes most numbers in words. The translation gives them in figures with their units (23° 35′, 365 days 5 hours), since the value is what matters and figures are easier to check. Sexagesimal fractions keep their places as written (minutes, seconds, thirds).
+- **Numbers as he writes them.** Numbers that he writes in words stand in words, numbers that he writes in the letters of the alphabet stand in figures with their units (176° 51′). Sexagesimal fractions keep their places as written (minutes, seconds, thirds).
 - **Figures.** The figures are redrawn from the measurements made for the Arabic edition, at the printed size and in the printed orientation. Their letters are transliterated (ا A, ب B, ج G, د D, ه H, و W, ز Z, ح Ḥ, ط Ṭ, ي Y, ك K, ل L, م M, ن N, س S, ع ʿ, ف F, ص Ṣ, ق Q, ر R, ش Sh, ت T, ث Th, خ Kh, ذ Dh, ض Ḍ, ظ Ẓ, غ Gh, and لا, lām-alif, LA), and the words on them are translated. Dark halves are hatched as printed. A figure that fills most of a page stands at the top of a page, with its notes under it.
-- **Brackets for additions.** Words that the English needs only to be grammatical are not marked. Words added for the sense stand in square brackets, sparingly.
-- **Notes, kept apart from the text.** Quotations from the Qurʾān are identified in notes. A note also records where Nallino corrects the Arabic and the translation follows him, where the translation corrects a misprint that his corrigenda do not list, and where it reads the Arabic differently from Nallino. Corrections that concern only the grammatical form of a word, and do not change the English, are not noted. Pages and lines are cited by Nallino's page numbers and his marginal line numbers, which his corrigenda also use.
+- **Brackets.** Words in square brackets are supplied: by Nallino in the Arabic, or where a word has dropped out.
+- **Notes, kept apart from the text.** Quotations from the Qurʾān are identified in notes. A note also records where Nallino corrects the Arabic and the translation follows him, where the translation corrects a misprint that his corrigenda do not list, where it reads the Arabic differently from Nallino, and where the reckoning shows a slip of the text: the English keeps the slip, and the note says what is right. Corrections that concern only the grammatical form of a word, and do not change the English, are not noted. Pages and lines are cited by Nallino's page numbers and his marginal line numbers, which his corrigenda also use.
 
 ## Sources and checks
 
@@ -22,7 +22,9 @@ The English should say everything the Arabic says, in the order in which al-Batt
 - The notes cite the *Almagest* by book and chapter as in Heiberg's edition and Toomer's translation. Nallino cites Halma's edition, whose chapters of Book I are numbered differently.
 - [tools/sources.py](tools/sources.py) writes, for any chapter, the Arabic lines and Nallino's Latin of the same chapter in reading order. This is the working view for translating and checking a chapter.
 
-The work runs chapter by chapter. First the Arabic is read with Nallino's apparatus, then translated paragraph by paragraph. Each paragraph is compared with Nallino's Latin. Every number is checked against the Arabic. Then the chapter is reread once as English.
+The first English was made chapter by chapter in October 2026: each paragraph was compared with Nallino's Latin, and every number with the Arabic. The new English was made from the Arabic in one go and read whole beside the Arabic and beside the first; the steps are in [voice/](voice/).
+
+**God or Allah.** We were not sure whether the English should say “God” or “Allah”. It says “God”, because the translation that we preferred as a whole, among five trials, says so; in shāʾ Allāh stays, as “inshallah”. If you know more about this than we do, please tell us, in [an issue](https://github.com/KokunoYumeto/al-battani/issues). We are happy to change it to whatever is right.
 
 ## The works cited in the glossary
 
@@ -53,6 +55,7 @@ Al-Battānī's astrological history, *Kitāb fī dalāʾil al-qirānāt wa-l-kus
 | `tables/*.tsv`, `build_tables.py` | the English of the tables of Part III, one file per table, keyed to the rows transcribed in [S13](../S13/); `build_tables.py` checks that every row is translated once and sets the tables with their numbers from S13 |
 | `alignment.tsv` | every block of the English with its Arabic lines and pages |
 | `tables_part2/` | the tables of Part II that Part III does not print, with English in place of Nallino's Latin heads ([README](tables_part2/README.md)) |
+| `voice/` | how the English of the chapters was made: the instruction as it was sent, the same passages under five prompts, the readings ([README](voice/README.md)) |
 | `glossary.tsv` | the technical terms: Arabic, transliteration, English, Nallino's Latin, a note, a reference |
 | `tools/sources.py` | the Arabic and Nallino's Latin of a chapter side by side |
 | `checks/rules.py` | numerical checks of the mathematical claims in the notes (chapters 12, 18, 24, 25, 28, 30, 32, 33, 36, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 50, 51, 52, 53, 54, 55, 56 and 57, with the short chapters after 57, the date of the star catalogue and the latitude of the tables of 1211), with their output in `rules.out.txt` |
@@ -62,4 +65,4 @@ Al-Battānī's astrological history, *Kitāb fī dalāʾil al-qirānāt wa-l-kus
 
 - al-Battānī: the text.
 - C. A. Nallino: the edition of the Arabic text, the Latin translation and the notes (1899–1907).
-- The translation: AI-translated (Claude Opus 5.5 at effort max; corrections of 22 December 2026 by Claude Opus 5.6 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The translation of the 57 chapters and of the chapters A to H: AI-translated by GPT-6.2 Sol at reasoning effort max, read whole beside the Arabic by Claude Opus 5.6 at effort high, corrected by Claude Opus 5.6 at effort max, December 2026. The translation of the tables and of Nallino's writings: AI-translated by Claude Opus 5.5 at effort max, October to December 2026, with corrections by Claude Opus 5.6 at effort max; his notes under the tables of places and stars by GPT-6.2 Sol at reasoning effort max. The notes to the chapters are by Claude Opus 5.5 and 5.6 at effort max. No person has proofread it. Dedicated to the public domain (CC0 1.0).

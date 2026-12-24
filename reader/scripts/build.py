@@ -31,7 +31,7 @@ def make():
         body.insert(0, "\\Enter{ar}\\thispagestyle{zijfirst}\n\\begin{RightToLeft}{AR}\\ArText\n\\ArTitle{النصّ العربيّ}{كتاب الزيج الصابئ}{تأليف ابي عبد اللّٰه محمّد بن سنان بن جابر الحرّانيّ المعروف بالبتّانيّ}{%s}\n\\input{zij-ar}\n\\end{RightToLeft}\n\\marks\\UnMarks{\\unexpanded{\\AR{الجداول}}}\n\\input{zijtab-ar}" % c.pdfstr("Arabic: كتاب الزيج الصابئ"))
     import anchors; anchors.run([l for l in ("ar", "en", "zh", "la") if l in PARTS])
     if "--front" in opt:
-        import front; front.build(); files += ["cover", "contents", "glossary", "glossary-zh", "names-zh", "back"]
+        import front; front.build(); files += ["cover", "contents", "glossary", "glossary-zh", "names-zh", "english-made", "back"]
         body.insert(0, "\\Enter{en}\\pagestyle{guide}\\input{cover}\n\\input{contents}\\pagestyle{zij}"); body.append("\\Enter{en}\\pagestyle{guide}\\input{back}")
     texts = [c.UP / (f + ".tex") for f in files]
     (BUILD / "mainbody.txt").write_text("\n".join(body), encoding="utf-8")
@@ -46,7 +46,7 @@ def make():
     if any(f.endswith("-zh") for f in files) or "--front" in opt:
         (BUILD / "zhmain.txt").write_text(main, encoding="utf-8"); S = (c.ROUTE / "make_glyph_source.py").read_text(encoding="utf-8").rstrip(); assert S.endswith("\nmain()")
         d = {"__name__": "x"}; exec(S[:-len("main()")], d); old = d["needed"]; d["needed"] = lambda fs: old(fs) | set("“”—…·")
-        sys.argv = ["x", "SC", CJK, str(c.UP / "zh-glyphs.tex"), "-"] + [str(t) for t in texts if t.stem.endswith("-zh") or t.stem in ("cover", "contents", "back")] + [str(BUILD / "zhmain.txt")]; d["main"]()
+        sys.argv = ["x", "SC", CJK, str(c.UP / "zh-glyphs.tex"), "-"] + [str(t) for t in texts if t.stem.endswith("-zh") or t.stem in ("cover", "contents", "english-made", "back")] + [str(BUILD / "zhmain.txt")]; d["main"]()
         z = (c.UP / "zh-glyphs.tex").read_text(encoding="utf-8")
         z = re.sub(r"\\GC\{(201C|201D|2014|2026|00B7)\}", r"\\GW{\1}", z); (c.UP / "zh-glyphs.tex").write_bytes(z.encode()); forms.append(r"\input{zh-glyphs}")
     for f in sorted(c.UP.glob("*-glyphs.tex")): c.ofl().put(f)                 # the licence of the font data stands in each file that holds it

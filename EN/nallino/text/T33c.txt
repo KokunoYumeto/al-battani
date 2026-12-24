@@ -35,7 +35,7 @@
 @grid 0750b001..0750b031
 .center f. 241r
 .colpad 0 0
-% the Persian months, capitalised in English, begin 0.8 mm further left than in the Latin edition (32.48l>2.61),
+% the Persian months, capitalized in English, begin 0.8 mm further left than in the Latin edition (32.48l>2.61),
 % so that the longest does not touch the rule after it
 .cols 0 <|| 14.40r<4.27 | 8.24c ! 14.23c | 8.01c ! 23.18l>2.22 | 6.35c || 32.48l>1.8 | 5.72c | 5.51c | 5.30c | 5.64c | 5.64c | 5.38c | 5.53c ||>
 .vspace 2.074
