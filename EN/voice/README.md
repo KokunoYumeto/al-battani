@@ -17,12 +17,14 @@ It says nothing about al-Battānī himself. We had tried that first: a page on h
 3. Programs compared page marks, numbers, brackets and the letters of the figures with the Arabic.
 4. Six readers (Claude Opus 5.6 at effort high) read the new English whole beside the Arabic and beside the first English, which had been checked against the Arabic and against Nallino's Latin, and did the sums. To see how well they read, changes of meaning had been put into their copies in 19 places; they found all 19.
 5. Their other findings, 447 with those on the notes, were decided one by one by Claude Opus 5.6 at effort max: 311 changes of the English, 85 changes of the notes, 35 new notes; 16 needed nothing.
+6. Last, the words for peoples, religions and countries were looked at once more beside the Arabic. A glossary carries the view of the people it was taken from: Nallino's Latin calls the emperor Julian “the pagan”, and our tables had taken that over; the Arabic has *al-ḥanīf*, a word that the Qurʾān uses of Abraham. Such words are kept now, and what stands before the tables of the kings explains them.
 
 No person has proofread the English.
 
 ## What we noticed
 
 - The new translator found many slips of the text that the first English had passed over, because it was asked to report them. 35 of them have a note now. Each was reckoned again before it was entered.
+- It is better to look at such words in the glossary before the translation goes out than after it.
 - One word for one thing does not come by itself over 23 requests, even with a glossary. The readers' most frequent remark was a technical word that changed from chapter to chapter.
 - We were not sure whether the English should say “God” or “Allah”. It says “God”, because the translation that we preferred as a whole, among five trials, says so; in shāʾ Allāh stays, as “inshallah”. If you know more about this than we do, please tell us, in [an issue](https://github.com/KokunoYumeto/al-battani/issues). We are happy to change it to whatever is right.
 

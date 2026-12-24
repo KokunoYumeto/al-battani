@@ -620,7 +620,8 @@ def main():
     if not parts:
         target.unlink(missing_ok=True)
         return built
-    intro = tex((HERE / "tables" / "intro.txt").read_text(encoding="utf-8").strip())
+    # each paragraph by itself: the first one names the mark * of the corrected numbers
+    intro = "\n\n".join(tex(p) for p in re.split(r"\n\s*\n", (HERE / "tables" / "intro.txt").read_text(encoding="utf-8").strip()))
     top = (r"\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}"
            r"\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}\setlength{\extrarowheight}{2.2pt}" + "\n" +
            r"\clearpage\pdfbookmark[0]{第三部分的表}{tables}{\Large\bfseries 第三部分的表\par}"
