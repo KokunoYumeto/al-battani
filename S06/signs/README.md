@@ -1,4 +1,4 @@
-# S06 — The weekday signs of the years and months (Part II pp. 7–8)
+# S06 — The weekday marks of the years and months (Part II pp. 7–8)
 
 Two tables for finding the weekday on which a year or month begins. A «sign» is a weekday number, 1 = Sunday … 7 = Saturday.
 

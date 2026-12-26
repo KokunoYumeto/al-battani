@@ -19,7 +19,6 @@ It says nothing about al-Battānī himself. We had tried that first: a page on h
 5. Their other findings, 447 with those on the notes, were decided one by one by Claude Opus 5.6 at effort max: 311 changes of the English, 85 changes of the notes, 35 new notes; 16 needed nothing.
 6. Last, the words for peoples, religions and countries were looked at once more beside the Arabic. A glossary carries the view of the people it was taken from: Nallino's Latin calls the emperor Julian “the pagan”, and our tables had taken that over; the Arabic has *al-ḥanīf*, a word that the Qurʾān uses of Abraham. Such words are kept now, and what stands before the tables of the kings explains them.
 
-No person has proofread the English.
 
 ## What we noticed
 

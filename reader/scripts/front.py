@@ -3,13 +3,13 @@ import csv, re, common as c, nalt
 from pathlib import Path
 B = Path(c.B)
 rd = lambda f: list(csv.DictReader(open(B / f, encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
-def esc(s): return re.sub(r"([&%#_$])", r"\\\1", s or "").replace("«", "“").replace("»", "”")
+def esc(s): return re.sub(r"\(~(\d)", r"(c.~\1", re.sub(r"([&%#_$])", r"\\\1", s or "").replace("«", "“").replace("»", "”"))
 def han(s): return re.sub(r"([\u2E80-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF](?:[\u2E80-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF·0-9 ]*[\u2E80-\u9FFF\uF900-\uFAFF\u3000-\u303F\uFF00-\uFFEF])?)", r"\\ZhW{\1}", s)
-def arab(s): return re.sub(r"([\u0600-\u06FF](?:[\u0600-\u06FF\s]*[\u0600-\u06FF])?)", r"\\AR{\1}", s)
+def arab(s): return re.sub(r"([\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF](?:[\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF\s،؛؟]*[\u0600-\u06FF\u0750-\u077F\uFB50-\uFEFF])?)", lambda m: r"\AR{%s}" % c.mirror(m.group(1)), s)
 def gloss():
     G = rd("EN/glossary.tsv"); o = []
     for r in G:
-        w = lambda k: arab(esc(r.get(k))); n = w("note"); ref = esc(r.get("reference"))
+        w = lambda k: arab(esc(r.get(k))); n = w("note"); ref = w("reference")
         o.append(r"\GRow{%s}{%s}{%s}{%s}{%s}" % (r"\\".join(r"\AR{%s}" % c.mirror(x.strip()) for x in r["arabic"].split("/")), w("transliteration"), w("nallino_latin"), w("english") + (r"\ {\footnotesize(%s)}" % n if n else ""), ref))
     (c.UP / "glossary.tex").write_bytes(("\n".join(o) + "\n").encode())
     Z = rd("ZH/DICTIONARY_ZH.tsv"); N = rd("ZH/names_zh.tsv"); a = []
@@ -48,7 +48,7 @@ def contents():
 """ + "\n".join(o) + "\n}\n\\clearpage\n").encode()); return len(o)
 COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \thispagestyle{empty}\noindent\Series{READING EDITION IN ARABIC, LATIN, ENGLISH AND CHINESE}\par
-\vspace*{7mm}
+\vspace*{3mm}
 \noindent{\LARGE\color{Ink}al-Battānī}\par
 \vskip 7mm
 \noindent{\color{Ink}\GSsize{31}{40}\AR{كتاب الزيج الصابئ}\par}
@@ -58,22 +58,23 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \noindent{\Large\color{Ink}Opus astronomicum\quad\textcolor{Hairline}{\textbar}\quad\ZhW{《萨比积尺》}\par}
 \vskip 5mm\Rule\vskip 5mm
 \noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of the Arabic and of all that Nallino wrote around it; and a Chinese translation of the book and its tables.\par}
-\vskip 8mm
+\vskip 5mm
 \newcommand{\ReadingChoice}[3]{\par\vskip 7pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{16}{19}\selectfont #2}\kern 4pt\hbox{\normalsize\color{Ink}#3}}\hfil\raisebox{8pt}{\normalsize\sffamily p.~\PageFor{#1}\enspace{\large\(\longrightarrow\)}}}}\par\vskip 7pt\Rule}
 \noindent\Series{READ THE TEXT}\par\vskip 5pt\Rule
 \ReadingChoice{ar-start}{Arabic\enspace\AR{العربيّة}}{the text and the tables of the Escorial manuscript, as Nallino printed them}
 \ReadingChoice{la-start}{Latin}{Nallino's translation and all that he wrote on the book, with his tables}
 \ReadingChoice{en-start}{English}{the book from the Arabic, and Nallino's writings on it from his Latin}
 \ReadingChoice{zh-start}{Chinese\enspace\ZhW{中文}}{the book and its tables, translated from the Arabic}
-\vskip 9mm
+\vskip 6mm
 \noindent\begin{minipage}[t]{.47\linewidth}\Series{CONTENTS}\par\vskip 6pt\raggedright
 \Go{contents}{The parts of the book, in four languages}\par\end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}\Series{EDITORIAL APPENDIX}\par\vskip 6pt\raggedright
 \Go{glossary}{Glossary: Arabic, Latin, English}\par\smallskip\Go{glossaryzh}{The Chinese terms and names}\par\smallskip\Go{notation}{Numbers and signs}\par\smallskip\Go{made}{How the English was made}\par\smallskip\Go{edition}{Text, sources and credits}\par\end{minipage}\par
 \vfill
 \noindent\begin{minipage}{\linewidth}\raggedright\small The numbers in the right margin are the pages of Nallino's Arabic text; each opens the Arabic at that page, and from the Arabic the English. The bold numbers in the left margin are the pages of Nallino's Latin; each opens the same page in Latin or in English. The line at the head of each page leads to the same place in the other languages.\par\end{minipage}
-\vskip 3.5mm\Rule\vskip 3mm
-\noindent{\sffamily\small\color{Ink}Generated under the coordination of Floris Alderliefste}\par
+\vskip 2.5mm\Rule\vskip 2mm
+\noindent{\sffamily\small\color{Ink}Generated under the coordination of Floris Alderliefste}\par\vskip 1.5pt
+\noindent{\footnotesize\color{Ink}AI-transcribed by Anthropic Claude Opus 5.5 at effort max (with Part~I front matter and pp.~1–53 by OpenAI ChatGPT at reasoning effort ultra, scan-checked by Claude Opus 5.6 at effort max). English canons AI-translated by OpenAI GPT-6.2 Sol at reasoning effort max, reviewed by Claude Opus 5.6 at effort high and max, and lexically aligned against primary Arabic sources by Google Gemini 4 Neon at extra high effort and Gemini 4 Carbon at high effort; Nallino's writings, tables, and Chinese AI-translated by Claude Opus 5.5 and 5.6 at effort max and GPT-6.2 Sol at reasoning effort max; AI-typeset by Claude Opus 5.6 at effort max.\par}
 \clearpage
 """
 def made():

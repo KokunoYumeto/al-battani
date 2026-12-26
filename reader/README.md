@@ -1,6 +1,6 @@
 # The Sabian Zīj in one book: Arabic, Latin, English, Chinese
 
-[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,159 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
+[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,193 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
 
 | Part | From page | What it holds |
 |---|---|---|

@@ -239,8 +239,7 @@ follows the Arabic. The terms are those of the English \textit{Zīj} and its glo
 ROWS\end{tabular}
 
 \vfill
-{\small The English: AI-translated (Claude Opus 5.5 at effort max), 2026. No person has proofread it. Dedicated to the public domain
-(CC0 1.0). Nallino's edition is in the public domain.}
+{\small AI-translated by Anthropic Claude Opus 5.5 at effort max, with lexical alignment to the Arabic canons by Google Gemini 4 Carbon at high effort (December 2026). Generated under the coordination of Floris Alderliefste.}
 \end{document}
 """
 

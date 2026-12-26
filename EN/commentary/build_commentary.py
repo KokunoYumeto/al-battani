@@ -148,9 +148,10 @@ def front(done):
         r"of the copyist, such as invocations, stand in double brackets ⟦ ⟧, and words struck out by the copyist are "
         r"left out. A doubtful reading of the transcription is marked (?). The folios of the manuscript are given in "
         r"the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. "
-        r"The translation is dedicated to the public domain (CC0 1.0); the Arabic it translates is Löhr's "
-        r"transcription, used under its licence (CC BY 4.0).",
+        r"\par\smallskip\noindent " + done + ". AI-translated by Anthropic Claude Opus 5.5 at effort max, with primary-Arabic "
+        r"glossary provenance and cross-work lexical alignment by Google Gemini 4 Carbon at high effort (December 2026). "
+        r"Generated under the coordination of Floris Alderliefste. The Arabic translated here is Nadine Löhr's "
+        r"transcription, used under its license (CC BY 4.0).",
         r"\par\clearpage"])
 
 
@@ -347,19 +348,19 @@ def glossary_tex():
     """the glossary of the technical terms, from glossary.tsv"""
     lines = [x for x in (HERE / "glossary.tsv").read_text(encoding="utf-8").splitlines() if x and not x.startswith("#")]
     head, rows = lines[0].split("\t"), [dict(zip(lines[0].split("\t"), x.split("\t"))) for x in lines[1:]]
-    if head != ["english", "arabic", "translit", "robbins", "meaning"] or any(len(r) != 5 for r in rows):
+    if head != ["english", "arabic", "translit", "robbins", "meaning", "reference"] or any(len(r) != 6 for r in rows):
         raise SystemExit("glossary.tsv: bad columns")
     out = [r"\clearpage\pdfbookmark[1]{Glossary}{glossary}{\large\bfseries Glossary\par}\medskip",
            r"\noindent{\small " + inline(
                "The technical terms of the translation, with the Arabic and its transliteration, the English of "
-               "F. E. Robbins for Ptolemy's term in the *Tetrabiblos* (with the Greek where Robbins gives it), and "
-               "what the term means.") + r"\par}\medskip",
-           r"{\footnotesize\begin{longtable}{@{}>{\raggedright}p{41mm}>{\raggedright}p{34mm}>{\raggedright\arraybackslash}p{65mm}@{}}",
-           r"\emph{This translation} & \emph{Ptolemy (Robbins)} & \emph{Meaning} \\[2pt]\endhead"]
+               "F. E. Robbins for Ptolemy's term in the *Tetrabiblos* (with the Greek where Robbins gives it), "
+               "what the term means, and primary Arabic and scholarly references.") + r"\par}\medskip",
+           r"{\footnotesize\begin{longtable}{@{}>{\raggedright}p{36mm}>{\raggedright}p{29mm}>{\raggedright\arraybackslash}p{75mm}@{}}",
+           r"\emph{This translation} & \emph{Ptolemy (Robbins)} & \emph{Meaning and references} \\[2pt]\endhead"]
     for r in rows:
         out.append(r"\textbf{" + inline(r["english"]) + r"}\newline " + inline(r["arabic"]) + r"\newline\emph{" +
                    inline(r["translit"]) + "} & " + inline(r["robbins"]) + " & " + inline(r["meaning"]) +
-                   r" \\[3pt]")
+                   r" \emph{Ref.:} " + inline(r["reference"]) + r" \\[3pt]")
     out.append(r"\end{longtable}}")
     return "\n".join(out), len(rows)
 

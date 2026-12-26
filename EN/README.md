@@ -44,7 +44,7 @@ The column «reference» leads to one of these works. Where it uses another word
 
 **Done:** an English translation of Nallino's own Latin writing on the *Zīj* (his commentary on the canons, his notes on the tables, his prefaces, addenda, glossary and indexes), in [nallino/](nallino/). His notes under the tables of places and stars, which had been missing in full, were added on 23 December 2026: [nallino/notes_under_tables.tsv](nallino/notes_under_tables.tsv).
 
-**Done:** the tables of Part II that Part III does not print in Arabic (Part II pp. 7–188: the weekday signs, the concordance of the eras, the mean motions, the syzygies, the spherical tables, the equations, the eclipses, the parallaxes, the planets, their stations, latitudes and apparitions, the revolutions of the years), with English in place of Nallino's Latin heads, in [tables_part2/](tables_part2/). Read [tables_part2/tables_en.pdf](tables_part2/tables_en.pdf).
+**Done:** the tables of Part II that Part III does not print in Arabic (Part II pp. 7–188: the weekday marks, the concordance of the eras, the mean motions, the syzygies, the spherical tables, the equations, the eclipses, the parallaxes, the planets, their stations, latitudes and apparitions, the revolutions of the years), with English in place of Nallino's Latin heads, in [tables_part2/](tables_part2/). Read [tables_part2/tables_en.pdf](tables_part2/tables_en.pdf).
 
 Al-Battānī's astrological history, *Kitāb fī dalāʾil al-qirānāt wa-l-kusūfāt* ([S15](../S15/historia/)), is not translated here: E. S. Kennedy, B. van Dalen, G. Saliba and J. Samsó print an English translation beside Saliba's edition of the Arabic, «Al-Battānī's Astrological History of the Prophet and the Early Caliphate», *Suhayl* 9 (2009–2010), pp. 13–148.
 
