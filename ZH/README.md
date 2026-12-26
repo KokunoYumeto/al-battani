@@ -48,4 +48,4 @@ The build needs XeLaTeX with the fonts Noto Serif CJK SC and Noto Sans CJK SC be
 - al-Battānī: the text.
 - C. A. Nallino: the edition of the Arabic text, the Latin translation and the notes (1899–1907), in the public domain.
 - The transcription of the Arabic, the drawing of the figures and the English edition: AI-made in this repository (Claude Opus 5.5 at effort max).
-- The Chinese: AI-translated (Claude Opus 5.6 at effort max), 2026; the notation standard and the first term list by Claude Opus 5.5 at effort max. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The Chinese: AI-translated (Claude Opus 5.6 at effort max), 2026; the notation standard and the first term list by Claude Opus 5.5 at effort max. Dedicated to the public domain (CC0 1.0).

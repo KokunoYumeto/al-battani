@@ -211,3 +211,4 @@
 \newcommand{\NRow}[3]{\par\noindent\hbox to\linewidth{\Cell{48mm}{#1}\hskip2mm\Cell{42mm}{#2}\hskip2mm\Cell{62mm}{#3}\hfil}\par\vskip 1pt\Rule\vskip 1pt}
 \newcommand{\SRow}[2]{\par\noindent\hbox to\linewidth{\Cell{45mm}{#1}\hskip5mm\vtop{\hsize=108mm\parindent=0pt\strut#2\strut}\hfil}\par\vskip 3pt\Rule\vskip 3pt}
 \newcommand{\GSsize}[2]{\fontsize{#1}{#2}\selectfont}
+\newenvironment{landscape}{\clearpage\newgeometry{layoutwidth=297mm,layoutheight=210mm,left=21.5mm,right=20.5mm,top=26mm,bottom=26mm,headheight=16pt,headsep=11pt,footskip=25pt}\pdfpagewidth=297mm\pdfpageheight=210mm}{\clearpage\restoregeometry\pdfpagewidth=210mm\pdfpageheight=297mm}

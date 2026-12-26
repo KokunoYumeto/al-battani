@@ -1,14 +1,14 @@
 # The Sabian Zīj in one book: Arabic, Latin, English, Chinese
 
-[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,192 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
+[al-battani_zij_ar_la_en_zh.pdf](al-battani_zij_ar_la_en_zh.pdf) (2,204 pages) holds the whole of Nallino's edition (Milan 1899–1907) and its translations:
 
 | Part | From page | What it holds |
 |---|---|---|
 | Arabic | 6 | al-Battānī's text (57 chapters and the eight short chapters after them) and the tables of Nallino's Part III |
 | Latin | 211 | Nallino's prefaces, his translation with its notes, the commentary, the number tables with his notes, the glossary, the indexes |
 | English | 958 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then what Nallino wrote himself, translated in full from his Latin: notes under the tables of places and stars, prefaces, notes to his translation, commentary, notes on the tables, glossary, indexes. His Latin translation is not translated a second time |
-| Chinese | 1837 | the book and its tables, translated from the Arabic |
-| Appendix | 2121 | glossary (Arabic, Latin, English, with primary-Arabic and English references), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, how the English was made (p. 2188), sources and credits |
+| Chinese | 1844 | the book and its tables, translated from the Arabic |
+| Appendix | 2131 | glossary (Arabic, Latin, English, with primary-Arabic and English references), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, how the English was made (p. 2200), sources and credits |
 
 In the English tables of places and stars a colored number opens Nallino's note on that row, and the number at the note leads back.
 

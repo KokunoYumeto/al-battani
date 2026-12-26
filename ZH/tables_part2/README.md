@@ -13,4 +13,4 @@ C. A. Nallino prints al-Battānī's tables in Part II of *Al-Battānī sive Alba
 
 - C. A. Nallino: the edition of the tables and the Latin translation of their heads (1907), in the public domain.
 - The transcription of the tables: [S06](../../S06/) of this repository.
-- The Chinese: AI-translated (Claude Opus 5.6 at effort max), 2026. No person has proofread it. Dedicated to the public domain (CC0 1.0).
+- The Chinese: AI-translated (Claude Opus 5.6 at effort max), 2026. Dedicated to the public domain (CC0 1.0).

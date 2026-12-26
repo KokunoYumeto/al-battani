@@ -242,7 +242,7 @@ def inline(s):
 
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=30mm,right=30mm,top=25mm,bottom=25mm,marginparwidth=16mm,marginparsep=4mm]{geometry}
-\usepackage{fontspec,xcolor,pdflscape,needspace,tikz,longtable,array}
+\usepackage{fontspec,xcolor,needspace,tikz,longtable,array}
 \usepackage[unicode,hidelinks]{hyperref}
 \usepackage{polyglossia}
 \setmainlanguage{english}
@@ -258,6 +258,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
  {\large\bfseries\interlinepenalty=10000 #1#4{\normalfont\normalsize#3}\par}\nobreak\medskip}
 \newcommand{\SectionHead}[4]{\par\needspace{6\baselineskip}\medskip\pdfbookmark[2]{#1}{sec-#2}\hypertarget{EN-S#2}{}%
  {\bfseries\interlinepenalty=10000 #1#4{\normalfont#3}\par}\nobreak\smallskip}
+\newenvironment{landscape}{\clearpage\newgeometry{layoutwidth=297mm,layoutheight=210mm,left=25mm,right=25mm,top=30mm,bottom=30mm,marginparwidth=16mm,marginparsep=4mm}\pdfpagewidth=297mm\pdfpageheight=210mm}{\clearpage\restoregeometry\pdfpagewidth=210mm\pdfpageheight=297mm}
 \begin{document}
 """
 
@@ -274,8 +275,9 @@ def front(done, total_lines):
         r"quotations, record where the translation follows a correction of Nallino's and where the text has a slip, and explain terms. The pages "
         r"of the Arabic text are given in the margin. Nallino's Latin translation (Part I, Milan, 1903) was used as "
         r"a check on the meaning throughout; its wording is not followed.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated "
-        r"(the chapters by GPT-6.2 Sol at reasoning effort max, read beside the Arabic and corrected by Claude Opus 5.6 at effort max; the tables by Claude Opus 5.5 at effort max), 2026; no person has proofread it. It is dedicated to the public domain (CC0 1.0).",
+        r"\par\smallskip\noindent " + done + ".",
+        r"\par\medskip\noindent\textbf{Generated under the coordination of Floris Alderliefste.} "
+        r"Canons AI-translated from the Arabic by OpenAI GPT-6.2 Sol at reasoning effort max, reviewed beside the Arabic by Anthropic Claude Opus 5.6 at effort high and max, and lexically aligned against forty-three premodern Arabic primary sources by Google Gemini 4 Neon at extra high effort and Google Gemini 4 Carbon at high effort; tables AI-translated by Anthropic Claude Opus 5.5 at effort max; AI-typeset by Anthropic Claude Opus 5.6 at effort max.",
         r"\par\clearpage"])
 
 
