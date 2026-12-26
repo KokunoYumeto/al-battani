@@ -407,8 +407,9 @@ def front(done):
         r"the tables, «p.» is a page of the tables (Part II). Nallino's footnotes "
         r"are numbered; the few notes of the translator are lettered. Nallino's own corrections in the «Addenda et "
         r"emendanda» of Part II are followed and noted. The pages of Nallino's volumes are given in the margin.",
-        r"\par\smallskip\noindent " + done + ". It is AI-translated (Claude Opus 5.5 at effort max), 2026; no person has proofread it. "
-        r"Nallino's work is in the public domain; the translation is dedicated to the public domain (CC0 1.0).",
+        r"\par\smallskip\noindent " + done + ".",
+        r"\par\medskip\noindent\textbf{Generated under the coordination of Floris Alderliefste.} "
+        r"Latin text AI-transcribed by Anthropic Claude Opus 5.5 at effort max (with Part I front matter and pp. 1–53 by OpenAI ChatGPT at reasoning effort ultra) and scan-checked by Claude Opus 5.6 at effort max; English AI-translated by Claude Opus 5.5 at effort max, read whole against the Latin and revised by Claude Opus 5.6 at effort max, and lexically aligned by Google Gemini 4 Carbon at high effort (December 2026).",
         r"\par\clearpage"])
 
 
@@ -629,8 +630,8 @@ def main():
         first, last = (page_of[min(page_of)], page_of[max(page_of)]) if page_of else ("", "")
         if got:
             held.append(("the whole of " if len(got) == len(mine) else "") + name + f" (pp. {first}–{last})")
-    status = "The translation is in progress. This version holds " + ", ".join(held[:-1]) + " and " + held[-1] \
-        if len(held) > 1 else "The translation is in progress. This version holds " + "".join(held)
+    lead = "This volume holds " if len(done) == len(units) else "The translation is in progress. This version holds "
+    status = lead + ", ".join(held[:-1]) + " and " + held[-1] if len(held) > 1 else lead + "".join(held)
     tex = [PREAMBLE, front(status)] + body + [r"\end{document}"]
     (HERE / "nallino_en.tex").write_text("\n".join(tex) + "\n", encoding="utf-8", newline="\n")
     with open(HERE / "alignment.tsv", "w", encoding="utf-8", newline="\n") as fh:

@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,left=30mm,right=30mm,top=25mm,bottom=25mm,marginparwidth=16mm,marginparsep=4mm]{geometry}
-\usepackage{fontspec,xcolor,pdflscape,needspace,tikz,longtable,array}
+\usepackage{fontspec,xcolor,needspace,tikz,longtable,array}
 \usepackage{xeCJK}
 \setCJKmainfont{NotoSerifCJKsc-Regular.otf}[BoldFont=NotoSerifCJKsc-Bold.otf,ItalicFont=NotoSansCJKsc-Regular.otf]
 \usepackage[unicode,hidelinks]{hyperref}
@@ -18,12 +18,14 @@
  {\large\bfseries\interlinepenalty=10000 #1#4{\normalfont\normalsize#3}\par}\nobreak\medskip}
 \newcommand{\SectionHead}[4]{\par\needspace{6\baselineskip}\medskip\pdfbookmark[2]{#1}{sec-#2}\hypertarget{ZH-S#2}{}%
  {\bfseries\interlinepenalty=10000 #1#4{\normalfont#3}\par}\nobreak\smallskip}
+\newenvironment{landscape}{\clearpage\newgeometry{layoutwidth=297mm,layoutheight=210mm,left=25mm,right=25mm,top=30mm,bottom=30mm,marginparwidth=16mm,marginparsep=4mm}\pdfpagewidth=297mm\pdfpageheight=210mm}{\clearpage\restoregeometry\pdfpagewidth=210mm\pdfpageheight=297mm}
 \begin{document}
 
 \thispagestyle{empty}
 \begin{center}\Large 巴塔尼\par\vspace{4mm}\LARGE 《萨比积尺》\par\vspace{2mm}\large al-Battānī, \emph{al-Zīj al-Ṣābiʾ}\par\vspace{5mm}\normalsize 各章正文，由阿拉伯文译出\par\vspace{2mm}据纳利诺（C. A. Nallino）校订本第三部分（罗马，1899年）\end{center}\vspace{8mm}
 \noindent 这是巴塔尼天文表书各章正文的中文译本，用现代汉语写成，由纳利诺所印的阿拉伯文译出。“积尺”（\emph{zīj}）是阿拉伯天文学家对附有使用说明的天文表书的称呼。阿拉伯文的每一句都按原文的次序译出，数用数字给出。为文义所加的词放在〔 〕中。注指明引文的出处，说明译文在何处依从纳利诺的改正，并解释术语。页边“阿文”后的数字，是阿拉伯文本的页码。本版的英文译本与纳利诺的拉丁文译本（第一部分，米兰，1903年）始终用来核对文义；纳利诺的措辞没有照搬。
-\par\smallskip\noindent 本版包含全部正文：章目，第1至57章，以及埃斯科里亚尔抄本中第57章之后没有编号的八个短章（纳利诺的 A 至 H）；还有第三部分所印的全部的表：纳利诺的说明、年代表、地理表、第243与244页的两幅图、星表与1211年各星的表。译文由 AI 译成（Claude Opus 5.6，effort max），2026年；没有人校读过。译文贡献于公有领域（CC0 1.0）。
+\par\smallskip\noindent 本版包含全部正文：章目，第1至57章，以及埃斯科里亚尔抄本中第57章之后没有编号的八个短章（纳利诺的 A 至 H）；还有第三部分所印的全部的表：纳利诺的说明、年代表、地理表、第243与244页的两幅图、星表与1211年各星的表。
+\par\medskip\noindent\textbf{Generated under the coordination of Floris Alderliefste.} 阿拉伯文原典由 Anthropic Claude Opus 5.5（effort max）转录；中文译文由 Anthropic Claude Opus 5.6（effort max）由阿拉伯文 AI 译出并排版（2026年12月）。
 \par\clearpage
 \begin{center}\ArPage{1}奉至仁至慈的真主之名。愿真主赐福先知穆罕默德，祂高贵的使者，并赐福他的家族与同伴，赐他们平安。\end{center}
 \par 以下是穆罕默德·本·贾比尔·本·西南·哈兰尼（世称巴塔尼，愿真主宽恕他）关于各星的推算，以及经检验的各星运行位置所写下的全部内容。全书共五十七章，其目录如下。\xeCJKnobreak \footnote{标题中作者的名字作“穆罕默德·本·贾比尔·本·西南”；纳利诺放在其前的书名页则作“本·西南·本·贾比尔”。“经检验的”（\emph{al-mumtaḥan}）是巴塔尼用来指称经观测验证的事物的词。}\par

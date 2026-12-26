@@ -243,7 +243,7 @@ def inline(s):
 
 PREAMBLE = r"""\documentclass[11pt]{article}
 \usepackage[a4paper,left=30mm,right=30mm,top=25mm,bottom=25mm,marginparwidth=16mm,marginparsep=4mm]{geometry}
-\usepackage{fontspec,xcolor,pdflscape,needspace,tikz,longtable,array}
+\usepackage{fontspec,xcolor,needspace,tikz,longtable,array}
 \usepackage{xeCJK}
 \setCJKmainfont{NotoSerifCJKsc-Regular.otf}[BoldFont=NotoSerifCJKsc-Bold.otf,ItalicFont=NotoSansCJKsc-Regular.otf]
 \usepackage[unicode,hidelinks]{hyperref}
@@ -261,6 +261,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
  {\large\bfseries\interlinepenalty=10000 #1#4{\normalfont\normalsize#3}\par}\nobreak\medskip}
 \newcommand{\SectionHead}[4]{\par\needspace{6\baselineskip}\medskip\pdfbookmark[2]{#1}{sec-#2}\hypertarget{ZH-S#2}{}%
  {\bfseries\interlinepenalty=10000 #1#4{\normalfont#3}\par}\nobreak\smallskip}
+\newenvironment{landscape}{\clearpage\newgeometry{layoutwidth=297mm,layoutheight=210mm,left=25mm,right=25mm,top=30mm,bottom=30mm,marginparwidth=16mm,marginparsep=4mm}\pdfpagewidth=297mm\pdfpageheight=210mm}{\clearpage\restoregeometry\pdfpagewidth=210mm\pdfpageheight=297mm}
 \begin{document}
 """
 
@@ -275,8 +276,9 @@ def front(done, total_lines):
         r"附有使用说明的天文表书的称呼。阿拉伯文的每一句都按原文的次序译出，数用数字给出。为文义所加的词放在〔 〕中。注指明引文的出处，"
         r"说明译文在何处依从纳利诺的改正，并解释术语。页边“阿文”后的数字，是阿拉伯文本的页码。本版的英文译本与纳利诺的拉丁文译本"
         r"（第一部分，米兰，1903年）始终用来核对文义；纳利诺的措辞没有照搬。",
-        r"\par\smallskip\noindent " + done + "。译文由 AI 译成（Claude Opus 5.6，effort max），2026年；"
-        r"没有人校读过。译文贡献于公有领域（CC0 1.0）。",
+        r"\par\smallskip\noindent " + done + "。",
+        r"\par\medskip\noindent\textbf{Generated under the coordination of Floris Alderliefste.} "
+        r"阿拉伯文原典由 Anthropic Claude Opus 5.5（effort max）转录；中文译文由 Anthropic Claude Opus 5.6（effort max）由阿拉伯文 AI 译出并排版（2026年12月）。",
         r"\par\clearpage"])
 
 

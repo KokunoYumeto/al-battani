@@ -52,6 +52,7 @@ def conv(t, n=0):
     if 138 <= n <= 141: t = t.replace(r'\parbox[c][18mm][c]', r'\parbox[c][21mm][c]').replace(r'\parbox[c][14mm][c]', r'\parbox[c][20mm][c]').replace(r'\multirow{3}{*}{', r'\multirow{3}{*}[0.6mm]{')   # room for the first column's head
     if n in (91, 108): t = t.replace(r'[c][22mm][c]', r'[c][26mm][c]').replace(r'[c][16mm][c]', r'[c][19mm][c]')
     t = t.replace(r'r||p{78mm}|', r'r||p{66mm}|'); t = re.sub(r'\\parbox\{9mm\}\{\\centering\\small Plaga Caeli\.\}', lambda m: r'\parbox{9mm}{\centering\small\rule{0pt}{10pt}Plaga Caeli.\rule[-4pt]{0pt}{4pt}}', t)
+    if n in (165, 172): t = t.replace(r'r||p{66mm}|', r'r||p{56mm}|')
     t = t.replace(r'\begin{Arabic}', r'\begin{RightToLeft}{AR}').replace(r'\end{Arabic}', r'\end{RightToLeft}').replace(r'\AbjadOver{', r'\Over{').replace(r'\thispagestyle{empty}', '')
     t = re.sub(r'(?:\\vspace\{-?[\d.]+mm\})?\s*\\noindent\\hfill\{\\scriptsize \d+\}(?:\\hspace\{[\d.]+mm\})?\s*$', '', t.rstrip()); t = re.sub(r'\\par\\vfill\\hfill \d+\s*$', '', t.rstrip()); t = re.sub(r'^\s*%.*\n', '', t, flags=re.M); return c.scripts(t).strip()
 def build(lang):

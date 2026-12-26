@@ -17,6 +17,7 @@ def conv(b):
             piece = r"\begin{RightToLeft}{AR}" + p + r"\end{RightToLeft}"
         out.append(piece)
     s = c.scripts("".join(out)).replace(r"\AbjadOver", r"\Over"); s = re.sub(r"\\Name\{", r"\\Name{", s)
+    s = s.replace("|p{84mm}|", "|p{80mm}|").replace("|c|p{36mm}|", "|c|p{30mm}|").replace("}p{6.3mm}", "}p{6.0mm}")
     return s
 def build(names=None):
     L = []
