@@ -91,7 +91,7 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \hypersetup{pdftitle={Al-Battani, Kitab az-Zij as-Sabi'. Textus Arabicus (Nallino, Pars III). SESSIONID},pdfauthor={Al-Battani; Carlo Alfonso Nallino (ed.)}}
 \makeatletter
 \def\ps@sourceedition{%
-\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{8}{10}\selectfont AL-BATTĀNĪ — TEXTUS ARABICUS (NALLINO, PARS III)\hfil\leftmark}\vskip3pt\hrule height.25pt}}%
+\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{10}{12}\selectfont\leftmark\hfil{\ArBody\RL{البتّانيّ — كتاب الزيج الصابئ (طبعة نلّينو، القسم الثالث)}}}\vskip3pt\hrule height.25pt}}%
 \let\@evenhead\@oddhead
 \def\@oddfoot{\hbox to\textwidth{\fontsize{7}{9}\selectfont\rightmark\hfil\thepage}}%
 \let\@evenfoot\@oddfoot}
@@ -99,7 +99,8 @@ PREAMBLE = r"""\documentclass[11pt]{article}
 \pagestyle{sourceedition}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \tracinglostchars=2
-\newcommand{\DSource}[2]{\clearpage\markboth{#2}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
+% #1 the page of the master scan, #2 the page of the print for the bookmark, #3 the same for the head of the page
+\newcommand{\DSource}[3]{\clearpage\markboth{{\ArBody\RL{#3}}}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
 % place #3 with its anchor #1 at (#2) from the top left corner of the page
 \newcommand{\At}[3]{\begin{tikzpicture}[remember picture,overlay]\node[anchor=#1,inner sep=0pt,outer sep=0pt] at ([shift={(#2)}]current page.north west) {#3};\end{tikzpicture}}
 \newsavebox{\LBox}
@@ -252,7 +253,8 @@ def page_tex(page, geo, recs, anchors):
     dx, dy = (OUT_W - pw) / 2, (OUT_H - ph) / 2
     bx0, bx1 = geo["block"]
     printed_w = printed.translate(WEST) if printed != "-" else "-"
-    out = [r"\DSource{" + f"{pdf:04}" + "}{" + ("PAG. " + printed_w if printed != "-" else "SINE NUMERO") + "}"]
+    out = [r"\DSource{" + f"{pdf:04}" + "}{" + ("PAG. " + printed_w if printed != "-" else "SINE NUMERO") + "}{" +
+           ("صفحة " + printed_w.translate(AR_DIGITS) if printed != "-" else "بلا رقم") + "}"]
     rec = {"source_page": f"AB01-PDF{pdf:04}", "printed_page": printed, "kind": page["kind"], "lines": [],
            "notes": [], "observations": page["obs"]}
     glines = geo["lines"]

@@ -14,7 +14,7 @@
 \hypersetup{pdftitle={Al-Battani, Kitab az-Zij as-Sabi'. Textus Arabicus (Nallino, Pars III). S12},pdfauthor={Al-Battani; Carlo Alfonso Nallino (ed.)}}
 \makeatletter
 \def\ps@sourceedition{%
-\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{8}{10}\selectfont AL-BATTĀNĪ — TEXTUS ARABICUS (NALLINO, PARS III)\hfil\leftmark}\vskip3pt\hrule height.25pt}}%
+\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{10}{12}\selectfont\leftmark\hfil{\ArBody\RL{البتّانيّ — كتاب الزيج الصابئ (طبعة نلّينو، القسم الثالث)}}}\vskip3pt\hrule height.25pt}}%
 \let\@evenhead\@oddhead
 \def\@oddfoot{\hbox to\textwidth{\fontsize{7}{9}\selectfont\rightmark\hfil\thepage}}%
 \let\@evenfoot\@oddfoot}
@@ -22,7 +22,8 @@
 \pagestyle{sourceedition}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \tracinglostchars=2
-\newcommand{\DSource}[2]{\clearpage\markboth{#2}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
+% #1 the page of the master scan, #2 the page of the print for the bookmark, #3 the same for the head of the page
+\newcommand{\DSource}[3]{\clearpage\markboth{{\ArBody\RL{#3}}}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
 % place #3 with its anchor #1 at (#2) from the top left corner of the page
 \newcommand{\At}[3]{\begin{tikzpicture}[remember picture,overlay]\node[anchor=#1,inner sep=0pt,outer sep=0pt] at ([shift={(#2)}]current page.north west) {#3};\end{tikzpicture}}
 \newsavebox{\LBox}
@@ -50,7 +51,7 @@ collocantur ubi in pagina impressa stant (lineae quae totam latitudinem implent 
 extenduntur). Textus Arabicus cum signis vocalium, ut impressa sunt, ex imaginibus paginarum transcriptus est;
 productiones litterarum (kashida) non transcribuntur. Numeri foliorum codicis et numeri linearum Nallini in
 marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita est.\par
-\DSource{0998}{PAG. 154}
+\DSource{0998}{PAG. 154}{صفحة ١٥٤}
 \At{base east}{511.55pt,-139.71pt}{\hypertarget{AB01-PDF0998-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{كان للقمر مَكْث فإِنّك تُخْرِج اجزاء\Note{1} الجَدْوَل الرابع من حدّ سمت الغارب من بَدْء المكث ومن}}}
 \At{base east}{509.75pt,-166.01pt}{\hypertarget{AB01-PDF0998-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{حَدّ سمت الجُزْء الطالع في بَدْء الانجلاء الى جهة عرض القمر فحيْثُ انْتَهَى بك العَدَد من دائرة}}}
 \At{base east}{507.95pt,-193.01pt}{\hypertarget{AB01-PDF0998-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الافْق فهو سَمْت الظُّلْمَة والانجلاء الذي يحدُث في دائرة القمر. وهذه صورة الكُسوف على جهته}}}
@@ -100,7 +101,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{505.85pt,-698.81pt}{\hypertarget{AB01-PDF0998-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.00pt}{بعرض القمر لتمام الانجلاء وتعلِم على موضعه من الخطّ علامة أُخْرَى في جهة العرض ثمّ أَخْرِج من}}}
 \At{west}{82.95pt,-727.06pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{111.45pt,-754.61pt}{\hypertarget{AB01-PDF0998-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{اخر}}}
-\DSource{0997}{PAG. 155}
+\DSource{0997}{PAG. 155}{صفحة ١٥٥}
 \At{base east}{541.45pt,-133.37pt}{\hypertarget{AB01-PDF0997-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{علامتَيْ عرض القمر لبدء الكسوف وتمام الانجلاء خطًّا موازيًا لخطّ ما بين المشرِق والمغرِب امّا الذي}}}
 \At{base east}{540.75pt,-159.67pt}{\hypertarget{AB01-PDF0997-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{لبدء الكسوف فإِنّك تُخْرِجه الى ناحية المغرب من مركز الدائرة وامّا الذي لتمام الانجلاء فَلْيَكُنْ}}}
 \At{base east}{542.55pt,-186.27pt}{\hypertarget{AB01-PDF0997-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{إِخراجك إِيّاه من مركز الدائرة الى ناحية المشرق وتعلِم على موضع الخطَّيْن من محيط دائرة نصف}}}
@@ -131,7 +132,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{543.25pt,-691.76pt}{\hypertarget{AB01-PDF0997-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الشَّمال وعلامة \Ov{ب} نقطة المَشْرِق وعلامة \Ov{د} نقطة المَغْرِب ونفرِض عَرْض القمر في الجَنوب ونرسُم}}}
 \At{base east}{543.65pt,-718.76pt}{\hypertarget{AB01-PDF0997-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{على عرضه لبَدْء الكُسوف نقطة \Ov{ط} وعلى عرضه لوَسَط الكسوف نُقْطة \Ov{ه} وعلى عرضه لتمام الانجلاء}}}
 \At{base east}{543.65pt,-745.37pt}{\hypertarget{AB01-PDF0997-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{نقطة \Ov{ل} ونُخْرِج خطَّيْ \Ov{ط ك} \Ov{ل م} يتوازَيَانِ قُطْر \Ov{ب د} ونصِل نقطة \Ov{ك} بنقطة \Ov{م} بخطّ يجوز على نقطة}}}
-\DSource{0996}{PAG. 156}
+\DSource{0996}{PAG. 156}{صفحة ١٥٦}
 \At{base east}{504.75pt,-135.87pt}{\hypertarget{AB01-PDF0996-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{\Ov{ه} فتكون نقطة \Ov{ك} مركز دائرة القمر لوَسَط الكسوف ونقطة \Ov{م} مركز دائرته لتمام الانجلاء وخطّ}}}
 \At{base east}{505.05pt,-162.17pt}{\hypertarget{AB01-PDF0996-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.20pt}{\Ov{ك ه م} يجوز على المراكز الثلثة التي لدوائر القمر ويكون عليها مجاز القمر من اوّل الكسوف الى تمام الانجلاء}}}
 \At{base east}{504.35pt,-188.87pt}{\hypertarget{AB01-PDF0996-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{فقد وضَح أنّ الدائرة التي مركزها \Ov{ك} تُمَاسّ دائرة الظلّ على علامة \Ov{س} والتي مركزها \Ov{م} تماسّ دائرة}}}
@@ -158,7 +159,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{71.85pt,-640.67pt}{{\fontsize{8}{9}\selectfont 20}}
 \At{west}{79.75pt,-724.67pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{105.65pt,-752.57pt}{\hypertarget{AB01-PDF0996-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وان} — 2) Cod. addit \ArRun{ومثلثى} — 3) Cod. \ArRun{فما} — 4) Cod. \ArRun{يكن} — 5) Cod. \ArRun{حيث}}}
-\DSource{0995}{PAG. 157}
+\DSource{0995}{PAG. 157}{صفحة ١٥٧}
 \At{base}{330.45pt,-166.29pt}{\hypertarget{AB01-PDF0995-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الرابع والاربعون}}}
 \At{base}{331.55pt,-215.39pt}{\hypertarget{AB01-PDF0995-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في مَعْرِفة كُسوف الشمس وأقداره وأوقاته في كلّ بَلَد من البُلْدان وجهات ظلمته وجهات}}}
 \At{base}{330.50pt,-241.99pt}{\hypertarget{AB01-PDF0995-L03}{}{\fontsize{15.5}{18.6}\ArBody\RL{انجلائه بالحساب وبالجَدْوَل.}}}
@@ -185,7 +186,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{538.95pt,-693.09pt}{\hypertarget{AB01-PDF0995-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{اختلاف منظر القمر في الطُّول ثانيةً ايضًا على تلك الجِهة بمَوْضِع القمر الثاني وحاصَّته فما حصَل لك}}}
 \At{base east}{538.55pt,-719.69pt}{\hypertarget{AB01-PDF0995-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{من هذا الاختلاف الثاني فاقسِمْه على سَبْق القمر للشمس في تلك الساعة فما حصَل من ساعة او}}}
 \At{base east}{540.35pt,-746.38pt}{\hypertarget{AB01-PDF0995-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.70pt}{جُزْء من ساعة فهو ساعات الاختلاف الثاني فانقُصْها من ساعات الاجتماع الحقيقيّ اذا كان بُعْد القمر}}}
-\DSource{0994}{PAG. 158}
+\DSource{0994}{PAG. 158}{صفحة ١٥٨}
 \At{base east}{503.25pt,-136.19pt}{\hypertarget{AB01-PDF0994-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.20pt}{عن هذا الطالع الثاني اقلَّ من تسعين وانقُصْ دقائق الاختلاف الثاني من مَوْضِع القمر وحاصَّته وإِن}}}
 \At{base east}{506.85pt,-162.39pt}{\hypertarget{AB01-PDF0994-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.80pt}{كان بعد القمر عن هذا الطالع الثاني اكثرَ من \Ov{ص} *زدْتَّ ساعات الاختلاف الثاني على ساعات}}}
 \At{base west}{510.65pt,-162.39pt}{{\fontsize{8}{9}\selectfont f. 107,v.}}
@@ -216,7 +217,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{504.35pt,-694.88pt}{\hypertarget{AB01-PDF0994-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{يَتِمُّ به ساعةٌ كاملةٌ وهو أنّه اذا كان الكَسْر اقلَّ من نِصْف وثُلْث زدْتَّ عليه سُدْس ساعة واذا}}}
 \At{west}{81.15pt,-722.94pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{103.45pt,-751.38pt}{\hypertarget{AB01-PDF0994-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{ونبطل}, at Plato « dele ». — 2) Cod. \ArRun{او كان}}}
-\DSource{0993}{PAG. 159}
+\DSource{0993}{PAG. 159}{صفحة ١٥٩}
 \At{base east}{547.25pt,-136.73pt}{\hypertarget{AB01-PDF0993-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{كان اكثر من نصف وثُلْث زدتَّ عليه ثُمْن ساعة بمقدار ما لا يُتِمّ ساعةً وإِنّما أمرْتُك بذلك لتعلُّمه}}}
 \At{base east}{546.15pt,-163.43pt}{\hypertarget{AB01-PDF0993-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{من قِبَل جداول ثاوُنَ التي وُضِعَتْ في الاقاليم لِكَيْلا يخرُج تفاضُل الاختلاف عن تلك الساعة}}}
 \At{base east}{546.15pt,-189.63pt}{\hypertarget{AB01-PDF0993-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{وأمّا اذا عمِلْتَه بالقِسِيّ والزَّوايا استعمَلْتَ زيادة سُدْس ساعة ونُقْصان سُدْس ساعة فقَطْ ثُمَّ عرَفْتَ}}}
@@ -246,7 +247,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{548.25pt,-695.83pt}{\hypertarget{AB01-PDF0993-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{مقدار ما يحصُل من كلّ واحد منهما فإِن كان بُعْد القمر عن الطالع اقلّ من تسعين فانقُصْ ساعات}}}
 \At{west}{124.35pt,-724.43pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{151.75pt,-751.62pt}{\hypertarget{AB01-PDF0993-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{تصير}; Plato « invenias ». — 2) Cod. \ArRun{المعتدله} ut quoque statim infra.}}
-\DSource{0992}{PAG. 160}
+\DSource{0992}{PAG. 160}{صفحة ١٦٠}
 \At{base east}{506.85pt,-136.55pt}{\hypertarget{AB01-PDF0992-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{الاختلاف الثاني المعدَّلة من ساعات الاجتماع الحقيقيّ وانقص ما حصَل من مسير القمر من مَوْضِع}}}
 \At{base east}{506.55pt,-162.75pt}{\hypertarget{AB01-PDF0992-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{القمر في وقت الاجتماع الحقيقيّ ومن حاصَّة القمر ومن حَرَكة العرض ايضًا وانقُص من حركة}}}
 \At{base east}{506.15pt,-189.75pt}{\hypertarget{AB01-PDF0992-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{العرض مع ذلك ايضًا حركة العَقْد الشماليّ في ساعات الاختلاف الثاني المعدَّلة وانقص ما حصَل}}}
@@ -277,7 +278,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{502.25pt,-696.35pt}{\hypertarget{AB01-PDF0992-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{فإِنّها تنكسف ورُبَّما لم تنكسف الى أنْ ينتهِيَ عرض القمر المَرْئِيّ الى \Ov{\AbjadZero{} ل كه}\Note{2} فإِذا كان اقلَّ من ذلك}}}
 \At{west}{78.65pt,-724.55pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{102.05pt,-752.45pt}{\hypertarget{AB01-PDF0992-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{\AbjadZero{} لو لط} — 2) Cod. \ArRun{\AbjadZero{} لد لو}}}
-\DSource{0991}{PAG. 161}
+\DSource{0991}{PAG. 161}{صفحة ١٦١}
 \At{base east}{546.45pt,-142.53pt}{\hypertarget{AB01-PDF0991-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{428.00pt}{كان الكسوف لا مَحالَةَ وإِنَّما يقَع الشَّكّ فيما بين \Ov{\AbjadZero{} لد ل}\Note{1} الى \Ov{\AbjadZero{} ل كه}\Note{2} من قِبَل ما يتهيَّأُ أن يجتمع}}}
 \At{base east}{543.65pt,-169.53pt}{\hypertarget{AB01-PDF0991-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{من نِصْف قُطْرَيِ الشمس والقمر في بُعْدهما عن مَرْكَز الارض. ﴿ فإِذا علِمْتَ أنّ الشمس}}}
 \At{base east}{543.95pt,-195.83pt}{\hypertarget{AB01-PDF0991-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تنكسف ﴾ او أنْ\Note{3} يُمْكِن أن تنكسف فخُذْ حاصَّة الشمس لوَسَط الكُسوف فأَدْخِلْها في سَطْرَيِ العَدَد}}}
@@ -309,7 +310,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{119.65pt,-722.33pt}{\rule{100.1pt}{0.5pt}}
 \At{base west}{132.25pt,-742.62pt}{\hypertarget{AB01-PDF0991-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[411.90pt][s]{1) Cod. \ArRun{\AbjadZero{} لو لط} — 2) Cod. \ArRun{\AbjadZero{} لد لو} — 3) Cod. \ArRun{لم} ut p. \ArRun{١٦٦},13 — 4) Forte error archetypi pro}}}
 \At{base west}{118.65pt,-757.43pt}{\hypertarget{AB01-PDF0991-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{وثُلْث} — 5) Cod. \ArRun{\AbjadZero{} لا كح} — 6) Cfr. quae ad versionem notavimus.}}
-\DSource{0990}{PAG. 162}
+\DSource{0990}{PAG. 162}{صفحة ١٦٢}
 \At{base east}{502.55pt,-140.37pt}{\hypertarget{AB01-PDF0990-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{الكسوف واستَعْمِلْ في حركة العرض خاصَّةً مع ذلك زيادة مَسِير العُقْدَة ونقصانها في ساعات}}}
 \At{base east}{502.95pt,-166.97pt}{\hypertarget{AB01-PDF0990-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{السقوط فالمواضع الناقصة هي مواضعها للابتداء المُطْلَق والمواضع الزائدة هي مواضعها عند الانجلاء}}}
 \At{base east}{502.95pt,-193.97pt}{\hypertarget{AB01-PDF0990-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{المُطْلَق ثُمَّ اعرِف عرض القمر الحَقّيّ في كلّ واحد من الزمانَيْن بحركة العرض فيه واعرِف جهة}}}
@@ -339,7 +340,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{80.45pt,-707.91pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{102.45pt,-740.87pt}{\hypertarget{AB01-PDF0990-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[403.20pt][s]{1) Perperam cod. addit \ArRun{بسدس ساعة}, quod recte Plato non habet. Poterat forte corrigi \ArRun{بكَسْر ساعة}}}}
 \At{base west}{80.05pt,-755.97pt}{\hypertarget{AB01-PDF0990-N02}{}{\fontsize{9.2}{11}\selectfont vel \ArRun{بجُزء ساعة} quod tamen minus probabile. — 2) Vel \ArRun{فلذلك}; cod. \ArRun{وذلك بان}. Plato « quare ».}}
-\DSource{0989}{PAG. 163}
+\DSource{0989}{PAG. 163}{صفحة ١٦٣}
 \At{base east}{539.25pt,-137.79pt}{\hypertarget{AB01-PDF0989-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{منه ضرَبْتَ ما ينقُص عنه في ستّة وزِدْته على سَبْق القمر فما حصَل سبق القمر فهو المسير المعدَّل فاقسِمْ}}}
 \At{base east}{539.65pt,-164.49pt}{\hypertarget{AB01-PDF0989-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{فَضْل ما بين الدقائق التي بين الشمس والقمر في وقت الابتداء *المطلق وبين دقائق سقوطه على هذا}}}
 \At{base east}{108.55pt,-164.49pt}{{\fontsize{8}{9}\selectfont f. 111,r.}}
@@ -370,7 +371,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{544.35pt,-696.59pt}{\hypertarget{AB01-PDF0989-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{وان كان اقلّ منه اخذتَّ ما ينقُص عنه وضربته في ستّة وزِدْته على سَبْق القمر فما حصَل بعد الزيادة}}}
 \At{base east}{543.95pt,-723.59pt}{\hypertarget{AB01-PDF0989-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{او النقصان فهو المَسِير المعدَّل فاقسِمْ فَضْل ما بين الدقائق التي بين الشمس والقمر وبين دقائق السقوط}}}
 \At{base east}{544.35pt,-750.19pt}{\hypertarget{AB01-PDF0989-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{على هذا المسير المعدَّل فما حصل فجُزْء من ساعة فزِدْه على ساعات الانجلاء المُطْلَق فما بلَغَتْ بعد}}}
-\DSource{0988}{PAG. 164}
+\DSource{0988}{PAG. 164}{صفحة ١٦٤}
 \At{base east}{505.85pt,-136.27pt}{\hypertarget{AB01-PDF0988-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الزيادة او النقصان فهي ساعات الانجلاء المَرْئِيّ الموجود. ﴿ فإِذا ﴾ عرَفْتَ هذَيْن الزَّمانَيْن المَرْئِيَّيْن}}}
 \At{base east}{506.15pt,-162.87pt}{\hypertarget{AB01-PDF0988-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{أَعْنِي زمان الابتداء وزمان الانجلاء فاضرِب ذلك الجزء من ساعة الذي حصل لزمان الابتداء المعدَّل}}}
 \At{base east}{506.15pt,-189.87pt}{\hypertarget{AB01-PDF0988-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{في مسير القمر المختلِف في الساعة فما حصل فزِدْه على مَوْضِع القمر لوقت الابتداء المُطْلَق اذا كان زمان}}}
@@ -400,7 +401,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{505.85pt,-696.07pt}{\hypertarget{AB01-PDF0988-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{دائرة الشمس فما بلغ فخُذْ جِذْره فما حصل فهو نصف الوَتَر المُشْتَرِك فاحفَظْه ثمّ انظُر فإِن كانت}}}
 \At{west}{84.45pt,-725.01pt}{\rule{99.3pt}{0.5pt}}
 \At{base west}{110.35pt,-752.27pt}{\hypertarget{AB01-PDF0988-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{لز كب} — 2) Cod. \ArRun{يح يا} — 3) Cod. \ArRun{قٮج و}}}
-\DSource{0987}{PAG. 165}
+\DSource{0987}{PAG. 165}{صفحة ١٦٥}
 \At{base east}{540.05pt,-136.15pt}{\hypertarget{AB01-PDF0987-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{اصابع الكسوف اقلَّ من ستّة فانقُصها من ستّة وان كانت اكثر من ستّة فخُذْ منها ما يزيد}}}
 \At{base east}{540.05pt,-162.45pt}{\hypertarget{AB01-PDF0987-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{على الستّة فما حصَل من النُّقْصان فأَضِفْه الى سَهْم دائرة القمر وما حصل من الزيادة فانقصه من}}}
 \At{base east}{542.15pt,-189.05pt}{\hypertarget{AB01-PDF0987-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{سَهْم دائرة القمر فما بلغ سَهْم دائرة القمر بَعْدَ ذلك فاضرِبه في نصف الوَتَر المشترِك فما بلغ فهو تكسير}}}
@@ -431,7 +432,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{111.45pt,-694.85pt}{{\fontsize{8}{9}\selectfont f. 113,r.}}
 \At{west}{118.95pt,-723.64pt}{\rule{99.7pt}{0.5pt}}
 \At{base west}{141.65pt,-751.05pt}{\hypertarget{AB01-PDF0987-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{سته} — 2) Cod. \ArRun{كط كو لد} — 3) Cod. \ArRun{قٮج و}}}
-\DSource{0986}{PAG. 166}
+\DSource{0986}{PAG. 166}{صفحة ١٦٦}
 \At{base east}{500.45pt,-141.41pt}{\hypertarget{AB01-PDF0986-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{الأَوْتار فما بلَغَتِ القوْس فهو مقدار انحراف الظلمة او الانجلاء في كلّ واحد من الزمانَيْن. فأمّا بَدْء}}}
 \At{base east}{500.45pt,-168.41pt}{\hypertarget{AB01-PDF0986-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{الكسوف فإِنَّك تُخْرِج ٱنْحِرَاف الظلْمة فيه من حَدّ سمت الجزء الغارب حِينَئِذٍ من دائرة الأُفْق الى}}}
 \At{base east}{501.15pt,-194.71pt}{\hypertarget{AB01-PDF0986-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{جهة عرض القمر المَرْئِيّ فيه وأمّا تَمام الانجلاء فإِنَّك تُخْرِج القوْس التي تحصُل لك من حَدّ سَمْت}}}
@@ -462,7 +463,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{82.65pt,-722.45pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{108.85pt,-742.61pt}{\hypertarget{AB01-PDF0986-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.30pt][s]{1) Cod. \ArRun{لم} ut p. \ArRun{١٦١},3. — 2) Iam in archetypo excidisse videtur \ArRun{والخامس}, quod etiam Plato}}}
 \At{base west}{80.85pt,-757.70pt}{\hypertarget{AB01-PDF0986-N02}{}{\fontsize{9.2}{11}\selectfont omittit. Eadem lacuna l. 22, et p. \ArRun{١٦٨},1, \ArRun{١٦٩},1. — 3) Addendum videtur \ArRun{والخامس}.}}
-\DSource{0985}{PAG. 167}
+\DSource{0985}{PAG. 167}{صفحة ١٦٧}
 \At{base east}{541.45pt,-135.75pt}{\hypertarget{AB01-PDF0985-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{من جداول التقويم على تلك الجهة فما حصل فهو الاختلاف الثاني فاقسِمْه على سَبْق القمر فما خرَج}}}
 \At{base east}{541.05pt,-162.45pt}{\hypertarget{AB01-PDF0985-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{فهو ساعات الاختلاف الثاني فإِن كان بُعْد الاجتماع أَعْني جزء القمر عن الطالع اقلَّ من تسعين فانقصها}}}
 \At{base east}{541.45pt,-189.05pt}{\hypertarget{AB01-PDF0985-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{من ساعات الاجتماع الحقّيّ وان كان اكثر من تسعين فزدها على ساعات الاجتماع الحقّيّ وخذ بُعْدها عن}}}
@@ -492,7 +493,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{542.15pt,-694.85pt}{\hypertarget{AB01-PDF0985-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وكذلك موضع الشمس والقمر وحركة العرض وحاصّة القمر المقوَّمة لوَسَط الكسوف فاعرِف عند}}}
 \At{base east}{542.15pt,-721.55pt}{\hypertarget{AB01-PDF0985-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{ذلك عرض القمر وجِهَته بحركة العرض في وسط الكسوف فاحفَظها ثمّ خُذْ بُعد ساعات وسط}}}
 \At{base east}{541.85pt,-748.14pt}{\hypertarget{AB01-PDF0985-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{الكسوف عن نصف النهار واعرف بها اختلاف منظر القمر في العرض على ذلك الرَّسْم بَعْدَ أن}}}
-\DSource{0984}{PAG. 168}
+\DSource{0984}{PAG. 168}{صفحة ١٦٨}
 \At{base east}{503.25pt,-144.03pt}{\hypertarget{AB01-PDF0984-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تُقَوِّمَه بالجَدْوَل الرابع\Note{1} من جداول التقويم وتعرِف جِهة اختلاف المَنْظَر فإِن كان عرض القمر}}}
 \At{base east}{502.95pt,-170.03pt}{\hypertarget{AB01-PDF0984-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{واختلاف منظره في العرض في جهة واحدة جَمعْتَهما جميعًا وإِن اختلفا نقَصْت الاقلَّ من الاكثر}}}
 \At{base east}{503.25pt,-197.03pt}{\hypertarget{AB01-PDF0984-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{*وعرفت ما يَبْقَى وجهته فما حصل من بَعْدِ الزيادة او النقصان فهو عرض القمر المَرْئِيّ لوسط}}}
@@ -524,7 +525,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{79.35pt,-724.38pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{107.85pt,-744.22pt}{\hypertarget{AB01-PDF0984-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[394.90pt][s]{1) Addendum \ArRun{والخامس}; cfr. p. \ArRun{١٦٦}, adn. 2. — 2) Cod. \ArRun{في الباب الاول}; Plato « in huius primordio}}}
 \At{base west}{79.35pt,-759.33pt}{\hypertarget{AB01-PDF0984-N02}{}{\fontsize{9.2}{11}\selectfont capituli ». Cfr. \ArRun{١٢٣},1.}}
-\DSource{0983}{PAG. 169}
+\DSource{0983}{PAG. 169}{صفحة ١٦٩}
 \At{base east}{548.25pt,-134.69pt}{\hypertarget{AB01-PDF0983-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.20pt}{بالجَدْوَل الرابع\Note{1} من جداول التقويم ليكون ذلك أَسْهَلَ في الحِساب ثمّ تعرِف فَضْل ما بين اختلاف}}}
 \At{base east}{548.65pt,-161.39pt}{\hypertarget{AB01-PDF0983-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{منظر الزمان الاوسط وما بين كلّ واحد من الزمانَيْن فتقسِم كلّ واحد منهما على سَبْق القمر فما}}}
 \At{base east}{548.25pt,-187.59pt}{\hypertarget{AB01-PDF0983-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{حصل فجزء من ساعة فضَعْ ساعات السُّقوط التي كانت حصَلَتْ في مَكانَيْن وزِدْ على احد المكانيْن}}}
@@ -555,7 +556,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{509.95pt,-770.09pt}{{\fontsize{9}{10}\selectfont\bfseries 22}}
 \At{west}{126.15pt,-722.58pt}{\rule{99.0pt}{0.5pt}}
 \At{base west}{152.85pt,-749.99pt}{\hypertarget{AB01-PDF0983-N01}{}{\fontsize{9.2}{11}\selectfont 1) Addendum forte \ArRun{والخامس}; cfr. p. \ArRun{١٦٦}, adn. 2. — 2) Cod. \ArRun{ما}}}
-\DSource{0982}{PAG. 170}
+\DSource{0982}{PAG. 170}{صفحة ١٧٠}
 \At{base east}{500.05pt,-137.72pt}{\hypertarget{AB01-PDF0982-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{تُصَوِّر كُسوف الشمس ﴾ على الجهة التي صوَّرْتَ كسوف القمر فخُذْ من الخطّ المقسوم بقَدْر نصف}}}
 \At{base east}{499.35pt,-163.62pt}{\hypertarget{AB01-PDF0982-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{القُطْرَيْن فأَدِرْ به دائرة ورَبِّعْها بخَطَّيْن بَتَقاطَعانِ على المركز على زوايا قائمة ثمّ خُذْ ايضًا من الخطّ}}}
 \At{base east}{498.25pt,-190.22pt}{\hypertarget{AB01-PDF0982-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{بقَدْر نصف القطر الشمسيّ فأَدِرْ به دائرة ثانية على ذلك المركز الاوَّل فإِنّها تقَع في داخل دائرة نصف}}}
@@ -585,7 +586,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{498.95pt,-696.83pt}{\hypertarget{AB01-PDF0982-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{لسمت الظلمة والانجلاء فيَبِين أنّ بَدْء الكسوف من نقطة \Ov{ط} وهي في السمت من دائرة الأُفْق \Ov{ا ق}}}}
 \At{west}{76.85pt,-725.72pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{104.55pt,-753.62pt}{\hypertarget{AB01-PDF0982-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وخطى} — 2) Cod. \ArRun{م} — 3) Cod. \ArRun{ع} — 4) Cod. \ArRun{ب ك ض}}}
-\DSource{0981}{PAG. 171}
+\DSource{0981}{PAG. 171}{صفحة ١٧١}
 \begin{tikzpicture}[remember picture,overlay]\draw[line width=1.22pt] ([shift={(254.69pt,-257.35pt)}]current page.north west) circle[radius=106.33pt];\draw[line width=1.25pt] ([shift={(254.56pt,-257.38pt)}]current page.north west) circle[radius=67.21pt];\draw[line width=1.29pt] ([shift={(359.25pt,-276.80pt)}]current page.north west) circle[radius=39.31pt];\draw[line width=1.15pt] ([shift={(177.28pt,-330.19pt)}]current page.north west) circle[radius=39.26pt];\draw[line width=1.21pt] ([shift={(254.68pt,-301.94pt)}]current page.north west) circle[radius=39.24pt];\draw[line width=1.20pt] ([shift={(254.07pt,-151.02pt)}]current page.north west) -- ([shift={(254.71pt,-363.68pt)}]current page.north west);\draw[line width=1.20pt] ([shift={(148.36pt,-258.00pt)}]current page.north west) -- ([shift={(361.02pt,-256.77pt)}]current page.north west);\draw[line width=1.15pt] ([shift={(254.39pt,-257.18pt)}]current page.north west) -- ([shift={(359.87pt,-276.57pt)}]current page.north west);\draw[line width=1.07pt] ([shift={(254.39pt,-257.25pt)}]current page.north west) -- ([shift={(177.02pt,-330.24pt)}]current page.north west);\draw[line width=1.08pt] ([shift={(254.45pt,-276.95pt)}]current page.north west) -- ([shift={(359.88pt,-276.38pt)}]current page.north west);\draw[line width=1.08pt] ([shift={(177.18pt,-330.08pt)}]current page.north west) -- ([shift={(254.61pt,-329.31pt)}]current page.north west);\fill ([shift={(254.27pt,-301.39pt)}]current page.north west) circle[radius=1.75pt];\end{tikzpicture}
 \At{center}{253.67pt,-136.84pt}{\hypertarget{AB01-PDF0981-F01-T01}{}{\fontsize{16.5}{19.8}\ArBody\RLN{27.50pt}{جنوب}}}
 \At{center}{262.49pt,-159.88pt}{\hypertarget{AB01-PDF0981-F01-T02}{}{\fontsize{16.2}{19.4}\ArBody\RL{ب}}}
@@ -634,7 +635,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{120.75pt,-705.64pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{147.45pt,-738.54pt}{\hypertarget{AB01-PDF0981-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.40pt][s]{1) In cod. superest tantum prima pars litterae \ArRun{س} — 2) Cod. \ArRun{سمت} — 3) Cod. \ArRun{من}; Plato pro}}}
 \At{base west}{119.65pt,-753.64pt}{\hypertarget{AB01-PDF0981-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{دائرة الافق} habet « hemisphaerium ».}}
-\DSource{0980}{PAG. 172}
+\DSource{0980}{PAG. 172}{صفحة ١٧٢}
 \At{base east}{501.85pt,-139.59pt}{\hypertarget{AB01-PDF0980-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{هو المستعْمَل عِوَضًا من وَسَطَيْهما اذ هو الذي يسُوق مواضِعَهما فإِذا عرَفْتَ وسط الكوكب وحاصّته}}}
 \At{base east}{501.85pt,-166.29pt}{\hypertarget{AB01-PDF0980-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{فانقُص بُعْد الكوكب الابعد من وسط الكوكب وما بَقِيَ فهو المَرْكَز فاطلُب مثله في سَطْرَيِ العَدَد}}}
 \At{base east}{501.45pt,-192.59pt}{\hypertarget{AB01-PDF0980-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{من جداول تعديل الكوكب وخُذْ ما بإِزائه في الجَدْوَل الثالث المرسوم عليه تعديل الحاصَّة والمَرْكَز}}}
@@ -664,7 +665,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{496.45pt,-699.79pt}{\hypertarget{AB01-PDF0980-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{وان كانت مع المركز او الحاصّة دقائق فخذ لها بحِصّتها من اختلاف التعديل وتفاضُله على الرَّسْم}}}
 \At{base east}{496.05pt,-726.38pt}{\hypertarget{AB01-PDF0980-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.20pt}{الذي أَرَيْتُك في صَدْر الكتاب في تعديل الشمس والقمر. ﴿ وكانت أبعاد الكواكب ﴾}}}
 \At{base east}{495.35pt,-752.69pt}{\hypertarget{AB01-PDF0980-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{البعيدة عن الارض في أفلاك تداويرها في سنة الف ومائة وإِحْدَى وتسعين من سِنِي ذي القَرْنَيْن}}}
-\DSource{0979}{PAG. 173}
+\DSource{0979}{PAG. 173}{صفحة ١٧٣}
 \At{base east}{542.55pt,-141.22pt}{\hypertarget{AB01-PDF0979-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ابن فيلفوس\Note{1} الإِسْكَنْدَر زُحَل \Ov{رمد كح} مشتري \Ov{قسد كح} مِرِّيخ \Ov{قكو يح} زُهَرَة \Ov{فب يد} والشمس مِثْلها عُطارِد}}}
 \At{base east}{543.65pt,-168.22pt}{\hypertarget{AB01-PDF0979-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{\Ov{را كح} وقد أَعَدْنا ذلك وحقَّقْناه وأثْبَتْناه لكلّ واحد منها في اوّل جداول تعديله وهذه الابعاد التي}}}
 \At{base east}{542.55pt,-194.82pt}{\hypertarget{AB01-PDF0979-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{رَسَمْناها تتحرَّك ايضًا بحَرَكة فلك الكواكب الثابتة في كلّ سِتّ وسِتّين سنة شمسيّة دَرَجَة واحدة}}}
@@ -691,7 +692,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{542.25pt,-702.02pt}{\hypertarget{AB01-PDF0979-L19}{}{\fontsize{13.8}{27}\ArBody\RLN{36.20pt}{المَسْلَك.}}}
 \At{west}{118.25pt,-731.97pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{146.65pt,-758.92pt}{\hypertarget{AB01-PDF0979-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.40pt][s]{1) Cod. \ArRun{قيلقوس} — 2) Cod. \ArRun{اقضى}; apud Maghrebinos \ArRun{ض} = 90 ut \ArRun{ص} apud Orientales. — 3) Cod. \ArRun{\AbjadZero{} لو}}}}
-\DSource{0978}{PAG. 174}
+\DSource{0978}{PAG. 174}{صفحة ١٧٤}
 \At{base}{295.50pt,-173.37pt}{\hypertarget{AB01-PDF0978-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب السابع والاربعون}}}
 \At{base}{305.50pt,-219.77pt}{\hypertarget{AB01-PDF0978-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة عُروض الكواكب الخمسة المتحيِّرة.}}}
 \At{base east}{482.75pt,-271.97pt}{\hypertarget{AB01-PDF0978-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{399.20pt}{قال اذا اردتَّ أن تعلَم عُروض الكواكب الخمسة المتحيِّرة وجِهاتها فإِنْ كان حِسابك لزُحَلَ}}}
@@ -718,7 +719,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{82.65pt,-719.82pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{110.35pt,-740.37pt}{\hypertarget{AB01-PDF0978-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.30pt][s]{1) Cod. \ArRun{افنجيون}, Plato « effregion ». — 2) Cod. \ArRun{فرنجيون}, Plato rursus « effregio ». — 3) In co-}}}
 \At{base west}{82.95pt,-755.07pt}{\hypertarget{AB01-PDF0978-N02}{}{\fontsize{9.2}{11}\selectfont dice \ArRun{ز} tantum superest.}}
-\DSource{0977}{PAG. 175}
+\DSource{0977}{PAG. 175}{صفحة ١٧٥}
 \At{base east}{542.85pt,-134.81pt}{\hypertarget{AB01-PDF0977-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{بالجدْول الثالث في الزُّهَرَة \Ov{ص} وفي عطارد \Ov{رع} فما حصل معك بَعْدَ إِلْقاء الدَّوْر اذا كان اكثر من}}}
 \At{base east}{542.85pt,-161.11pt}{\hypertarget{AB01-PDF0977-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{الدَّوْر فأَدْخِلْه في تلك الجداول وخُذْ ما بإِزائه في الجدْول التاسع المرسوم بحِصَص العرض للجميع}}}
 \At{base east}{543.65pt,-187.71pt}{\hypertarget{AB01-PDF0977-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{فما حصل لك من الدقائق فاعرف مقداره من ستّين فما كان فخذ *بقَدْره من الميْل الذي أَثْبَتَّ فما}}}
@@ -750,7 +751,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{149.55pt,-721.31pt}{\hypertarget{AB01-PDF0977-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[394.20pt][s]{1) Cod. \ArRun{السادس} — 2) Cod. \ArRun{جنوبى} — 3) Cod. \ArRun{شمالى} — 4) Cod. \ArRun{شمالى} — 5) Cod. \ArRun{جنوبى} — 6) Cod.}}}
 \At{base west}{122.25pt,-736.00pt}{\hypertarget{AB01-PDF0977-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[423.70pt][s]{\ArRun{ح ب} — 7) Cod. \ArRun{لج ه} — 8) Cod. \ArRun{يج} — 9) Cod. \ArRun{يز ح} — 10) Cod. (ut Plato) \ArRun{و} — 11) Cod. (ut Plato)}}}
 \At{base west}{121.85pt,-751.11pt}{\hypertarget{AB01-PDF0977-N03}{}{\fontsize{9.2}{11}\selectfont \ArRun{وايضا} — 12) Cod. sine punctis. — 13) Cod. s. p.}}
-\DSource{0976}{PAG. 176}
+\DSource{0976}{PAG. 176}{صفحة ١٧٦}
 \At{base east}{503.25pt,-131.31pt}{\hypertarget{AB01-PDF0976-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{فإِن كان في الشمال ووجَدتَّ عرضه قد زاد فإِنّه صاعد وان وجَدْته قد نقَص فإِنّه هابط وان كان}}}
 \At{base east}{503.25pt,-157.61pt}{\hypertarget{AB01-PDF0976-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{عرضه في الجَنوب ووجدتَّ عرضه زائدًا فإِنّه هابط وإِن وجدتَّ عرضه قد نقَص فإِنّه صاعد. وان}}}
 \At{base east}{505.05pt,-184.61pt}{\hypertarget{AB01-PDF0976-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{كان في الشمال ووجَدتَّه قد تَحَوَّلَ للجَنوب علِمْت أنّه كان في هُبوط الشمال وان كان في الجَنوب}}}
@@ -778,7 +779,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{80.05pt,-714.01pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{107.85pt,-733.61pt}{\hypertarget{AB01-PDF0976-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[394.90pt][s]{1) Aut est \ArRun{مَعَ أَنَّ} legendum, aut \ArRun{كان} addendum et \ArRun{يكون} postea delendum. — 2) Deest in}}}
 \At{base west}{80.05pt,-748.70pt}{\hypertarget{AB01-PDF0976-N02}{}{\fontsize{9.2}{11}\selectfont cod. — 3) Deest in cod. — 4) Cod. \ArRun{قلو} — 5) Cod. \ArRun{المعتدله}}}
-\DSource{0975}{PAG. 177}
+\DSource{0975}{PAG. 177}{صفحة ١٧٧}
 \At{base east}{550.05pt,-140.27pt}{\hypertarget{AB01-PDF0975-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{\Ov{رمح} يطلُع بالغَدَوَات ومن \Ov{رمح} الى \Ov{شس} يغرُب بالغَدَوَات وحاله في السُّرْعة والإِبطاء مثل ما حدَّدْنا في}}}
 \At{base east}{550.05pt,-166.87pt}{\hypertarget{AB01-PDF0975-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{حال الزُّهَرة. ﴿ فإِذا اردتَّ أن تعرِف ﴾ اوّل ظُهور زُحَل والمُشْتَرِي والمِرِّيخ عند الغَدَوَات في المشرِق}}}
 \At{base east}{550.05pt,-193.87pt}{\hypertarget{AB01-PDF0975-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{وهو اوّل خُروجهم من تحت الشِّعاع لحَدّ الرُّؤْية وقد جاوَزَتهم الشمس فاحسِب لاحدهم فان كانت}}}
@@ -810,7 +811,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{124.35pt,-722.17pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{152.05pt,-742.17pt}{\hypertarget{AB01-PDF0975-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.20pt][s]{1) Cod. \ArRun{كو} — 2) Cod. \ArRun{فتحسب} — 3) Cod. \ArRun{سح} (\ArRun{س} = 300 apud Maghrebinos, ut \ArRun{ش} apud Orien-}}}
 \At{base west}{124.35pt,-757.26pt}{\hypertarget{AB01-PDF0975-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.20pt][s]{tales). — 4) Cod. \ArRun{كو} — 5) Cod. \ArRun{سح} — 6) Cod. \ArRun{قع} — 7) Cod. \ArRun{يو} — 8) Cod. \ArRun{يو ل} — 9) Cod. \ArRun{و م}}}}
-\DSource{0974}{PAG. 178}
+\DSource{0974}{PAG. 178}{صفحة ١٧٨}
 \At{base east}{503.25pt,-140.31pt}{\hypertarget{AB01-PDF0974-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{حركة الشمس الحقيقيّة في اليوم فما بَقِيَ فهو المسير الحقّيّ المعدَّل هذا في الثلثة العَلَوِيَّة. وأَمّا الزُّهَرَة}}}
 \At{base east}{502.95pt,-167.00pt}{\hypertarget{AB01-PDF0974-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{وعُطارِدُ فإِنّك تجمَع مَسِير احدهما مع مسير الشمس اذا كانا راجعَيْن وتأْخُذ فَضْل ما بينهما اذا كانا}}}
 \At{base east}{502.95pt,-193.31pt}{\hypertarget{AB01-PDF0974-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{مستقيمَيْن فما حصَل فهو مَسير احدهما المعدَّل فما خرَج لك من القِسْمَة فإِلى عَدَد تلك الايّام والساعات}}}
@@ -834,7 +835,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{501.45pt,-567.70pt}{\hypertarget{AB01-PDF0974-L17}{}{\fontsize{13.8}{27}\ArBody\RLN{240.40pt}{المذكورة على هذه الجهة التي ذكَرْنا من الكواكب العَلَوِيّة.}}}
 \At{west}{80.45pt,-728.76pt}{\rule{99.0pt}{0.5pt}}
 \At{base west}{106.75pt,-757.01pt}{\hypertarget{AB01-PDF0974-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{لهما} — 2) Cod. \ArRun{عروضهما}}}
-\DSource{0973}{PAG. 179}
+\DSource{0973}{PAG. 179}{صفحة ١٧٩}
 \At{base}{322.25pt,-166.79pt}{\hypertarget{AB01-PDF0973-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب التاسع والاربعون}}}
 \At{base}{322.90pt,-213.59pt}{\hypertarget{AB01-PDF0973-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في مَعْرِفة الأَشْكال التِّسْعة التي تكون للكواكب الثابتة وبعض المتحيِّرة عند الشمس.}}}
 \At{base east}{511.95pt,-267.88pt}{\hypertarget{AB01-PDF0973-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.80pt}{قال ولأنّ مَدار الكواكب الثابتة والمتحيِّرة في مسيرها على قُطْبَيْ فَلَك البُروج [مُنْذُ عُلِمَتْ}}}
@@ -861,7 +862,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{537.45pt,-694.49pt}{\hypertarget{AB01-PDF0973-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الشمس في المطلَع والكوكب قَريب من أُفْق المغرِب وذلك ايضًا على وُجُوه شَتَّى منها أن يكون الكوكب}}}
 \At{west}{113.85pt,-723.09pt}{\rule{100.0pt}{0.5pt}}
 \At{base west}{140.95pt,-750.99pt}{\hypertarget{AB01-PDF0973-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[387.70pt][s]{1) Quae uncis sunt inclusa mihi inepta videntur; desunt apud Platonem. — 2) Cod. addit \ArRun{لما}}}}
-\DSource{0972}{PAG. 180}
+\DSource{0972}{PAG. 180}{صفحة ١٨٠}
 \At{base east}{504.05pt,-135.76pt}{\hypertarget{AB01-PDF0972-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{عند طُلوع الشمس في المغرِب فيُدْعَى صُبْحِيَّ التغريب وذلك حِينَ يغرُب بَعْدَها ومنها أن يكون مَغيب}}}
 \At{base east}{503.25pt,-162.47pt}{\hypertarget{AB01-PDF0972-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الكوكب مع طلوع الشمس ومنها أن يسبِق الشمس بالغُروب. \Ov{د} والصَّنْف الرابع يُسَمَّى جَنُوبِيَّ التشريق}}}
 \At{base east}{503.65pt,-189.06pt}{\hypertarget{AB01-PDF0972-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وذلك أن تكون الشمس على خَطّ وسط السماء والكوكب في الشَّرْق وذلك على وُجُوه شَتَّى منها أن}}}
@@ -892,7 +893,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{499.65pt,-697.07pt}{\hypertarget{AB01-PDF0972-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{الشمسَ بمَغيبه فيصير مُشرِفًا عنها في الغروب الى أن يظهَر في المشرِق قبْل الشمس. ﴿ وقد اوضَحْنا ﴾}}}
 \At{west}{76.45pt,-725.66pt}{\rule{101.6pt}{0.5pt}}
 \At{base west}{98.45pt,-753.16pt}{\hypertarget{AB01-PDF0972-N01}{}{\fontsize{9.2}{11}\selectfont 1) Platone duce, addatur \ArRun{فلا يُرَى الكوكب}}}
-\DSource{0971}{PAG. 181}
+\DSource{0971}{PAG. 181}{صفحة ١٨١}
 \At{base east}{543.25pt,-140.39pt}{\hypertarget{AB01-PDF0971-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{معرِفة أبعاد ما بين الكواكب في رَسْمها في الفَلَك وبَيَّنَّا معرفة الأجزاء التي تطلُع وتَغيب وتتوسَّط}}}
 \At{base east}{542.55pt,-166.99pt}{\hypertarget{AB01-PDF0971-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{السماء معها من فلك البروج فيما تقدَّم من هذا الكتاب. وأمّا رُؤْيَة الكواكب التي تُسَمَّى الثابتةَ}}}
 \At{base east}{542.55pt,-193.59pt}{\hypertarget{AB01-PDF0971-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{واختفاؤُها من قِبَل الشمس فإِنّه اذا عُلِمَ المِقْدار الذي يظهَر منه ويختفِي كلّ صَنْف من أصْناف أقدارها}}}
@@ -919,7 +920,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{537.45pt,-700.88pt}{\hypertarget{AB01-PDF0971-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{عن جَنْبَيِ الامْتِلاء أعني على تربيع الشمس الأَوْسَط وقد بان أنّ بُعْده عند ذلك عن الارض يكون}}}
 \At{west}{114.75pt,-728.94pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{140.75pt,-756.29pt}{\hypertarget{AB01-PDF0971-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{اجزايها} — 2) Cod. \ArRun{من سلا} — 3) Plato melius « post ».}}
-\DSource{0970}{PAG. 182}
+\DSource{0970}{PAG. 182}{صفحة ١٨٢}
 \At{base east}{498.65pt,-136.87pt}{\hypertarget{AB01-PDF0970-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.00pt}{بذلك المقدار \Ov{لج لج}\Note{1} وما فوْقَ ذلك فهو الأَيْثَر الذي تَجْرِي فيه الكواكب وأمّا الأُسْطُقُصَّانِ الباقِيَانِ}}}
 \At{base east}{499.35pt,-163.47pt}{\hypertarget{AB01-PDF0970-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{اللذَانِ هما الماء والارض فإِنّ نِهايَتهما هي مقدار نصف قُطْر الارض فهذه الاربعة الأُسْطُقُسَّات التي هي}}}
 \At{base east}{499.35pt,-190.47pt}{\hypertarget{AB01-PDF0970-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{الارض والماء والهَوَاء والنار أُصول الطبائع الأَرْضيّة وهي سَبَب الكوْن والفَساد وبٱختلافها تختلِف الأشْياء}}}
@@ -950,7 +951,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{78.65pt,-718.07pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{106.05pt,-738.46pt}{\hypertarget{AB01-PDF0970-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.20pt][s]{1) Cod. \ArRun{لح لح} — 2) Cod. \ArRun{لح لح} — 3) Cod. \ArRun{رع} — 4) Cod. \ArRun{واربعين} — 5) Error codicis pro \ArRun{ثمانية}}}}
 \At{base west}{78.65pt,-753.16pt}{\hypertarget{AB01-PDF0970-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{عشر الف} — 6) Cod. \ArRun{السته}}}
-\DSource{0969}{PAG. 183}
+\DSource{0969}{PAG. 183}{صفحة ١٨٣}
 \At{base east}{536.45pt,-134.11pt}{\hypertarget{AB01-PDF0969-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.00pt}{والستّين\Note{1} التي هي ابعد بُعْد عُطارد واقرب قُرْب الزهرة في السنّة والنصف التي هي قَدْر اختلاف}}}
 \At{base east}{537.15pt,-160.41pt}{\hypertarget{AB01-PDF0969-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{عِظْم الزهرة عند الواحد كان بُعْد الزهرة الابعد الفًا وسبعين وهو اقرب قرْب الشمس ويكون وَسَط}}}
 \At{base east}{536.45pt,-187.01pt}{\hypertarget{AB01-PDF0969-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{بُعْدها لذلك ستّمائة وثَمانَ عَشْرَةَ وقاسوا قُطْر الزُّهَرَة الى قُطْر الشمس لمّا صارت في بعدها الاوسط}}}
@@ -982,7 +983,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{140.95pt,-720.21pt}{\hypertarget{AB01-PDF0969-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.80pt][s]{1) Cod. \ArRun{والسبعه والسبعين} — 2) Cod. addit \ArRun{من} — 3) Videtur \ArRun{ممّا بين} legendum; cfr. tamen \ArRun{١٨٤},}}}
 \At{base west}{113.25pt,-734.90pt}{\hypertarget{AB01-PDF0969-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.10pt][s]{l. 17. — 4) Hic et l. 13 vocales adposui interpretans « id quod prospicitur a »; sed forte codicis}}}
 \At{base west}{113.25pt,-750.11pt}{\hypertarget{AB01-PDF0969-N03}{}{\fontsize{9.2}{11}\selectfont error pro \ArRun{تُقَابِل} — 5) Cod. sine \ArRun{ا}}}
-\DSource{0968}{PAG. 184}
+\DSource{0968}{PAG. 184}{صفحة ١٨٤}
 \At{base east}{503.25pt,-130.37pt}{\hypertarget{AB01-PDF0968-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{عشرين من قطر الشمس فإِذا قُسِمَ بعده الاوسط على العشرين بلَغ \Ov{ركط}\Note{1} مرّة وخُمْس مَرَّة فإِذا}}}
 \At{base east}{502.95pt,-156.66pt}{\hypertarget{AB01-PDF0968-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{قُسِم ذلك على \Ov{را ل} الذي هو قطر الارض بلَغ قطره مثل قطر الارض مَرَّة واقلَّ من سُبْع}}}
 \At{base east}{503.65pt,-183.66pt}{\hypertarget{AB01-PDF0968-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{مرّة بالتقريب. ولذلك يُوَتِّر قطر المِرِّيخ دَرَجَتَيْن ودقيقة وسبْعًا وثلثين ثانية بالتقريب من دائرة الفلك}}}
@@ -1014,7 +1015,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{109.25pt,-719.37pt}{\hypertarget{AB01-PDF0968-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.00pt][s]{1) Cod. \ArRun{قكط} — 2) Forte \ArRun{كا} legendum. — 3) Cod. \ArRun{كالتسعه الثمانين} — 4) Cod. \ArRun{السته} — 5) Cod. \ArRun{ق صج}}}}
 \At{base west}{81.55pt,-734.87pt}{\hypertarget{AB01-PDF0968-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[423.70pt][s]{(apud Maghrebinos \ArRun{ص} est 60). — 6) Ex coniectura. — 7) Cod. \ArRun{مد} — 8) Cod. \ArRun{والخمس واحد} —}}}
 \At{base west}{81.85pt,-750.66pt}{\hypertarget{AB01-PDF0968-N03}{}{\fontsize{9.2}{11}\selectfont 9) Cod. \ArRun{وسبعين}}}
-\DSource{0967}{PAG. 185}
+\DSource{0967}{PAG. 185}{صفحة ١٨٥}
 \At{base east}{545.45pt,-140.85pt}{\hypertarget{AB01-PDF0967-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{فيكون بعده الاوسط لذلك خمسة عشر الفًا وخمسمائة وتسعة\Note{1} ووجَدوا قطر زُحَل في اوسط بعده}}}
 \At{base east}{547.25pt,-167.45pt}{\hypertarget{AB01-PDF0967-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.30pt}{جُزْءًا من ثمانية عشر من قطر الشمس فإِذا قُسِمَ بعده الاوسط على ذلك بلَغ قطر زُحَلَ ثمانمائة وإِحْدَى}}}
 \At{base east}{545.75pt,-194.45pt}{\hypertarget{AB01-PDF0967-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{وستّين ونصفًا وثُمْنًا بالتقريب واذا قِيسَ ذلك الى المائتَيْن وواحد ونصف الذي هو قطر الارض كان}}}
@@ -1046,7 +1047,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{151.05pt,-727.25pt}{\hypertarget{AB01-PDF0967-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.40pt][s]{1) Cod. \ArRun{وسبعه} — 2) Cod. \ArRun{وتسعين} — 3) Cod. \ArRun{ولط} — 4) Ex coniectura, ut \ArRun{١٨٤},17; cfr. \ArRun{١٨٤},5-6. —}}}
 \At{base west}{122.95pt,-742.05pt}{\hypertarget{AB01-PDF0967-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.50pt][s]{5) Cod. \ArRun{\AbjadZero{} م} — 6) Cod. \ArRun{لب كو} — 7) Cfr. quae ad versionem adnotata sunt. — 8) Addidi ex coniec-}}}
 \At{base west}{123.65pt,-756.75pt}{\hypertarget{AB01-PDF0967-N03}{}{\fontsize{9.2}{11}\selectfont tura. Plato tantum habet: « quinto reliquae fixae stellae ».}}
-\DSource{0966}{PAG. 186}
+\DSource{0966}{PAG. 186}{صفحة ١٨٦}
 \At{base east}{507.65pt,-140.82pt}{\hypertarget{AB01-PDF0966-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{ولا ينقُص ويَقِيس الشمسَ بعِضادة أُخْرَى على هذا القِيَاس فيَعْرِف قُطْر الثَّقْب الذي قاس به الشمس}}}
 \At{base east}{507.65pt,-167.42pt}{\hypertarget{AB01-PDF0966-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{ويقيس اليه الثقب الذي قاس به الكوكب وليكن القياس في موضِع واحد من الأُفْق. *والذي بَقِيَ\Note{1}}}}
 \At{base west}{514.65pt,-167.42pt}{{\fontsize{8}{9}\selectfont f. 126,r.}}
@@ -1073,7 +1074,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{90.55pt,-721.88pt}{\rule{93.9pt}{0.5pt}}
 \At{base west}{111.45pt,-741.62pt}{\hypertarget{AB01-PDF0966-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.60pt][s]{1) Addendum forte \ArRun{أن نبيّن} — 2) Cod. \ArRun{وهى}; postea excidisse in archetypo videtur \ArRun{الاقدار}. —}}}
 \At{base west}{83.35pt,-756.83pt}{\hypertarget{AB01-PDF0966-N02}{}{\fontsize{9.2}{11}\selectfont 3) Tot numeri tot errores; nec minus mendosi qui apud Plat. leguntur.}}
-\DSource{0965}{PAG. 187}
+\DSource{0965}{PAG. 187}{صفحة ١٨٧}
 \At{base}{318.60pt,-167.70pt}{\hypertarget{AB01-PDF0965-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الواحد والخمسون}}}
 \At{base east}{99.55pt,-167.70pt}{{\fontsize{8}{9}\selectfont f. 126,v.}}
 \At{base}{319.85pt,-214.50pt}{\hypertarget{AB01-PDF0965-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة حَرَكة الكواكب الثابتة التي تتحرّك في فلكها او يتحرّك فلكها بها بالمِحْنَة ومعرِفة مواضع}}}
@@ -1101,7 +1102,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{536.05pt,-694.00pt}{\hypertarget{AB01-PDF0965-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{وإِحْدَى وتسعين من سني ذي القَرْنَيْن ورصَدْنا بالقمر وبمسير الكواكب في وَسَط السماء فعرَفْنا أبعادها}}}
 \At{west}{113.25pt,-722.30pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{140.25pt,-750.21pt}{\hypertarget{AB01-PDF0965-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{انطيلبوس} — 2) Cod. \ArRun{مايالاوس}}}
-\DSource{0964}{PAG. 188}
+\DSource{0964}{PAG. 188}{صفحة ١٨٨}
 \At{base east}{506.55pt,-131.39pt}{\hypertarget{AB01-PDF0964-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{عن مُعَدِّل النهار وما يتوسَّط السماء معها من اجزاء البروج ثمّ علِمْنا\Note{1} من قِبَل ذلك في ايّ اجزاء}}}
 \At{base east}{506.55pt,-157.29pt}{\hypertarget{AB01-PDF0964-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{البروج تَوَافَقَ مواضعها في الطول والعَرْض عن دائرة البروج في الجهة التي وجَدْناها فيها فوجدنا}}}
 \At{base east}{506.55pt,-184.59pt}{\hypertarget{AB01-PDF0964-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الكوكب الشماليّ من التي بين عَيْنَيِ العَقْرَب في \Ov{يز مه} من العقرب والشِّعْرَى اليَمانيَّة في \Ov{كح ن} من}}}
@@ -1132,7 +1133,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{81.15pt,-712.59pt}{\rule{99.4pt}{0.5pt}}
 \At{base west}{107.45pt,-732.59pt}{\hypertarget{AB01-PDF0964-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.60pt][s]{1) Cod. \ArRun{عملنا} — 2) Cod. \ArRun{جداول} — 3) Cod. (ut Plato) \ArRun{والنصف والثلث} — 4) Cod. \ArRun{القرد} — 5) Le-}}}
 \At{base west}{79.75pt,-747.69pt}{\hypertarget{AB01-PDF0964-N02}{}{\fontsize{9.2}{11}\selectfont gendum videtur \ArRun{ثماني} — 6) Ita cod. et Plato; forte error pro \ArRun{احدى وعشرون}}}
-\DSource{0963}{PAG. 189}
+\DSource{0963}{PAG. 189}{صفحة ١٨٩}
 \At{base east}{531.35pt,-132.03pt}{\hypertarget{AB01-PDF0963-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{السَّرَطانُ وكواكبه \Ov{ط} وفيه النَّثْرَة. ثمّ الأَسَد وكواكبه \Ov{كز} كوكبًا وفيه الذُّؤَابة والطَّرْف والجَبْهَة}}}
 \At{base east}{531.35pt,-158.73pt}{\hypertarget{AB01-PDF0963-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{وهي قَلْب الاسد والزُّبْرَة والصَّرْفَة ثمّ السُّنْبُلَة وكواكبها \Ov{كو} كوكبًا منها العَوَّاء والسِّماك الأَعْزَل فهذا ما}}}
 \At{base east}{531.75pt,-185.33pt}{\hypertarget{AB01-PDF0963-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{في النِّصْف الشَّماليّ من صُوَر البروج. ﴿ وامّا التي في الناحية الجَنوبيّة ﴾ منها اعني من صُوَر البروج}}}
@@ -1164,7 +1165,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{108.55pt,-715.48pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{135.55pt,-734.73pt}{\hypertarget{AB01-PDF0963-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.80pt][s]{1) Cod. \ArRun{يح}; postea \ArRun{كوكبا} — 2) Cod. \ArRun{بلغ} — 3) Cod. \ArRun{اثنا} — 4) Cod. \ArRun{قصد} — 5) Cod. \ArRun{ريد} —}}}
 \At{base west}{108.15pt,-750.52pt}{\hypertarget{AB01-PDF0963-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{شمط} — 7) Cod. \ArRun{ح} — 8) Cod. \ArRun{ارنا} — 9) Cod. \ArRun{فى}}}
-\DSource{0962}{PAG. 190}
+\DSource{0962}{PAG. 190}{صفحة ١٩٠}
 \At{base east}{509.75pt,-139.05pt}{\hypertarget{AB01-PDF0962-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{هو المرسوم في الجَدْوَل في الجهة المرسومة وكذلك عظمه من الأقدار الستّة وكذلك تعرِف الاجزاء}}}
 \At{base east}{509.45pt,-166.05pt}{\hypertarget{AB01-PDF0962-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{التي تطلُع معها وتغيب وتتوسَّط السماء من الجداول المؤَخَّرة بأَنْ تأْخُذ ما في كلّ واحد من الجداول}}}
 \At{base east}{508.65pt,-192.65pt}{\hypertarget{AB01-PDF0962-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{الثلثة فتُلْقِيه من اوّل الحَمَل وفيما بَعْدَ هذه السنة التي رسمنا فيها هذه الجداول بهذه الحالات تزيد}}}
@@ -1190,7 +1191,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{514.95pt,-698.85pt}{{\fontsize{8}{9}\selectfont f. 129,r.}}
 \At{base east}{507.95pt,-725.85pt}{\hypertarget{AB01-PDF0962-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{وستّ وستّين للإِسْكَنْدَر الماقَدُونيّ وإِنّه يَجِب أن يُؤْخَذ ما بعد ذلك من السنين فيُحْسَب لكلّ}}}
 \At{base east}{508.35pt,-752.14pt}{\hypertarget{AB01-PDF0962-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{ثمانين سنة منه درجة فما حصَل من ذلك [يُنْقَص] الى ان ينتهي الى ثماني درج فما بَقِيَ زِيدَ على حركات}}}
-\DSource{0961}{PAG. 191}
+\DSource{0961}{PAG. 191}{صفحة ١٩١}
 \At{base east}{531.75pt,-133.95pt}{\hypertarget{AB01-PDF0961-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الكواكب المتقدِّمة\Note{1} فإِذا تَمَّتْ ثمانية أُسْقِطَتْ وأُخِذَ ما زاد على ثمانية بعينه فزِيدَ على مواضع الكواكب}}}
 \At{base east}{532.05pt,-162.05pt}{\hypertarget{AB01-PDF0961-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الى تمام ثمانية ثمّ يُعاد الامر الاوّل وكان زمان السنة الذي كان يعمَل عليه هٰؤُلاء الذين ذهَبوا هذا}}}
 \At{base east}{532.45pt,-187.65pt}{\hypertarget{AB01-PDF0961-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{المَذْهَب اكثر من \Ov{شسه} يومًا ورُبْع يوم بمقدار خُمْس ساعة ونَحْوَه فتقَع لذلك حَرَكة الشمس الوُسْطَى}}}
@@ -1221,7 +1222,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{140.55pt,-721.55pt}{\hypertarget{AB01-PDF0961-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Cod. \ArRun{المقدمه} — 2) Cod. \ArRun{مد مح} — 3) Cod. \ArRun{بُرْخَسْ} — 4) Cod. \ArRun{شنط ما نج} — 5) Cod. \ArRun{برخس} —}}}
 \At{base west}{113.25pt,-736.95pt}{\hypertarget{AB01-PDF0961-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.80pt][s]{6) Cod. \ArRun{مد} — 7) Cod. \ArRun{بتسع مايه} — 8) Cod. \ArRun{برخس} — 9) Cod. \ArRun{برخس} — 10) Cod. \ArRun{يكون} — 11) Forte}}}
 \At{base west}{113.55pt,-752.14pt}{\hypertarget{AB01-PDF0961-N03}{}{\fontsize{9.2}{11}\selectfont addendum \ArRun{خطأٌ} — 12) Cod. \ArRun{يوحيه}}}
-\DSource{0960}{PAG. 192}
+\DSource{0960}{PAG. 192}{صفحة ١٩٢}
 \At{base east}{506.55pt,-139.41pt}{\hypertarget{AB01-PDF0960-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{حَسَب ما عُمِلَ عليه من قَبْله ايضًا تكون في كلّ مائة سنة درجة واحدة ولم يكُنْ بين أرصاد بطلميوس}}}
 \At{base east}{506.15pt,-166.41pt}{\hypertarget{AB01-PDF0960-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وبين الأرصاد التي قاس اليها من المُدّة ما يُوجِب أن يظهَر معه في مثل هذه الحركة تغيير بَيِّن}}}
 \At{base east}{506.15pt,-193.01pt}{\hypertarget{AB01-PDF0960-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وذلك أنّ بين الرَّصْد الذي رصَده هو والرصْد الذي قاس اليه زُهاء مائتَيْن\Note{1} سنة فقط وإِنّه لمّا}}}
@@ -1248,7 +1249,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{503.25pt,-700.61pt}{\hypertarget{AB01-PDF0960-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{الماضية من الشهر يومًا واحدًا فما حصَل فهو يوم التقويم وان لم تكُن السنة كبيسة ترَكْتَ الايّام بحالها فما}}}
 \At{west}{81.15pt,-729.06pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{108.55pt,-756.81pt}{\hypertarget{AB01-PDF0960-N01}{}{\fontsize{9.2}{11}\selectfont 1) Forte est \ArRun{وثمانين} addendum. — 2) Deest in cod.}}
-\DSource{0959}{PAG. 193}
+\DSource{0959}{PAG. 193}{صفحة ١٩٣}
 \At{base east}{540.35pt,-137.19pt}{\hypertarget{AB01-PDF0959-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{حصل من الايّام الماضية من الشهر والساعات فهي ايّام التقويم وساعاته فاستخرِجْ بها وَسَط الشمس}}}
 \At{base east}{540.75pt,-163.89pt}{\hypertarget{AB01-PDF0959-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{في تلك السنة التي اردتَّ على الجهة المتقدِّمة فإِنّ وَسَط الشمس يخرُج مثل الوَسَط الذي كان في}}}
 \At{base east}{540.35pt,-190.19pt}{\hypertarget{AB01-PDF0959-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الأَصْل بعَيْنه. وإِن شِئْتَ أن تضرِب ما حصَل معك من السنين في ثلثة اجزاء واربع وعشرين دقيقة}}}
@@ -1280,7 +1281,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{503.35pt,-772.49pt}{{\fontsize{9}{10}\selectfont\bfseries 25}}
 \At{west}{119.65pt,-725.99pt}{\rule{99.0pt}{0.5pt}}
 \At{base west}{145.95pt,-753.59pt}{\hypertarget{AB01-PDF0959-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{0958}{PAG. 194}
+\DSource{0958}{PAG. 194}{صفحة ١٩٤}
 \At{base}{289.15pt,-170.31pt}{\hypertarget{AB01-PDF0958-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الرابع والخمسون}}}
 \At{base}{289.45pt,-216.81pt}{\hypertarget{AB01-PDF0958-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في تحقيق اقدار الاتِّصالات التي تكون بحَسَب عُروض الكواكب.}}}
 \At{base east}{71.45pt,-242.31pt}{{\fontsize{8}{9}\selectfont 5}}
@@ -1307,7 +1308,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{501.45pt,-696.31pt}{\hypertarget{AB01-PDF0958-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{تَجاسَدَا بالطول والعرض والجهة لم يَزَالا مُقْتَرِنَيْن حتَّى يبعَد احدهما عن صاحبه بمقدار نصف جِرْمَيْهما.}}}
 \At{west}{80.45pt,-724.75pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{106.05pt,-752.81pt}{\hypertarget{AB01-PDF0958-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{سيبها} et postea \ArRun{سيب} — 2) Cod. \ArRun{سيب}}}
-\DSource{0957}{PAG. 195}
+\DSource{0957}{PAG. 195}{صفحة ١٩٥}
 \At{base east}{533.15pt,-132.65pt}{\hypertarget{AB01-PDF0957-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ويُقال ايضًا في الاتِّصالات إِنّه اذا كانت كواكب ذاهبة الى تسديس او تربيع او مقابلة كواكب أُخَرَ}}}
 \At{base east}{533.85pt,-159.65pt}{\hypertarget{AB01-PDF0957-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{فهي\Note{1} مُتَّصِلة بها فإِذا ساوَتْها في العَدَد فقد تمّ الاتّصال فإِذا جَاوَزَتِ الخِفافُ الثِّقالَ فهي مُنْصَرِفة عن}}}
 \At{base east}{533.15pt,-185.94pt}{\hypertarget{AB01-PDF0957-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الثِّقال الى أن تتَّصِل بكواكب أُخَرَ فإِن لم تتّصل بغيرها سُمِّيَتْ منصرِفة. وكذلك انوار الكواكب}}}
@@ -1337,7 +1338,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{536.75pt,-693.14pt}{\hypertarget{AB01-PDF0957-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{النهار في هذة الاجزاء الشماليّة هو مقدار نُقْصانه في تلك الجَنُوبيّة اذا كانت مساوِيَةَ البُعْدَيْن من}}}
 \At{west}{112.45pt,-720.39pt}{\rule{101.6pt}{0.5pt}}
 \At{base west}{140.95pt,-749.75pt}{\hypertarget{AB01-PDF0957-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وهى} — 2) Cod. \ArRun{المستويا} — 3) Cod. \ArRun{بعدا واحدا متساويا}}}
-\DSource{0956}{PAG. 196}
+\DSource{0956}{PAG. 196}{صفحة ١٩٦}
 \At{base east}{506.85pt,-132.27pt}{\hypertarget{AB01-PDF0956-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{إِحْدَى هاتين النقطتَيْن ومِثال ذلك أنّ عشرين دَرَجَة من الحُوت تسمَع وتُطيع لعَشْرة اجزاء من الحَمَل}}}
 \At{base east}{505.85pt,-159.27pt}{\hypertarget{AB01-PDF0956-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{لأنّ زيادة نهار عشرة من الحَمَل مِثْل نُقْصان عشرين من الحُوت وقد يُمْكِن أن تتَّفِق هذه}}}
 \At{base east}{505.05pt,-185.97pt}{\hypertarget{AB01-PDF0956-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.20pt}{الاقدار التي ذكرنا في هذَيْن الصَّنْفَيْن فتقَع من احدى المُشاكَلات كما يتَّفق ويتهيَّأُ أن يكون اوّل}}}
@@ -1368,7 +1369,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{506.15pt,-692.47pt}{\hypertarget{AB01-PDF0956-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{سائر الكواكب على دائرة البروج فإِنّه ابدًا بحال واحدة لا يزيد ولا ينقُص عن تسعين كثُر العَرْض أم}}}
 \At{base east}{506.15pt,-719.07pt}{\hypertarget{AB01-PDF0956-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{قَلَّ وذلك بَيِّنٌ في الكُرَة التي تقَع الدَّوَاير على قُطْبَيْها. وامّا التسديس فإِنّه اذا كان للكوكب عَرْض}}}
 \At{base east}{506.15pt,-745.37pt}{\hypertarget{AB01-PDF0956-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{أُلْقِيَ شِعاعُه على دائرة البروج على اقلَّ من ستّين جُزْءًا من الجزء الذي هو فيه ويُلْقَى شِعاعُه من}}}
-\DSource{0955}{PAG. 197}
+\DSource{0955}{PAG. 197}{صفحة ١٩٧}
 \At{base east}{533.15pt,-133.59pt}{\hypertarget{AB01-PDF0955-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{التثليث على اكثر من مائة وعشرين بمثل ما ينقُص من التسديس. ﴿فإِذا اردتَّ أن تعلَم﴾ على كَمْ}}}
 \At{base east}{535.65pt,-160.29pt}{\hypertarget{AB01-PDF0955-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{جُزْءًا يُلْقِي الكَوْكَبُ شِعاعَه من التسديس والتثليث على دائرة البروج اذا كان له عرض فانقُصْ عرض}}}
 \At{base east}{533.85pt,-186.89pt}{\hypertarget{AB01-PDF0955-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{الكوكب من تسعين واعرِفْ وَتَر ما يبقَى في جداول الأوتار المُنصَّفة فإِنّه يقَع ابدًا وَتَر الضِّلْع الثاني}}}
@@ -1397,7 +1398,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{538.45pt,-667.19pt}{\hypertarget{AB01-PDF0955-L21}{}{\fontsize{13.8}{27}\ArBody\RLN{84.00pt}{البروج إِن شاء اللّٰه.}}}
 \At{west}{115.05pt,-722.94pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{142.05pt,-750.69pt}{\hypertarget{AB01-PDF0955-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{و} omittit. — 2) Cfr. pag. \ArRun{٤٥}, adn. 1.}}
-\DSource{0954}{PAG. 198}
+\DSource{0954}{PAG. 198}{صفحة ١٩٨}
 \At{base}{290.20pt,-171.69pt}{\hypertarget{AB01-PDF0954-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الخامس والخمسون}}}
 \At{base}{292.15pt,-218.09pt}{\hypertarget{AB01-PDF0954-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرِفة مَطالِع البروج فيما بين الأوتاد في ارباع الفلك.}}}
 \At{base east}{73.65pt,-242.99pt}{{\fontsize{8}{9}\selectfont 5}}
@@ -1424,7 +1425,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{506.55pt,-698.38pt}{\hypertarget{AB01-PDF0954-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{مطالعه في وسط السماء ومطالعه في الإِقليم من الافْق المشرقيّ كما أنّ الساعتَيْن اللّتانِ بَعِدَ بهما عن}}}
 \At{base east}{506.85pt,-724.99pt}{\hypertarget{AB01-PDF0954-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{وسط السماء ثُلْث الستّ الساعات التي بين وسط السماء والطالع واذا كان بعد اوّل الحَمَل عن وسط}}}
 \At{base east}{506.15pt,-751.29pt}{\hypertarget{AB01-PDF0954-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{السماء في هذه الجهة ثلث ساعات زمانيّة كان طُلوعه هنالك اقلّ من طلوعه في الفلك المستقيم بمقدار}}}
-\DSource{0953}{PAG. 199}
+\DSource{0953}{PAG. 199}{صفحة ١٩٩}
 \At{base east}{537.15pt,-133.99pt}{\hypertarget{AB01-PDF0953-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{\Ov{د ك} وهي نصف ما بين طلوعه في الفلك المستقيم وطلوعه من أُفْق الإِقْليم الى أن ينتهِيَ الى الطالع}}}
 \At{base east}{537.15pt,-160.59pt}{\hypertarget{AB01-PDF0953-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{فيكون طلوعه هنالك اقلّ من طلوعه في الفلك المستقيم بمقدار \Ov{ح ما} وذلك هو جميع الاختلاف الذي}}}
 \At{base east}{536.45pt,-187.59pt}{\hypertarget{AB01-PDF0953-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{بينهما في المطالع. ونفرِض ايضًا بُعْد اوّل الحَمَل عن وسط السماء الى ناحية المغرِب بساعتَيْن *زمانِيَّتَيْن}}}
@@ -1456,7 +1457,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{114.15pt,-715.94pt}{\rule{100.0pt}{0.5pt}}
 \At{base west}{142.05pt,-736.28pt}{\hypertarget{AB01-PDF0953-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.40pt][s]{1) Cod. \ArRun{فوق الارض وتحتها} — 2) Supplevi Platone duce. — 3) Pro his cod. \ArRun{هو فيها}; sed recte}}}
 \At{base west}{114.65pt,-750.99pt}{\hypertarget{AB01-PDF0953-N02}{}{\fontsize{9.2}{11}\selectfont Plato ut recepi.}}
-\DSource{0952}{PAG. 200}
+\DSource{0952}{PAG. 200}{صفحة ٢٠٠}
 \At{base east}{507.65pt,-136.85pt}{\hypertarget{AB01-PDF0952-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.00pt}{اذا كانت في ناحية المشرق من وسط السماء وتنقُص مطالع تلك الدرجة من مطالع درجة وسط السماء}}}
 \At{base east}{507.65pt,-163.85pt}{\hypertarget{AB01-PDF0952-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{اذا كانت في ناحية المغرب وكذلك تفعَل بمطالعها ومطالع جزء وتد الارض في الفلك المستقيم حتَّى}}}
 \At{base east}{508.65pt,-190.55pt}{\hypertarget{AB01-PDF0952-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{تعرِف البعد الذي بين الدرجة التي اردتَّ وبين درجة وسط السماء او وتد الارض بالفلك المستقيم}}}
@@ -1486,7 +1487,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{508.65pt,-697.75pt}{\hypertarget{AB01-PDF0952-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{فهي في نصف الفلك الغربيّ فإِذا كانت في النصف الشرقيّ من الفلك فاعرِف بعدها عن وسط السماء}}}
 \At{west}{85.45pt,-725.64pt}{\rule{102.3pt}{0.5pt}}
 \At{base west}{113.25pt,-753.55pt}{\hypertarget{AB01-PDF0952-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{0951}{PAG. 201}
+\DSource{0951}{PAG. 201}{صفحة ٢٠١}
 \At{base east}{541.05pt,-141.47pt}{\hypertarget{AB01-PDF0951-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{او وتد الارض او الطالع ايّ ذلك شِئْتَ كم يكون من الساعات الزمانيّة فاحفَظْها ثمّ انظُر الى الدرجة}}}
 \At{base east}{541.05pt,-168.06pt}{\hypertarget{AB01-PDF0951-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{التالية فإِن كانت معها في نصف الفلك الشرقيّ فخذ بُعْد ما بين الدرجتَيْن بمطالع الفلك المستقيم وبُعْد}}}
 \At{base east}{541.05pt,-194.37pt}{\hypertarget{AB01-PDF0951-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{ما بينهما بمطالع الإِقليم المحدود فإِن استوى العَدَدَانِ فهو بعد الدرجة المتقدِّمة عن الدرجة التالية بأَزمان}}}
@@ -1518,7 +1519,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{501.35pt,-775.97pt}{{\fontsize{9}{10}\selectfont\bfseries 26}}
 \At{west}{115.75pt,-728.97pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{144.15pt,-756.66pt}{\hypertarget{AB01-PDF0951-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{تلك} — 2) Cod. \ArRun{من} — 3) Cod. \ArRun{لتلك}}}
-\DSource{0950}{PAG. 202}
+\DSource{0950}{PAG. 202}{صفحة ٢٠٢}
 \At{base east}{503.65pt,-137.55pt}{\hypertarget{AB01-PDF0950-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{الدرجة المتقدِّمة من الفلك وان كان موضع الدرجة المتقدّمة المفروضة في احد نِصْفَيِ الفلك والدرجة}}}
 \At{base east}{503.65pt,-164.25pt}{\hypertarget{AB01-PDF0950-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{التالية في النصف الآخر فاعرِف ما بين الدرجة المتقدّمة وبين وسط السماء اذا كانت في النصف}}}
 \At{base east}{503.65pt,-190.85pt}{\hypertarget{AB01-PDF0950-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الغَرْبيّ وان كانت في النصف الشَّرْقيّ فاعرِف ما بينها\Note{1} وبين وَتَد الارض بهذا العَمَل الذي وصَفْتُ}}}
@@ -1548,7 +1549,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{503.25pt,-696.64pt}{\hypertarget{AB01-PDF0950-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{ايضًا بالعَكْس مُنْذُ كم زمانًا من ازمان مُعَدِّل النهار فارَقَ الجزءُ المتقدِّمُ موضعَ الجزء التالي. واكثر ما}}}
 \At{west}{81.85pt,-724.95pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{108.55pt,-752.85pt}{\hypertarget{AB01-PDF0950-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{بينهما} — 2) Cod. \ArRun{تلك} — 3) Cod. \ArRun{فما} — 4) Supplevi, Platone duce. — 5) Cod. \ArRun{وهى}}}
-\DSource{0949}{PAG. 203}
+\DSource{0949}{PAG. 203}{صفحة ٢٠٣}
 \At{base east}{537.15pt,-134.97pt}{\hypertarget{AB01-PDF0949-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{يُحْتاج الى معرِفة هذه الأقدار في المواليد في تَسْيِير الأدِلَّاء في مواضعها وهو الذي ذكَره بطلميوس في}}}
 \At{base east}{537.45pt,-161.56pt}{\hypertarget{AB01-PDF0949-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{كتاب الاربع مقالات التي وضَعها في تَقْدِمة المعرِفة بالكائنات من قِبَل عِلْم النُّجوم وعلى مثْل هذا}}}
 \At{base east}{537.45pt,-189.27pt}{\hypertarget{AB01-PDF0949-L03}{}{\fontsize{13.8}{27}\ArBody\RLN{99.30pt}{سُيِّرَ الهَيْلاجات للأعْمار.}}}
@@ -1576,7 +1577,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{537.45pt,-694.37pt}{\hypertarget{AB01-PDF0949-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{الجهة الواسعة من الرُّخامة واجعَل ابتداء عدد السمت من نقطة المشرِق في مُحيط الدائرة ثمّ تعُدّ من}}}
 \At{west}{114.25pt,-721.97pt}{\rule{101.6pt}{0.5pt}}
 \At{base west}{140.55pt,-749.47pt}{\hypertarget{AB01-PDF0949-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{0948}{PAG. 204}
+\DSource{0948}{PAG. 204}{صفحة ٢٠٤}
 \At{base east}{502.95pt,-128.81pt}{\hypertarget{AB01-PDF0948-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{اجزاء المسطرة من نقطة المركز بقَدْر ظِلّ الساعة الواحدة وترسُم عليه مع حرف المسطرة نقطة تكون}}}
 \At{base east}{503.25pt,-155.50pt}{\hypertarget{AB01-PDF0948-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{علامة لظلّ\Note{1} ساعة ثمّ تفعَل مثل ذلك لظلّ ساعتَيْن وسَمْت ساعتَيْن وثلث واربع وخمس الى ان}}}
 \At{base east}{504.05pt,-182.11pt}{\hypertarget{AB01-PDF0948-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{تنتهِيَ الى ستّ ساعات فترسُم مَوْقِع الظلّ فيها على الخطّ\Note{2} الذي يقطَع بين الشَّمال والجَنوب الى الناحية}}}
@@ -1607,7 +1608,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{77.95pt,-709.86pt}{\rule{101.1pt}{0.5pt}}
 \At{base west}{105.65pt,-729.70pt}{\hypertarget{AB01-PDF0948-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.60pt][s]{1) Cod. \ArRun{لكل} — 2) Deest in cod. — 3) Cod. \ArRun{الصيفيه} — 4) Cod. \ArRun{الصيفية} — 5) Vocales in cod. —}}}
 \At{base west}{77.95pt,-745.11pt}{\hypertarget{AB01-PDF0948-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{الصيفيه}}}
-\DSource{0947}{PAG. 205}
+\DSource{0947}{PAG. 205}{صفحة ٢٠٥}
 \At{base east}{540.75pt,-130.94pt}{\hypertarget{AB01-PDF0947-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{بما يَلي السعة ونقطة الجَنوب على خطّ نصف النهار بما يلي الناحية الضَّيِّقَة\Note{1} وتقَع نقطة المشرِق ونقطة}}}
 \At{base east}{540.05pt,-157.64pt}{\hypertarget{AB01-PDF0947-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{المغرِب *على مَوْضِعها من الخطّ الذي يُربِّع خطّ نصف النهار وهو خطّ ما بين المشرق والمغرب}}}
 \At{base east}{109.25pt,-157.64pt}{{\fontsize{8}{9}\selectfont f. 138,v.}}
@@ -1638,7 +1639,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{537.85pt,-690.05pt}{\hypertarget{AB01-PDF0947-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تُريد فترصُد الارتفاع فإِذا صار مِثْل الارتفاع الذي عرَفْتَ سَمْته أدَرْتَ الرُّخامة حتَّى يقَع ظلّ الموري}}}
 \At{west}{113.95pt,-718.85pt}{\rule{99.3pt}{0.5pt}}
 \At{base west}{140.55pt,-746.55pt}{\hypertarget{AB01-PDF0947-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الصيفيه} — 2) Ex coniectura.}}
-\DSource{0946}{PAG. 206}
+\DSource{0946}{PAG. 206}{صفحة ٢٠٦}
 \At{base east}{502.25pt,-136.49pt}{\hypertarget{AB01-PDF0946-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{على مِقْدار سمت ذلك الارتفاع من الدائرة المرسومة فإِن لم يبلُغ الظِّلُّ مُحيط الدائرة شدَدتَّ في أصْل}}}
 \At{base east}{501.85pt,-163.19pt}{\hypertarget{AB01-PDF0946-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{الموري خيْطًا رقيقًا ومدَدْته على مقدار السمت من حَدّ المشرِق او المغرِب في الجهة التي يكون فيها}}}
 \At{base east}{502.25pt,-189.79pt}{\hypertarget{AB01-PDF0946-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{وَقْتَ الرَّصْد ثمّ تُدير الرخامة حتّى يقع وسط ظلّ الموري على ذلك الخيْط فتستوي الرخامة ويقَع}}}
@@ -1668,7 +1669,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{503.25pt,-696.28pt}{\hypertarget{AB01-PDF0946-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{التقاطُع الحادث من تقاطُع خَطَّيِ الطول والعرض في مُحيط الدائرة فاحفَظْه ثمّ عُدْ الى وَتَر ما بين}}}
 \At{base east}{503.25pt,-722.59pt}{\hypertarget{AB01-PDF0946-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{البلدَيْن في العرض فاضرِبه في نصف القُطْر واقسِمه على قُطْر المثلَّثة فما بلَغ فقَوِّسْه فما بلَغَتِ القوْس فهو}}}
 \At{base east}{503.65pt,-749.59pt}{\hypertarget{AB01-PDF0946-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{سَمْت مَكّة فعُدّ مثله في مُحيط الدائرة من نُقْطة سمت المشرِق او المغرِب بحَسَب موضع مَكَّة من}}}
-\DSource{0945}{PAG. 207}
+\DSource{0945}{PAG. 207}{صفحة ٢٠٧}
 \At{base east}{543.25pt,-132.22pt}{\hypertarget{AB01-PDF0945-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ذلك البَلَد في الطُّول الى ناحية مكّة التي هي فيها في العرض فحيْث بلَغ فتَعلَّمْ عليه عَلامة في مُحيط}}}
 \At{base east}{542.85pt,-158.43pt}{\hypertarget{AB01-PDF0945-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الدائرة وأَخْرِجْ خَطًّا مستقيمًا من مَرْكَز الدائرة الى تلك العَلامة فذلك الخطّ هو سَمْت مَكّة من}}}
 \At{base east}{542.85pt,-185.43pt}{\hypertarget{AB01-PDF0945-L03}{}{\fontsize{13.8}{27}\ArBody\RLN{53.60pt}{ذلك البَلَد.\Note{1}}}}
@@ -1749,7 +1750,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{541.85pt,-691.23pt}{\hypertarget{AB01-PDF0945-L07}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{وتُنْفِذهما الى اطراف الرُّخامة وتجعَل الخطّ الواحد الأطْوَل الذي يمتَدّ في طول الرخامة خطّ ما بين}}}
 \At{west}{117.15pt,-719.92pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{144.85pt,-748.52pt}{\hypertarget{AB01-PDF0945-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. addit \ArRun{وصورة الرخامه هو \LR{\textlatin{(sic)}} مصور \LR{\textlatin{(sic)}} في الوجه الاخر} — 2) Cod. \ArRun{الباقيه}}}
-\DSource{0944}{PAG. 208}
+\DSource{0944}{PAG. 208}{صفحة ٢٠٨}
 \At{base east}{508.35pt,-138.19pt}{\hypertarget{AB01-PDF0944-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{المشرِق والمغرِب والخطّ الأصْغَر الذي يمتَدّ في عرض الرخامة خطّ ما بين الشَّمال والجَنوب وترسُم}}}
 \At{base east}{508.35pt,-164.49pt}{\hypertarget{AB01-PDF0944-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{عليه خطّ نصف النهار وترسُم على اطراف الخُطوط جِهات الأُفْق وتجعَل ابتداء السَّمْت في مُحيط}}}
 \At{base east}{506.85pt,-191.49pt}{\hypertarget{AB01-PDF0944-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الدائرة نُقْطَتَيِ المشرِق والمغرِب من الخطّ الاطْول فما كان منه جَنوبيًّا عدَدْناه الى جهة الشمال وما}}}
@@ -1780,7 +1781,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{76.15pt,-718.69pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{103.45pt,-738.99pt}{\hypertarget{AB01-PDF0944-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.40pt][s]{1) Cod. \ArRun{ك م} — 2) Plura hoc loco in cod. et Platone desiderantur. — 3) Cod. addit \ArRun{على} —}}}
 \At{base west}{75.75pt,-753.79pt}{\hypertarget{AB01-PDF0944-N02}{}{\fontsize{9.2}{11}\selectfont 4) Cod. \ArRun{ه س} — 5) Cod. \ArRun{بها} — 6) Vel \ArRun{أَسْهَله}; cod. \ArRun{اسلهه}. Totus hic locus apud Plat. deest.}}
-\DSource{0943}{PAG. 209}
+\DSource{0943}{PAG. 209}{صفحة ٢٠٩}
 \At{base}{330.35pt,-170.97pt}{\hypertarget{AB01-PDF0943-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب السابع والخمسون}}}
 \At{base}{331.05pt,-217.77pt}{\hypertarget{AB01-PDF0943-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في خَتْم الكتاب وصَنْعة البَيْضَة واللِّبْنَة والعِضادة للرَّصَد.}}}
 \At{base west}{550.25pt,-241.87pt}{{\fontsize{8}{9}\selectfont 5}}
@@ -1808,7 +1809,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{507.05pt,-772.47pt}{{\fontsize{9}{10}\selectfont\bfseries 26}}
 \At{west}{121.85pt,-726.26pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{149.55pt,-754.47pt}{\hypertarget{AB01-PDF0943-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وهو} — 2) Cod. \ArRun{ولان} — 3) Cod. \ArRun{ويكون}}}
-\DSource{0942}{PAG. 210}
+\DSource{0942}{PAG. 210}{صفحة ٢١٠}
 \At{base east}{500.75pt,-137.56pt}{\hypertarget{AB01-PDF0942-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الناس بإِدراك ما لا يُمْكِن ادراكه على الحقيقة في سُرْعة او ادراك ما ليْس في طَبِيعَته أن يُدْرِكه}}}
 \At{base east}{500.75pt,-163.87pt}{\hypertarget{AB01-PDF0942-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{احد. واذ قد انتهَيْنا في هذا الكتاب الى هذا الموضِع فوصَفْنا الآلة التي هَيْئَتها على هَيْئة الفلك وتُسَمَّى}}}
 \At{base east}{500.45pt,-190.47pt}{\hypertarget{AB01-PDF0942-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{البَيْضَةَ والآلَتَيْن الموصوفتَيْن للرَّصَد إِن شاء اللّٰه. *﴿صَنْعَة الآلَة التي على هَيْئَة الفلك المرسوم عليها}}}
@@ -1839,7 +1840,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{501.45pt,-697.37pt}{\hypertarget{AB01-PDF0942-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الجُمَّل الى تمام ثلثمائة وستّين جزءًا ونجعَل اوّل الرَّسْم من النقطة التي تقطَع رأْس الحَمَل ليكون تمام}}}
 \At{west}{78.65pt,-725.66pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{105.65pt,-753.16pt}{\hypertarget{AB01-PDF0942-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الاستداه} — 2) Vocalis in cod. — 3) Cod. \ArRun{دايرتى}}}
-\DSource{0941}{PAG. 211}
+\DSource{0941}{PAG. 211}{صفحة ٢١١}
 \At{base east}{547.55pt,-136.04pt}{\hypertarget{AB01-PDF0941-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{الثلثمائة والستّين عند اوّل هذه النقطة ايضًا وهي آخِر البُرْج الثاني عشر منه ونرسُم مواضع الكواكب}}}
 \At{base east}{547.55pt,-162.64pt}{\hypertarget{AB01-PDF0941-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الثابتة التي في الصُّوَر كلّها او ما شِئْنا منها على نحو ما أَصِف نأْخُذ من دائرة مُعدِّل النهار بالمِدْوار}}}
 \At{base east}{547.55pt,-189.64pt}{\hypertarget{AB01-PDF0941-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{بقَدْر عرض الكوكب ثمّ نضَع احد طَرَفَيِ المِدْوار على الجزء الذي فيه الكوكب ونُدير الطَّرَف الآخر}}}
@@ -1869,7 +1870,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{554.75pt,-695.44pt}{\hypertarget{AB01-PDF0941-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{حلقة الأُفْق وتقسِمها وسائر الحَلَق الباقية ارباعًا متساوية وتقسِم كلّ رُبْع بثمانية عشر بيتًا وكلّ بَيْت}}}
 \At{west}{130.85pt,-723.54pt}{\rule{99.4pt}{0.5pt}}
 \At{base west}{157.15pt,-751.94pt}{\hypertarget{AB01-PDF0941-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{راسه} — 2) Mutationem personae ut in cod. servavi. — 3) Cod. \ArRun{اخراتين}}}
-\DSource{0940}{PAG. 212}
+\DSource{0940}{PAG. 212}{صفحة ٢١٢}
 \At{base east}{501.85pt,-135.88pt}{\hypertarget{AB01-PDF0940-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.60pt}{منها خمسة اجزاء ليقَع في كلّ رُبْع تسعون جُزْءًا وتكتُب في البُيوت بحُروف الجُمَّل ما وجَب لها وتتّخِذ}}}
 \At{base east}{501.85pt,-162.59pt}{\hypertarget{AB01-PDF0940-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{ابتداء العِدَّة من احد الارباع الى تمام التسعين من الجانِبَيْن وكذلك تقسِم الرُّبع الذي يُقابِله وتكتُبه}}}
 \At{base east}{501.45pt,-189.19pt}{\hypertarget{AB01-PDF0940-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.20pt}{بحُروف الجُمَّل ايضًا لتُلْقِيَ التسعين في اربعة مواضع من الحلقة في موْضِعَيْن منها ثابتَيْن\Note{1} عند نِهاية}}}
@@ -1901,7 +1902,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{82.45pt,-716.63pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{108.15pt,-736.38pt}{\hypertarget{AB01-PDF0940-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.10pt][s]{1) Cod. \ArRun{ثلثين} — 2) In sequentibus cod. rursus prima persona pluralis utitur. — 3) Cod. \ArRun{القنه} —}}}
 \At{base west}{80.35pt,-751.18pt}{\hypertarget{AB01-PDF0940-N02}{}{\fontsize{9.2}{11}\selectfont 4) Cod. \ArRun{جزوين}}}
-\DSource{0939}{PAG. 213}
+\DSource{0939}{PAG. 213}{صفحة ٢١٣}
 \At{base east}{547.55pt,-134.63pt}{\hypertarget{AB01-PDF0939-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{ظاهر حلقة وَسَط السَّماء عن جَنْبَي خطّ القُبّة ووَتَد الارض المُقابل للقُبّة فرضًا بقدر نصف سمك الحلقة}}}
 \At{base east}{547.95pt,-161.23pt}{\hypertarget{AB01-PDF0939-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{العُلْيا وفرَضْنا في هذه الحلقة من باطنها فرضًا عن جنبَيِ الرُّبْعَيْن الباقِيَيْن بقدر ذلك الفرض وبقدر سمك}}}
 \At{base east}{547.95pt,-187.83pt}{\hypertarget{AB01-PDF0939-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{الحلقة الصُّغْرَى التي فيها القُطْبانِ فإِذا فعَلْنا ذلك فقد صارت الحلقة القائمة على حلقة الافق القاطعة بين}}}
@@ -1931,7 +1932,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{552.95pt,-694.43pt}{\hypertarget{AB01-PDF0939-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الصُّغْرَى عن الأُفْق الشماليّ بقدر عرض البلد واثْبَتْناه على حالته ثمّ ركَّبْنا مُورِي الشِّعاع والارتفاع في}}}
 \At{base east}{553.65pt,-721.43pt}{\hypertarget{AB01-PDF0939-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{مَوْضِعه وعلَّقنا الكُرة بأَيْدِينا كما تُعَلَّق ذات الصفائح بعِلاقتها ووجَّهْنا الموري نحو الشمس في الرُّبْع}}}
 \At{base east}{552.65pt,-748.02pt}{\hypertarget{AB01-PDF0939-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الذي هي فيه من الأُفْق وأدَرْنا الحَلْقة نحو الشَّمال والجَنوب حتّى يُظِلّ الموري نفسَه ولا يكون ذلك}}}
-\DSource{0938}{PAG. 214}
+\DSource{0938}{PAG. 214}{صفحة ٢١٤}
 \At{base east}{505.45pt,-137.26pt}{\hypertarget{AB01-PDF0938-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{إِلّا حِينَ يُسامِت الشمس ثمّ نعرِف جُزْء الشمس الذي هي فيه من البروج ونُدير ذلك الجزء الى الرُّبْع}}}
 \At{base east}{504.05pt,-163.87pt}{\hypertarget{AB01-PDF0938-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الذي فيه الشمس ونُقِرّ الحلقة على حالها فما ارتفع عن دائرة الأُفْق من اجزاء الرُّبْع *فهو مقدار الارتفاع}}}
 \At{base west}{511.35pt,-163.87pt}{{\fontsize{8}{9}\selectfont f. 145,r.}}
@@ -1958,7 +1959,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{404.25pt,-617.07pt}{\hypertarget{AB01-PDF0938-L19}{}{\fontsize{13.8}{27}\ArBody\RLN{219.20pt}{وهذه صُورة اللّبْنَة التي للرَّصَد حتّى يقَع القَوْل عليها}}}
 \At{west}{84.25pt,-726.07pt}{\rule{99.6pt}{0.5pt}}
 \At{base west}{81.75pt,-754.27pt}{\hypertarget{AB01-PDF0938-N01}{}{\fontsize{9.2}{11}\selectfont 1) Pro hac voce in cod. spatium vacuum. — 2) Videtur error pro \ArRun{الرُّبْع} — 3) Cod. \ArRun{تحاذى}}}
-\DSource{0937}{PAG. 215}
+\DSource{0937}{PAG. 215}{صفحة ٢١٥}
 \begin{tikzpicture}[remember picture,overlay]\draw[line width=0.96pt] ([shift={(127.80pt,-143.50pt)}]current page.north west) -- ([shift={(340.82pt,-143.38pt)}]current page.north west);\draw[line width=0.96pt] ([shift={(340.82pt,-143.38pt)}]current page.north west) -- ([shift={(340.88pt,-355.05pt)}]current page.north west);\draw[line width=1.20pt] ([shift={(127.70pt,-354.81pt)}]current page.north west) -- ([shift={(340.88pt,-355.05pt)}]current page.north west);\draw[line width=1.20pt] ([shift={(127.80pt,-143.50pt)}]current page.north west) -- ([shift={(127.70pt,-354.81pt)}]current page.north west);\draw[line width=1.02pt] ([shift={(340.82pt,-143.15pt)}]current page.north west) -- ([shift={(210.53pt,-272.44pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(154.28pt,-159.65pt)}]current page.north west) -- ([shift={(137.20pt,-161.21pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(156.38pt,-175.53pt)}]current page.north west) -- ([shift={(139.54pt,-178.55pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(159.94pt,-191.61pt)}]current page.north west) -- ([shift={(143.47pt,-196.06pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(164.83pt,-207.12pt)}]current page.north west) -- ([shift={(148.85pt,-212.97pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(171.11pt,-222.27pt)}]current page.north west) -- ([shift={(155.73pt,-229.47pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(178.61pt,-236.66pt)}]current page.north west) -- ([shift={(163.93pt,-245.16pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(187.26pt,-250.25pt)}]current page.north west) -- ([shift={(173.38pt,-259.98pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(197.15pt,-263.18pt)}]current page.north west) -- ([shift={(184.18pt,-274.06pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(207.96pt,-275.04pt)}]current page.north west) -- ([shift={(195.97pt,-286.97pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(220.15pt,-286.25pt)}]current page.north west) -- ([shift={(209.27pt,-299.19pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(233.31pt,-296.38pt)}]current page.north west) -- ([shift={(223.61pt,-310.23pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(247.18pt,-305.20pt)}]current page.north west) -- ([shift={(238.73pt,-319.87pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(261.59pt,-312.70pt)}]current page.north west) -- ([shift={(254.43pt,-328.05pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(276.60pt,-318.92pt)}]current page.north west) -- ([shift={(270.78pt,-334.85pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(292.40pt,-323.89pt)}]current page.north west) -- ([shift={(288.00pt,-340.30pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(308.35pt,-327.42pt)}]current page.north west) -- ([shift={(305.40pt,-344.17pt)}]current page.north west);\draw[line width=0.80pt] ([shift={(324.39pt,-329.51pt)}]current page.north west) -- ([shift={(322.88pt,-346.50pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(136.40pt,-147.34pt)}]current page.north west) -- ([shift={(132.21pt,-147.44pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(136.51pt,-150.88pt)}]current page.north west) -- ([shift={(132.33pt,-151.05pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(136.71pt,-154.72pt)}]current page.north west) -- ([shift={(132.54pt,-154.97pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(136.93pt,-158.08pt)}]current page.north west) -- ([shift={(132.78pt,-158.38pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(137.20pt,-161.21pt)}]current page.north west) -- ([shift={(133.05pt,-161.59pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(137.52pt,-164.47pt)}]current page.north west) -- ([shift={(133.39pt,-164.91pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(137.97pt,-168.31pt)}]current page.north west) -- ([shift={(133.86pt,-168.83pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(138.47pt,-171.96pt)}]current page.north west) -- ([shift={(134.37pt,-172.55pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(139.01pt,-175.44pt)}]current page.north west) -- ([shift={(134.93pt,-176.11pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(139.55pt,-178.62pt)}]current page.north west) -- ([shift={(135.48pt,-179.34pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(140.18pt,-181.99pt)}]current page.north west) -- ([shift={(136.14pt,-182.78pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(140.96pt,-185.75pt)}]current page.north west) -- ([shift={(136.94pt,-186.62pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(141.80pt,-189.46pt)}]current page.north west) -- ([shift={(137.80pt,-190.40pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(142.63pt,-192.86pt)}]current page.north west) -- ([shift={(138.65pt,-193.86pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(143.48pt,-196.09pt)}]current page.north west) -- ([shift={(139.52pt,-197.16pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(144.46pt,-199.61pt)}]current page.north west) -- ([shift={(140.54pt,-200.75pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(145.33pt,-202.52pt)}]current page.north west) -- ([shift={(141.43pt,-203.71pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(146.53pt,-206.30pt)}]current page.north west) -- ([shift={(142.65pt,-207.56pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(147.66pt,-209.65pt)}]current page.north west) -- ([shift={(143.81pt,-210.97pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(148.88pt,-213.08pt)}]current page.north west) -- ([shift={(145.07pt,-214.47pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(150.10pt,-216.31pt)}]current page.north west) -- ([shift={(146.32pt,-217.78pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(151.33pt,-219.41pt)}]current page.north west) -- ([shift={(147.57pt,-220.93pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(152.78pt,-222.90pt)}]current page.north west) -- ([shift={(149.06pt,-224.49pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(154.27pt,-226.30pt)}]current page.north west) -- ([shift={(150.58pt,-227.94pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(155.76pt,-229.55pt)}]current page.north west) -- ([shift={(152.11pt,-231.25pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(157.32pt,-232.80pt)}]current page.north west) -- ([shift={(153.70pt,-234.56pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(158.73pt,-235.61pt)}]current page.north west) -- ([shift={(155.14pt,-237.44pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(160.38pt,-238.77pt)}]current page.north west) -- ([shift={(156.83pt,-240.66pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(162.07pt,-241.88pt)}]current page.north west) -- ([shift={(158.56pt,-243.83pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(163.93pt,-245.16pt)}]current page.north west) -- ([shift={(160.46pt,-247.18pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(165.60pt,-248.00pt)}]current page.north west) -- ([shift={(162.17pt,-250.06pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(167.34pt,-250.83pt)}]current page.north west) -- ([shift={(163.94pt,-252.94pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(169.17pt,-253.72pt)}]current page.north west) -- ([shift={(165.82pt,-255.90pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(171.26pt,-256.88pt)}]current page.north west) -- ([shift={(167.95pt,-259.11pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(173.38pt,-259.98pt)}]current page.north west) -- ([shift={(170.12pt,-262.25pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(175.29pt,-262.64pt)}]current page.north west) -- ([shift={(172.06pt,-264.99pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(177.32pt,-265.41pt)}]current page.north west) -- ([shift={(174.14pt,-267.80pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(179.75pt,-268.58pt)}]current page.north west) -- ([shift={(176.62pt,-271.02pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(181.82pt,-271.19pt)}]current page.north west) -- ([shift={(178.73pt,-273.68pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(184.18pt,-274.06pt)}]current page.north west) -- ([shift={(181.14pt,-276.60pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(186.38pt,-276.63pt)}]current page.north west) -- ([shift={(183.39pt,-279.23pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(188.93pt,-279.52pt)}]current page.north west) -- ([shift={(185.99pt,-282.17pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(191.22pt,-282.02pt)}]current page.north west) -- ([shift={(188.33pt,-284.72pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(193.62pt,-284.56pt)}]current page.north west) -- ([shift={(190.78pt,-287.31pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(195.92pt,-286.92pt)}]current page.north west) -- ([shift={(193.13pt,-289.69pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(198.62pt,-289.57pt)}]current page.north west) -- ([shift={(195.88pt,-292.41pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(201.05pt,-291.89pt)}]current page.north west) -- ([shift={(198.36pt,-294.75pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(203.83pt,-294.45pt)}]current page.north west) -- ([shift={(201.20pt,-297.37pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(206.53pt,-296.85pt)}]current page.north west) -- ([shift={(203.95pt,-299.81pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(209.27pt,-299.19pt)}]current page.north west) -- ([shift={(206.74pt,-302.19pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(211.99pt,-301.44pt)}]current page.north west) -- ([shift={(209.52pt,-304.50pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(214.72pt,-303.63pt)}]current page.north west) -- ([shift={(212.31pt,-306.72pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(217.87pt,-306.05pt)}]current page.north west) -- ([shift={(215.51pt,-309.18pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(220.71pt,-308.16pt)}]current page.north west) -- ([shift={(218.41pt,-311.31pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(223.64pt,-310.25pt)}]current page.north west) -- ([shift={(221.40pt,-313.44pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(226.47pt,-312.19pt)}]current page.north west) -- ([shift={(224.28pt,-315.43pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(229.50pt,-314.20pt)}]current page.north west) -- ([shift={(227.38pt,-317.48pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(232.66pt,-316.22pt)}]current page.north west) -- ([shift={(230.60pt,-319.52pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(235.59pt,-318.01pt)}]current page.north west) -- ([shift={(233.58pt,-321.36pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(238.79pt,-319.89pt)}]current page.north west) -- ([shift={(236.84pt,-323.27pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(241.40pt,-321.38pt)}]current page.north west) -- ([shift={(239.50pt,-324.77pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(244.78pt,-323.23pt)}]current page.north west) -- ([shift={(242.95pt,-326.66pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(248.23pt,-325.02pt)}]current page.north west) -- ([shift={(246.47pt,-328.49pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(251.46pt,-326.63pt)}]current page.north west) -- ([shift={(249.76pt,-330.12pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(254.49pt,-328.07pt)}]current page.north west) -- ([shift={(252.85pt,-331.60pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(257.58pt,-329.49pt)}]current page.north west) -- ([shift={(256.00pt,-333.04pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(260.82pt,-330.91pt)}]current page.north west) -- ([shift={(259.30pt,-334.48pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(264.31pt,-332.36pt)}]current page.north west) -- ([shift={(262.86pt,-335.95pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(267.47pt,-333.60pt)}]current page.north west) -- ([shift={(266.08pt,-337.23pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(270.78pt,-334.85pt)}]current page.north west) -- ([shift={(269.45pt,-338.49pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(273.87pt,-335.94pt)}]current page.north west) -- ([shift={(272.60pt,-339.62pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(277.19pt,-337.06pt)}]current page.north west) -- ([shift={(275.98pt,-340.75pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(281.07pt,-338.31pt)}]current page.north west) -- ([shift={(279.94pt,-342.01pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(284.60pt,-339.35pt)}]current page.north west) -- ([shift={(283.53pt,-343.07pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(288.00pt,-340.30pt)}]current page.north west) -- ([shift={(287.00pt,-344.05pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(290.94pt,-341.06pt)}]current page.north west) -- ([shift={(289.99pt,-344.82pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(294.55pt,-341.94pt)}]current page.north west) -- ([shift={(293.67pt,-345.72pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(298.32pt,-342.79pt)}]current page.north west) -- ([shift={(297.51pt,-346.57pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(301.71pt,-343.48pt)}]current page.north west) -- ([shift={(300.97pt,-347.29pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(305.40pt,-344.17pt)}]current page.north west) -- ([shift={(304.72pt,-347.99pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(308.85pt,-344.75pt)}]current page.north west) -- ([shift={(308.24pt,-348.58pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(312.63pt,-345.31pt)}]current page.north west) -- ([shift={(312.09pt,-349.17pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(316.24pt,-345.80pt)}]current page.north west) -- ([shift={(315.77pt,-349.64pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(319.65pt,-346.19pt)}]current page.north west) -- ([shift={(319.24pt,-350.05pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(322.95pt,-346.50pt)}]current page.north west) -- ([shift={(322.61pt,-350.38pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(326.23pt,-346.77pt)}]current page.north west) -- ([shift={(325.95pt,-350.64pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(329.97pt,-347.00pt)}]current page.north west) -- ([shift={(329.76pt,-350.88pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(333.76pt,-347.19pt)}]current page.north west) -- ([shift={(333.62pt,-351.06pt)}]current page.north west);\draw[line width=0.70pt] ([shift={(337.40pt,-347.29pt)}]current page.north west) -- ([shift={(337.33pt,-351.17pt)}]current page.north west);\draw[line width=1.02pt] ([shift={(184.86pt,-280.91pt)}]current page.north west) -- ([shift={(177.88pt,-288.00pt)}]current page.north west);\draw[line width=1.02pt] ([shift={(177.88pt,-288.00pt)}]current page.north west) -- ([shift={(195.06pt,-305.01pt)}]current page.north west);\draw[line width=0.93pt] ([shift={(195.06pt,-305.01pt)}]current page.north west) -- ([shift={(201.59pt,-297.73pt)}]current page.north west);\draw[line width=0.90pt] ([shift={(193.06pt,-289.62pt)}]current page.north west) -- ([shift={(186.57pt,-296.62pt)}]current page.north west);\draw[line width=2.34pt] ([shift={(156.99pt,-143.45pt)}]current page.north west) arc[start angle=180.21, end angle=270.02, radius=183.81pt];\draw[line width=0.81pt] ([shift={(153.55pt,-143.42pt)}]current page.north west) arc[start angle=180.09, end angle=270.06, radius=187.10pt];\draw[line width=0.81pt] ([shift={(136.34pt,-143.42pt)}]current page.north west) arc[start angle=180.26, end angle=269.91, radius=204.82pt];\draw[line width=0.84pt] ([shift={(132.14pt,-143.44pt)}]current page.north west) arc[start angle=180.37, end angle=269.89, radius=209.12pt];\end{tikzpicture}
 \At{center}{129.10pt,-136.15pt}{\hypertarget{AB01-PDF0937-F01-T01}{}{\fontsize{14.4}{17.3}\ArBody\RL{ب}}}
 \At{center}{340.50pt,-129.00pt}{\hypertarget{AB01-PDF0937-F01-T02}{}{\fontsize{15.5}{18.6}\ArBody\RL{ا}}}
@@ -2018,7 +2019,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{126.15pt,-714.04pt}{\rule{102.3pt}{0.5pt}}
 \At{base west}{153.85pt,-734.54pt}{\hypertarget{AB01-PDF0937-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.60pt][s]{1) Cod. \ArRun{ا ب ج} — 2) Cod. \ArRun{ب} — 3) Vix dubito legendum esse \ArRun{الوتد} — 4) Cod. \ArRun{ب} — 5) Cod. \ArRun{القبله}}}}
 \At{base west}{125.85pt,-748.95pt}{\hypertarget{AB01-PDF0937-N02}{}{\fontsize{9.2}{11}\selectfont — 6) Cod. \ArRun{الشتويه}}}
-\DSource{0936}{PAG. 216}
+\DSource{0936}{PAG. 216}{صفحة ٢١٦}
 \begin{tikzpicture}[remember picture,overlay]\draw[line width=2.19pt] ([shift={(103.02pt,-242.19pt)}]current page.north west) circle[radius=3.87pt];\draw[line width=1.41pt] ([shift={(103.32pt,-410.93pt)}]current page.north west) circle[radius=2.94pt];\draw[line width=1.26pt] ([shift={(102.80pt,-242.32pt)}]current page.north west) -- ([shift={(188.96pt,-389.56pt)}]current page.north west);\draw[line width=1.23pt] ([shift={(105.44pt,-411.12pt)}]current page.north west) -- ([shift={(294.06pt,-362.44pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(108.83pt,-410.25pt)}]current page.north west) -- ([shift={(108.14pt,-407.57pt)}]current page.north west);\draw[line width=1.14pt] ([shift={(114.29pt,-408.83pt)}]current page.north west) -- ([shift={(113.56pt,-406.02pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(120.06pt,-407.34pt)}]current page.north west) -- ([shift={(119.29pt,-404.38pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(125.60pt,-405.91pt)}]current page.north west) -- ([shift={(124.86pt,-403.07pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(130.62pt,-404.62pt)}]current page.north west) -- ([shift={(129.48pt,-400.20pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(136.09pt,-403.20pt)}]current page.north west) -- ([shift={(135.37pt,-400.39pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(141.37pt,-401.84pt)}]current page.north west) -- ([shift={(140.62pt,-398.94pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(147.03pt,-400.38pt)}]current page.north west) -- ([shift={(146.29pt,-397.50pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(152.88pt,-398.88pt)}]current page.north west) -- ([shift={(152.14pt,-396.00pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(158.45pt,-397.44pt)}]current page.north west) -- ([shift={(157.33pt,-393.10pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(164.21pt,-395.95pt)}]current page.north west) -- ([shift={(163.46pt,-393.05pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(169.31pt,-394.63pt)}]current page.north west) -- ([shift={(168.56pt,-391.72pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(175.10pt,-393.14pt)}]current page.north west) -- ([shift={(174.35pt,-390.24pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(180.64pt,-391.70pt)}]current page.north west) -- ([shift={(179.89pt,-388.77pt)}]current page.north west);\draw[line width=1.05pt] ([shift={(185.24pt,-390.52pt)}]current page.north west) -- ([shift={(184.16pt,-386.33pt)}]current page.north west);\draw[line width=0.87pt] ([shift={(191.33pt,-388.95pt)}]current page.north west) -- ([shift={(190.66pt,-386.33pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(196.90pt,-387.51pt)}]current page.north west) -- ([shift={(196.20pt,-384.78pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(202.34pt,-386.10pt)}]current page.north west) -- ([shift={(201.63pt,-383.34pt)}]current page.north west);\draw[line width=1.02pt] ([shift={(208.25pt,-384.58pt)}]current page.north west) -- ([shift={(207.52pt,-381.76pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(213.05pt,-383.34pt)}]current page.north west) -- ([shift={(211.93pt,-379.01pt)}]current page.north west);\draw[line width=0.87pt] ([shift={(218.93pt,-381.82pt)}]current page.north west) -- ([shift={(218.20pt,-379.00pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(224.49pt,-380.39pt)}]current page.north west) -- ([shift={(223.74pt,-377.51pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(230.38pt,-378.87pt)}]current page.north west) -- ([shift={(229.62pt,-375.90pt)}]current page.north west);\draw[line width=0.87pt] ([shift={(235.40pt,-377.57pt)}]current page.north west) -- ([shift={(234.67pt,-374.75pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(241.06pt,-376.12pt)}]current page.north west) -- ([shift={(239.95pt,-371.81pt)}]current page.north west);\draw[line width=0.99pt] ([shift={(246.58pt,-374.69pt)}]current page.north west) -- ([shift={(245.89pt,-372.01pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(251.69pt,-373.37pt)}]current page.north west) -- ([shift={(250.95pt,-370.50pt)}]current page.north west);\draw[line width=1.11pt] ([shift={(257.13pt,-371.96pt)}]current page.north west) -- ([shift={(256.35pt,-368.97pt)}]current page.north west);\draw[line width=1.23pt] ([shift={(262.56pt,-370.56pt)}]current page.north west) -- ([shift={(261.82pt,-367.69pt)}]current page.north west);\draw[line width=1.23pt] ([shift={(268.58pt,-369.00pt)}]current page.north west) -- ([shift={(267.45pt,-364.62pt)}]current page.north west);\draw[line width=0.98pt] ([shift={(132.19pt,-292.56pt)}]current page.north west) -- ([shift={(135.96pt,-290.35pt)}]current page.north west);\draw[line width=1.12pt] ([shift={(133.34pt,-294.51pt)}]current page.north west) -- ([shift={(137.10pt,-292.31pt)}]current page.north west);\draw[line width=1.28pt] ([shift={(135.71pt,-289.94pt)}]current page.north west) -- ([shift={(137.39pt,-292.80pt)}]current page.north west);\draw[line width=1.10pt] ([shift={(163.25pt,-345.63pt)}]current page.north west) -- ([shift={(166.79pt,-343.56pt)}]current page.north west);\draw[line width=1.08pt] ([shift={(164.33pt,-347.47pt)}]current page.north west) -- ([shift={(167.87pt,-345.40pt)}]current page.north west);\draw[line width=1.16pt] ([shift={(166.52pt,-343.09pt)}]current page.north west) -- ([shift={(168.14pt,-345.88pt)}]current page.north west);\draw[line join=round, line width=1.32pt] ([shift={(103.21pt,-231.94pt)}]current page.north west) -- ([shift={(103.21pt,-236.82pt)}]current page.north west) -- ([shift={(103.03pt,-240.22pt)}]current page.north west) -- ([shift={(103.03pt,-248.82pt)}]current page.north west) -- ([shift={(103.15pt,-268.82pt)}]current page.north west) -- ([shift={(103.21pt,-288.82pt)}]current page.north west) -- ([shift={(103.27pt,-308.82pt)}]current page.north west) -- ([shift={(103.39pt,-328.82pt)}]current page.north west) -- ([shift={(103.39pt,-348.82pt)}]current page.north west) -- ([shift={(103.39pt,-368.82pt)}]current page.north west) -- ([shift={(103.33pt,-388.82pt)}]current page.north west) -- ([shift={(103.33pt,-402.82pt)}]current page.north west) -- ([shift={(103.52pt,-409.12pt)}]current page.north west) -- ([shift={(103.26pt,-415.32pt)}]current page.north west) -- ([shift={(103.38pt,-418.82pt)}]current page.north west) -- ([shift={(103.50pt,-422.82pt)}]current page.north west) -- ([shift={(103.50pt,-426.82pt)}]current page.north west) -- ([shift={(103.56pt,-430.82pt)}]current page.north west) -- ([shift={(103.56pt,-436.82pt)}]current page.north west) -- ([shift={(103.62pt,-440.82pt)}]current page.north west) -- ([shift={(103.62pt,-444.30pt)}]current page.north west);\draw[line join=round, line width=1.14pt] ([shift={(86.39pt,-434.28pt)}]current page.north west) -- ([shift={(120.84pt,-434.09pt)}]current page.north west) -- ([shift={(120.91pt,-455.38pt)}]current page.north west) -- ([shift={(86.64pt,-455.60pt)}]current page.north west) -- ([shift={(86.39pt,-434.28pt)}]current page.north west) -- ([shift={(120.84pt,-434.09pt)}]current page.north west);\fill ([shift={(102.86pt,-242.11pt)}]current page.north west) circle[radius=1.75pt];\fill ([shift={(103.58pt,-411.10pt)}]current page.north west) circle[radius=1.43pt];\fill ([shift={(103.41pt,-444.30pt)}]current page.north west) circle[radius=1.59pt];\end{tikzpicture}
 \At{center}{97.75pt,-252.67pt}{\hypertarget{AB01-PDF0936-F01-T01}{}{\fontsize{15.1}{18.1}\ArBody\RL{ز}\kern-2.18pt}}
 \At{center}{96.95pt,-401.38pt}{\hypertarget{AB01-PDF0936-F01-T02}{}{\fontsize{14.5}{17.4}\ArBody\RL{ط}}}
@@ -2060,7 +2061,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{84.45pt,-703.97pt}{\rule{101.1pt}{0.5pt}}
 \At{base west}{111.45pt,-737.42pt}{\hypertarget{AB01-PDF0936-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[395.20pt][s]{1) Cod. \ArRun{مساطير} — 2) Cod. \ArRun{مساطير} — 3) Exspectandum erat \ArRun{الصُّغْرَى من الثلٰث}; Plato: « ex minima}}}
 \At{base west}{84.05pt,-752.22pt}{\hypertarget{AB01-PDF0936-N02}{}{\fontsize{9.2}{11}\selectfont trium regularum ». — 4) Forte legendum \ArRun{ونثقُب} — 5) Cod. \ArRun{الشطبتين} — 6) Cod. \ArRun{نقطب}}}
-\DSource{0935}{PAG. 217}
+\DSource{0935}{PAG. 217}{صفحة ٢١٧}
 \At{base east}{549.05pt,-139.51pt}{\hypertarget{AB01-PDF0935-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{420.50pt}{الباقي من المسطرة على قَدْر تلك الاقسام على حَسَب ما نُريد من القِلّة والكَثْرة الى تَمام وَتَر خمسة}}}
 \At{base east}{549.75pt,-166.51pt}{\hypertarget{AB01-PDF0935-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.20pt}{واربعين جزءًا المُنَصَّف ليكون اكثر ما تبلُغ اقسام خطّ \Ov{ط م} اثنَيْن واربعين جزءًا ونصْفًا بالتقريب وما}}}
 \At{base east}{550.05pt,-193.11pt}{\hypertarget{AB01-PDF0935-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.20pt}{بَقِيَ من المِسْطَرة حَذَقْناه ثمّ نثقُب مسطرتَيْ \Ov{ز ط} و\Ov{ط م} على نقطة \Ov{ط} ثَقْبَيْن مُسْتَدِيرَيْن كما ثقَبْنا}}}
@@ -2092,7 +2093,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{514.65pt,-773.11pt}{{\fontsize{9}{10}\selectfont\bfseries 28}}
 \At{west}{130.85pt,-725.61pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{157.85pt,-752.90pt}{\hypertarget{AB01-PDF0935-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{د} — 2) Deest in cod.}}
-\DSource{0934}{PAG. 218}
+\DSource{0934}{PAG. 218}{صفحة ٢١٨}
 \At{base east}{503.65pt,-136.67pt}{\hypertarget{AB01-PDF0934-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{المسطرة يقَع اصحَّ لأنّه يقَع من دائرة قُطْرها عشر أَذْرُع. وكذلك لو جعَلْنا طول مِسْطَرة \Ov{ز ل} مثله}}}
 \At{base east}{504.05pt,-163.67pt}{\hypertarget{AB01-PDF0934-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{مرَّتَيْن او اقلّ حتَّى نجوز الى عَلامة \Ov{ع} وركَّبْنا الشُّطْبة التي عند قُرْب \Ov{ز} في موضع \Ov{ع} كان}}}
 \At{base east}{503.65pt,-190.27pt}{\hypertarget{AB01-PDF0934-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{ابعد لِما بين الشُّطْبتَيْن واصحّ لذلك وقد يُؤْخَذ بهذه المساطِر الارتفاع في كلّ وقت اذا رُكِّبَتْ}}}
@@ -2120,7 +2121,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{502.55pt,-694.97pt}{\hypertarget{AB01-PDF0934-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{بثلثين وخُذْ ما بإِزاء ثلثين في المبسوطة وأضِفْه بعضه الى بعض تُوافِق الصَّواب بأَيّ الجِهَتَيْن عمِلْتَ وهو}}}
 \At{west}{80.85pt,-723.57pt}{\rule{101.1pt}{0.5pt}}
 \At{base west}{108.85pt,-750.76pt}{\hypertarget{AB01-PDF0934-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{بما}}}
-\DSource{0933}{PAG. 219}
+\DSource{0933}{PAG. 219}{صفحة ٢١٩}
 \At{base east}{542.15pt,-133.05pt}{\hypertarget{AB01-PDF0933-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{420.80pt}{عَلامة السنة التي انت فيها فأَلْقِ العَدَد من يَوْم الاحد فحيْث وافق\Note{1} حِسابك فبذلك اليوم تدخُل}}}
 \At{base east}{542.15pt,-159.65pt}{\hypertarget{AB01-PDF0933-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{420.80pt}{السنة وهو اوّل يوم من المُحَرَّم لتلك السنة. وان اردتَّ غيره من الشُّهور فخُذْ علامة الشهْر الذي}}}
 \At{base east}{543.65pt,-186.34pt}{\hypertarget{AB01-PDF0933-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.00pt}{تُريد من جَدْوَل الشهور وزِدْه على علامة السنة فان كان ما اجتمع اكثر من سبعة فأَلْقِ منه سبْعة}}}
@@ -2148,7 +2149,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{125.85pt,-711.20pt}{\rule{99.3pt}{0.5pt}}
 \At{base west}{152.45pt,-733.14pt}{\hypertarget{AB01-PDF0933-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Locus tineis erosus; supersunt \ArRun{فح‍.\kern0.45em{}.\kern0.45em{}.افق} — 2) Legendum videtur \ArRun{فإِنّه} — 3) Cod. \ArRun{ح} —}}}
 \At{base west}{124.75pt,-747.54pt}{\hypertarget{AB01-PDF0933-N02}{}{\fontsize{9.2}{11}\selectfont 4) Cod. \ArRun{يط} — 5) Cod. \ArRun{كز} — 6) Ex coniectura; cod. \ArRun{ماصلا} ut p. \ArRun{٢٢١}, l. 9.}}
-\DSource{0932}{PAG. 220}
+\DSource{0932}{PAG. 220}{صفحة ٢٢٠}
 \At{base}{296.85pt,-158.25pt}{\hypertarget{AB01-PDF0932-L01}{}{\fontsize{15.5}{18.6}\ArBody\RL{باب معرفة تأْريخ العَرَب والرُّوم وبعض ذلك ببعض من هذه الجداول.}}}
 \At{base east}{485.65pt,-210.05pt}{\hypertarget{AB01-PDF0932-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{399.20pt}{قال اذا اردتَّ أن تعرِف تأْريخ الرُّوم من تأريخ الهِجْرة فاطلُب في سنين الهِجْرة المرسومة في}}}
 \At{base east}{508.85pt,-236.75pt}{\hypertarget{AB01-PDF0932-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{السطور\Note{1} الأوّلة مثل عَدَد السنين التي معك فحيْث ما اصَبْتَ مثله فخُذْ ما تحته من عدد السنين}}}
@@ -2176,7 +2177,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{509.75pt,-688.85pt}{\hypertarget{AB01-PDF0932-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{يقَع ذلك العدد منه هو اليوم الذي انت فيه من الشهر الروميّ من السنة التي وجدتَّ في الجَدْوَل}}}
 \At{west}{86.55pt,-718.25pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{115.05pt,-745.75pt}{\hypertarget{AB01-PDF0932-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الشهور} — 2) Deest in cod.}}
-\DSource{0931}{PAG. 221}
+\DSource{0931}{PAG. 221}{صفحة ٢٢١}
 \At{base east}{545.45pt,-131.37pt}{\hypertarget{AB01-PDF0931-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{420.90pt}{من سني ذي القرنَيْن الى ان تنتهي الى أَيْلول فإِن دخَل من ايْلول يوم واحد فزِدْ على سني ذي}}}
 \At{base east}{545.75pt,-159.06pt}{\hypertarget{AB01-PDF0931-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{القرنيْن سنة أُخْرَى فإِن كانت السنة كبيسة وبلَغ العدد الى سُباط فخُذْ له تسعة وعشرين يومًا في تلك}}}
 \At{base east}{546.15pt,-184.97pt}{\hypertarget{AB01-PDF0931-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.60pt}{السنة. ومعرِفة السنة الكبيسة من التَّوْقيع المرسوم *في الجَدْوَل الموضوع لعَلامات شهور الرُّوم. وكذلك}}}
@@ -2206,7 +2207,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{128.65pt,-713.12pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{157.15pt,-732.87pt}{\hypertarget{AB01-PDF0931-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.80pt][s]{1) Cod. \ArRun{ماصلا}; cf. p. \ArRun{٢١٩},16. — 2) Cod. \ArRun{اول} — 3) Addendum forte \ArRun{من} — 4) Cod. \ArRun{قيب مد} —}}}
 \At{base west}{129.05pt,-748.37pt}{\hypertarget{AB01-PDF0931-N02}{}{\fontsize{9.2}{11}\selectfont 5) Cod. \ArRun{رمز يد}}}
-\DSource{0930}{PAG. 222}
+\DSource{0930}{PAG. 222}{صفحة ٢٢٢}
 \At{base east}{502.55pt,-135.45pt}{\hypertarget{AB01-PDF0930-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{﴿ والمُشْتَرِي ﴾ يَسِير على استقامة من اعْلَى فلك تدويره سَبْعة وثلثين ومائة يوم ونصفًا ثمّ يُقيم ثلثة}}}
 \At{base east}{502.95pt,-162.05pt}{\hypertarget{AB01-PDF0930-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{ايّام ورُبْعًا وخُمْسًا ثمّ يرجِع في مَسيره مائة يوم وسبعة\Note{1} عشر يومًا ثمّ يُقيم ثانيةً كالمَقام الاوّل ثمّ يستقيم}}}
 \At{base east}{506.55pt,-189.05pt}{\hypertarget{AB01-PDF0930-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.60pt}{كاستقامته الأُولَى فجميع ايّامه التي يقطَع فيها فلك تدويره ثلثمائة وتسعة وتسعون\Note{2} يومًا إِلّا ساعتانِ}}}
@@ -2236,7 +2237,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{111.75pt,-719.75pt}{\hypertarget{AB01-PDF0930-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.00pt][s]{1) Cod. \ArRun{وستة} — 2) Cod. \ArRun{وستين} — 3) Cod. \ArRun{رله} — 4) Cod. \ArRun{اربعه} — 5) Deest in cod.; sed super}}}
 \At{base west}{84.95pt,-736.25pt}{\hypertarget{AB01-PDF0930-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[422.80pt][s]{\ArRun{سبع مايه} recte scribitur \ArRun{ذف}. — 6) Cod. \ArRun{قصز لب} (\ArRun{ص} apud Maghrebinos = \ArRun{س} 60). — 7) Cod. \ArRun{رب كو} —}}}
 \At{base west}{84.45pt,-751.35pt}{\hypertarget{AB01-PDF0930-N03}{}{\fontsize{9.2}{11}\selectfont 8) Cod. \ArRun{ثلثة} — 9) Cod. \ArRun{اربعمايه} — 10) Cod. \ArRun{ريه}}}
-\DSource{0929}{PAG. 223}
+\DSource{0929}{PAG. 223}{صفحة ٢٢٣}
 \At{base}{337.50pt,-161.93pt}{\hypertarget{AB01-PDF0929-L01}{}{\fontsize{15.5}{18.6}\ArBody\RL{باب معرِفة اوقات تحاويل السِّنِين وطَوَالِعها وزيادات اوساط الكواكب فيها على اوساطها في الأصْل}}}
 \At{base}{338.40pt,-188.63pt}{\hypertarget{AB01-PDF0929-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{وذلك بالجداول الموضوعة لذلك في آخر الكتاب.}}}
 \At{base east}{527.45pt,-241.13pt}{\hypertarget{AB01-PDF0929-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{399.60pt}{قال كلَّما اردتَّ أن تعرِف اوقات تحاويل السنين وطوالعها وزياداتها في الاوساط على اوساط}}}
@@ -2264,7 +2265,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{550.85pt,-692.23pt}{\hypertarget{AB01-PDF0929-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{المعْتَدِلة وتزيده على ساعات التقويم فما بلَغَتْ فهو ساعات وَقْت التحويل فاقسِمْها على خمسة عشر وزِدْ}}}
 \At{base east}{551.15pt,-718.83pt}{\hypertarget{AB01-PDF0929-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{عليها مَطالع جُزْء الشمس في الفلك المستقيم واعرِفْ به الطالع ووَسَط السماء كالعادة. ثمّ ادخُل بعَدَد}}}
 \At{base east}{550.85pt,-745.12pt}{\hypertarget{AB01-PDF0929-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{السنين التامَّة في جداول حَرَكة القمر والكواكب في سني التحويل وخُذْ ما بإِزاء ذلك فما حصَل}}}
-\DSource{0928}{PAG. 224}
+\DSource{0928}{PAG. 224}{صفحة ٢٢٤}
 \At{base east}{505.05pt,-138.78pt}{\hypertarget{AB01-PDF0928-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{من زيادة اوساط الكواكب والعَقْد امّا في القمر وحاصَّته والعَقْد فإِنّك تزيد ما حصَل لكلّ واحد منها}}}
 \At{base east}{505.05pt,-165.09pt}{\hypertarget{AB01-PDF0928-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{على وَسَطه في الاصْل وامّا الثلثة *العَلَوِيَّة فزدْه على اوساطها في الاصْل وانقُصه من حاصّة\Note{1} كلّ واحد}}}
 \At{base west}{512.05pt,-165.09pt}{{\fontsize{8}{9}\selectfont f. 152,r.}}
@@ -2293,7 +2294,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{506.55pt,-697.18pt}{\hypertarget{AB01-PDF0928-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{من الفضلة الأُولَى وان كان الفضل للفضلة الثانية فزِدِ الحاصل عليها فما كان من الفَضْلة الاولى بَعْدَ الزيادة}}}
 \At{west}{84.45pt,-725.38pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{111.45pt,-752.98pt}{\hypertarget{AB01-PDF0928-N01}{}{\fontsize{9.2}{11}\selectfont 1) God. \ArRun{حصة} — 2) Cod. \ArRun{وستين سنه} — 3) Cod. \ArRun{وستين} — 4) Cod. semper \ArRun{جواراسب}}}
-\DSource{0927}{PAG. 225}
+\DSource{0927}{PAG. 225}{صفحة ٢٢٥}
 \At{base east}{544.65pt,-139.19pt}{\hypertarget{AB01-PDF0927-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{عليها او النقصان منها فهو عَدَد دَرَجات التَّسْيِير إِن شاء اللّٰه فإِن كان الوَتَد الذي قَبْلَه الرابع فخذْ ما}}}
 \At{base east}{544.35pt,-165.78pt}{\hypertarget{AB01-PDF0927-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.20pt}{بين الدَّرَجة التي تَسِير منها وبين درجة الرابع وسَمِّ ذلك من نصف قوْس الليْل وخُذْ ذلك الٱسْم}}}
 \At{base east}{545.75pt,-192.78pt}{\hypertarget{AB01-PDF0927-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{من فَضْلَة الفَضْلَتَيْن فما كان فهو الحاصِل ثمّ انظُر فإِن كان الفضل للفضلة الأُولَى فانقُص الحاصل من}}}
@@ -2322,7 +2323,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{509.25pt,-775.59pt}{{\fontsize{9}{10}\selectfont\bfseries 29}}
 \At{west}{124.35pt,-728.28pt}{\rule{100.1pt}{0.5pt}}
 \At{base west}{152.05pt,-757.38pt}{\hypertarget{AB01-PDF0927-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{ولتسهل}}}
-\DSource{0926}{PAG. 226}
+\DSource{0926}{PAG. 226}{صفحة ٢٢٦}
 \At{base east}{503.25pt,-136.39pt}{\hypertarget{AB01-PDF0926-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{421.90pt}{فما بلَغَتِ القوْس فهو حِصّة العَشَرَات المجموعة من اختلاف النهار فسلَكْنا فيه ذلك حتّى نُجَدْوِله}}}
 \At{base east}{503.65pt,-162.99pt}{\hypertarget{AB01-PDF0926-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{لجميع البروج بتفاضُل عشْرة اجزاء ففيها كِفاية فيما يُحتاج اليه من عِلْم المطالع المُفْرَدة للبَلَد ولِما وافَقَ}}}
 \At{base east}{503.65pt,-189.99pt}{\hypertarget{AB01-PDF0926-L03}{}{\fontsize{13.8}{27}\ArBody\RLN{272.50pt}{عرضه. وهذا العَمَل بالجُدَيْوِل المرسوم تحت تربيعة مَرَاتِب المَيْل.}}}

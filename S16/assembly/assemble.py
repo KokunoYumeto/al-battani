@@ -29,7 +29,8 @@ LATIN = {
     "credit": ('The transcriptions, markup and checks were made by AI: by Claude Opus 5.5 (Anthropic) at effort '
                'max, except the front matter of Part~I and pp.~1\\textendash 53 of the translation, which ChatGPT'
                ' (OpenAI) transcribed at reasoning effort ultra; Claude checked pp.~1\\textendash 53 against the '
-               'scan, pp.~41\\textendash 53 line by line. No person has reviewed them.'),
+               'scan, pp.~41\\textendash 53 line by line. In December 2026 Claude Opus 5.6 at effort max compared the '
+               'whole with two machine readings of the scan.'),
     "title": "Nallino’s Latin edition",
     "subtitle": "Part I, Pars prima: front matter, translation of the 57 chapters with notes, commentary; "
                 "Part II, Pars secunda: front matter, the tables in Nallino’s Latin version, notes, glossary, "
@@ -93,7 +94,8 @@ LATIN = {
 ARABIC = {
     "file": "AB01_Arabic_edition.pdf",
     "credit": ('The transcriptions, markup and checks were made by AI, by Claude Opus 5.5 (Anthropic) at effort '
-               'max; no person has reviewed them.'),
+               'max; Claude Opus 5.6 at effort max read the names in the tables of dates, places and stars a '
+               'second time in December 2026.'),
     "title": "The Arabic edition",
     "subtitle": "Part III, Pars tertia: the Arabic text of the 57 chapters and the tables of the Escorial codex, "
                 "after Nallino",

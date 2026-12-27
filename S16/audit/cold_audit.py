@@ -137,7 +137,9 @@ def blank_body(pdf, anchor):
     pg = next((p for _, t, p in d.get_toc(simple=True) if t.startswith(anchor)), None)
     if pg is None:
         return False
-    lines = [ln.strip() for ln in d[pg - 1].get_text().splitlines() if ln.strip()]
+    page = d[pg - 1]            # the running head, in Latin or Arabic, stands within 50 pt of the upper edge
+    lines = [ln.strip() for ln in page.get_text(clip=fitz.Rect(0, 50, page.rect.width, page.rect.height)).splitlines()
+             if ln.strip()]
     rest = [ln for ln in lines if not (ln.isupper() or ln.startswith("PAG.") or ln == anchor or ln.isdigit())]
     return not rest
 

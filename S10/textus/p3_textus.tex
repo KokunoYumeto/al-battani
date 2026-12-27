@@ -14,7 +14,7 @@
 \hypersetup{pdftitle={Al-Battani, Kitab az-Zij as-Sabi'. Textus Arabicus (Nallino, Pars III). S10},pdfauthor={Al-Battani; Carlo Alfonso Nallino (ed.)}}
 \makeatletter
 \def\ps@sourceedition{%
-\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{8}{10}\selectfont AL-BATTĀNĪ — TEXTUS ARABICUS (NALLINO, PARS III)\hfil\leftmark}\vskip3pt\hrule height.25pt}}%
+\def\@oddhead{\vbox{\hbox to\textwidth{\fontsize{10}{12}\selectfont\leftmark\hfil{\ArBody\RL{البتّانيّ — كتاب الزيج الصابئ (طبعة نلّينو، القسم الثالث)}}}\vskip3pt\hrule height.25pt}}%
 \let\@evenhead\@oddhead
 \def\@oddfoot{\hbox to\textwidth{\fontsize{7}{9}\selectfont\rightmark\hfil\thepage}}%
 \let\@evenfoot\@oddfoot}
@@ -22,7 +22,8 @@
 \pagestyle{sourceedition}
 \setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
 \tracinglostchars=2
-\newcommand{\DSource}[2]{\clearpage\markboth{#2}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
+% #1 the page of the master scan, #2 the page of the print for the bookmark, #3 the same for the head of the page
+\newcommand{\DSource}[3]{\clearpage\markboth{{\ArBody\RL{#3}}}{AB01-PDF#1}\pdfbookmark[0]{AB01-PDF#1 — #2}{bk-#1}\null}
 % place #3 with its anchor #1 at (#2) from the top left corner of the page
 \newcommand{\At}[3]{\begin{tikzpicture}[remember picture,overlay]\node[anchor=#1,inner sep=0pt,outer sep=0pt] at ([shift={(#2)}]current page.north west) {#3};\end{tikzpicture}}
 \newsavebox{\LBox}
@@ -50,11 +51,11 @@ collocantur ubi in pagina impressa stant (lineae quae totam latitudinem implent 
 extenduntur). Textus Arabicus cum signis vocalium, ut impressa sunt, ex imaginibus paginarum transcriptus est;
 productiones litterarum (kashida) non transcribuntur. Numeri foliorum codicis et numeri linearum Nallini in
 marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita est.\par
-\DSource{0868}{SINE NUMERO}
+\DSource{0868}{SINE NUMERO}{بلا رقم}
 \At{base}{282.35pt,-374.09pt}{\hypertarget{AB01-PDF0868-L01}{}{\fontsize{20}{24}\selectfont\LFit{199.80pt}{11.50pt}{AL-BATTĀNI \textsc{sive} ALBATENII}}}
 \At{base}{283.40pt,-428.49pt}{\hypertarget{AB01-PDF0868-L02}{}{\fontsize{20}{24}\selectfont\LFit{268.90pt}{19.80pt}{OPUS ASTRONOMICUM}}}
 \At{center}{287.75pt,-459.29pt}{\rule{76.7pt}{0.5pt}}
-\DSource{0870}{SINE NUMERO}
+\DSource{0870}{SINE NUMERO}{بلا رقم}
 \At{base}{300.20pt,-117.95pt}{\hypertarget{AB01-PDF0870-L01}{}{\fontsize{20}{24}\selectfont\LFit{141.10pt}{12.80pt}{PUBBLICAZIONI}}}
 \At{base}{299.65pt,-149.25pt}{\hypertarget{AB01-PDF0870-L02}{}{\fontsize{20}{24}\selectfont\LFit{338.80pt}{11.50pt}{DEL REALE OSSERVATORIO DI BRERA IN MILANO.}}}
 \At{base}{300.85pt,-176.94pt}{\hypertarget{AB01-PDF0870-L03}{}{\fontsize{20}{24}\selectfont\LFit{108.00pt}{9.70pt}{\textbf{N. XL. Parte III.}}}}
@@ -74,10 +75,10 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base}{302.00pt,-711.54pt}{\hypertarget{AB01-PDF0870-L15}{}{\fontsize{20}{24}\selectfont\LFit{154.10pt}{6.10pt}{\textsc{in xysto christophoriano, nn.} 58-63.}}}
 \At{center}{300.35pt,-721.04pt}{\rule{8.3pt}{0.5pt}}
 \At{base}{300.55pt,-736.54pt}{\hypertarget{AB01-PDF0870-L16}{}{\fontsize{20}{24}\selectfont\LFit{23.00pt}{7.70pt}{1899.}}}
-\DSource{0871}{SINE NUMERO}
+\DSource{0871}{SINE NUMERO}{بلا رقم}
 \At{center}{324.25pt,-719.44pt}{\rule{423.4pt}{0.5pt}}
 \At{base}{323.40pt,-739.35pt}{\hypertarget{AB01-PDF0871-L01}{}{\fontsize{20}{24}\selectfont\LFit{225.70pt}{8.20pt}{R\textsc{omae} MDCCCXCIX. — Excudebat C. D\textsc{e} L\textsc{uigi.}}}}
-\DSource{0872}{SINE NUMERO}
+\DSource{0872}{SINE NUMERO}{بلا رقم}
 \At{base}{289.35pt,-349.99pt}{\hypertarget{AB01-PDF0872-L01}{}{\fontsize{20}{24}\selectfont\LFit{56.20pt}{6.50pt}{CORRIGENDA.}}}
 \At{base west}{104.65pt,-374.79pt}{\hypertarget{AB01-PDF0872-L02}{}{\fontsize{9.2}{11.0}\selectfont \makebox[395.70pt][s]{Pag. \ArRun{١}, lin. 18, lege \ArRun{وتجزية} — \ArRun{٤},9, \ArRun{الاثنَيْ} — \ArRun{٥},18, \ArRun{اللتَيْنِ} — \ArRun{٨},7, \ArRun{بأنّه} — \ArRun{٨},11 et 14, \ArRun{الاثنَيْ} —}}}
 \At{base west}{77.35pt,-392.09pt}{\hypertarget{AB01-PDF0872-L03}{}{\fontsize{9.2}{11.0}\selectfont \makebox[423.00pt][s]{\ArRun{٨},15, \ArRun{اثنتَيْ عشرة} — \ArRun{٩},adn., \ArRun{انحطاط} et \ArRun{انتهت} — \ArRun{١٤},4, \ArRun{لتمام} — \ArRun{١٤},18 \ArRun{وتر} — \ArRun{١٥},4 \ArRun{اللّتَيْنِ} — \ArRun{١٥},19, \ArRun{حاجتنا} —}}}
@@ -85,7 +86,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{77.65pt,-426.29pt}{\hypertarget{AB01-PDF0872-L05}{}{\fontsize{9.2}{11.0}\selectfont \makebox[422.70pt][s]{\ArRun{٥٧},15 et \ArRun{٥٨},4, \ArRun{يلْتَقِيانِ} — \ArRun{٨٨},6, \ArRun{تَغْيِيرًا} — \ArRun{٩٣},5, \ArRun{المُضِيء} — \ArRun{١٢٣}, adn. 1, adde: « cfr. \ArRun{١٦٨},18 ». —}}}
 \At{base west}{78.75pt,-443.19pt}{\hypertarget{AB01-PDF0872-L06}{}{\fontsize{9.2}{11.0}\selectfont \makebox[421.20pt][s]{\ArRun{١٢٨},1, \ArRun{جزءًا} — \ArRun{١٣٧},10, \ArRun{الدائرة} — \ArRun{١٤٩},17, \ArRun{وخُمْس} — \ArRun{١٥٤},10, \ArRun{القطرَيْن} — \ArRun{١٧٦},12, \ArRun{غُروبها} — \ArRun{١٩٨},15,}}}
 \At{base west}{77.35pt,-460.19pt}{\hypertarget{AB01-PDF0872-L07}{}{\fontsize{9.2}{11.0}\selectfont \ArRun{الباقِيَيْن} — \ArRun{١٩٨},8 et 16, \ArRun{اللذَيْن} — \ArRun{١٩٨},22, \ArRun{اللتَيْن} — \ArRun{٢١٧},18, \ArRun{اللذَيْن} — \ArRun{٢٦٠},7 a f., \ArRun{يتلو}.}}
-\DSource{1153}{SINE NUMERO}
+\DSource{1153}{SINE NUMERO}{بلا رقم}
 \At{base}{326.68pt,-145.19pt}{\hypertarget{AB01-PDF1153-L01}{}{\fontsize{46.0}{55.2}\ArBody\RL{كتاب الزيج الصابئ}}}
 \At{base}{324.13pt,-215.19pt}{\hypertarget{AB01-PDF1153-L02}{}{\fontsize{13.0}{15.6}\ArBody\RL{تاليف}}}
 \At{base}{325.58pt,-258.88pt}{\hypertarget{AB01-PDF1153-L03}{}{\fontsize{27.0}{32.4}\ArBody\RL{ابي عبد اللّٰه محمّد بن سنان بن جابر الحرّانيّ}}}
@@ -97,7 +98,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{center}{325.58pt,-604.48pt}{{\OrnFont\fontsize{20}{20}\selectfont ❦}}
 \At{base}{323.63pt,-708.88pt}{\hypertarget{AB01-PDF1153-L09}{}{\fontsize{22.0}{26.4}\ArBody\RL{طُبع بمدينة رومية العظمى}}}
 \At{base}{322.93pt,-741.29pt}{\hypertarget{AB01-PDF1153-L10}{}{\fontsize{11.5}{13.8}\ArBody\RL{سنة ١٨٩٩ المسيحيّة}}}
-\DSource{1151}{PAG. 1}
+\DSource{1151}{PAG. 1}{صفحة ١}
 \At{base}{338.23pt,-147.44pt}{\hypertarget{AB01-PDF1151-L01}{}{\fontsize{26.0}{31.2}\ArBody\RL{بسم اللّٰه الرحمن الرحيم}}}
 \At{base east}{115.03pt,-147.44pt}{{\fontsize{8}{9}\selectfont fol. 1,v.}}
 \At{base}{334.83pt,-214.75pt}{\hypertarget{AB01-PDF1151-L02}{}{\fontsize{26.0}{31.2}\ArBody\RL{صلّى اللّٰه على النبيّ محمّد رسوله الكريم وعلى آله وصحبه وسلّم}}}
@@ -123,7 +124,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{503.83pt,-787.55pt}{{\fontsize{9}{10}\selectfont\bfseries 1}}
 \At{west}{117.53pt,-735.14pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{143.43pt,-763.55pt}{\hypertarget{AB01-PDF1151-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{سبع} — 2) Excidisse videtur \ArRun{في البلدان التي}}}
-\DSource{1150}{PAG. 2}
+\DSource{1150}{PAG. 2}{صفحة ٢}
 \At{base east}{500.03pt,-143.27pt}{\hypertarget{AB01-PDF1150-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.40pt}{في معرفة خواصّ كلّ خطّ من الخطوط الموازية لمعدّل النهار المائل عنه الى الشمال وذكر مواضع}}}
 \At{base east}{524.73pt,-143.27pt}{{\fontsize{13.8}{27}\ArBody\Ov{و}}}
 \At{base east}{500.43pt,-170.27pt}{\hypertarget{AB01-PDF1150-L02}{}{\fontsize{13.8}{27}\ArBody\RLN{268.20pt}{الارض العامرة المعلومة الطول والعرض في كتاب صورة الارض}}}
@@ -165,7 +166,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{500.43pt,-736.87pt}{\hypertarget{AB01-PDF1150-L23}{}{\fontsize{13.8}{27}\ArBody\RLN{142.60pt}{القائم}}}
 \At{base east}{500.73pt,-763.87pt}{\hypertarget{AB01-PDF1150-L24}{}{\fontsize{13.8}{27}\ArBody\RLN{229.30pt}{في معرفة الارتفاع من قبل ما يمضي من ساعات النهار}}}
 \At{base east}{524.33pt,-763.87pt}{{\fontsize{13.8}{27}\ArBody\Ov{يز}}}
-\DSource{1149}{PAG. 3}
+\DSource{1149}{PAG. 3}{صفحة ٣}
 \At{base east}{523.13pt,-143.44pt}{\hypertarget{AB01-PDF1149-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{402.50pt}{في معرفة ابعاد الكواكب الثابتة او المتحيّرة عن فلك معدّل النهار اذا كانت مائلةً عن نطاق البروج}}}
 \At{base east}{544.83pt,-143.44pt}{{\fontsize{13.8}{27}\ArBody\Ov{يج}}}
 \At{base east}{524.13pt,-170.44pt}{\hypertarget{AB01-PDF1149-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{403.20pt}{في العرض واجزاء فلك البروج التي تتوسّط السماء معها من قبل مواضعها من *فلك البروج في}}}
@@ -208,7 +209,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{548.43pt,-708.35pt}{{\fontsize{13.8}{27}\ArBody\Ov{ل}}}
 \At{west}{122.23pt,-737.45pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{148.53pt,-764.85pt}{\hypertarget{AB01-PDF1149-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in codice. — 2) Cod. \ArRun{زمان}}}
-\DSource{1148}{PAG. 4}
+\DSource{1148}{PAG. 4}{صفحة ٤}
 \At{base east}{489.93pt,-137.51pt}{\hypertarget{AB01-PDF1148-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.40pt}{الشمسيّة وما يتركّب مع ذلك من الاختلاف الثاني من قبل ابعاده عن الشمس *وعلل الكسوفين}}}
 \At{base west}{521.83pt,-137.51pt}{{\fontsize{8}{9}\selectfont f. 3,r.}}
 \At{base east}{491.43pt,-165.51pt}{\hypertarget{AB01-PDF1148-L02}{}{\fontsize{13.8}{27}\ArBody\RLN{296.70pt}{وبعد النيّريْن عن الارض وزيادة ضوء القمر ونقصانه ببعده عن الشمس}}}
@@ -252,7 +253,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{495.73pt,-704.11pt}{\hypertarget{AB01-PDF1148-L22}{}{\fontsize{13.8}{27}\ArBody\RLN{366.50pt}{والناحية التي منها يكون الانجلاء من دائرة القمر وصورة ذلك وعمله بالحساب والجدول}}}
 \At{west}{93.43pt,-734.71pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{120.43pt,-762.81pt}{\hypertarget{AB01-PDF1148-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الاهلة}}}
-\DSource{1147}{PAG. 5}
+\DSource{1147}{PAG. 5}{صفحة ٥}
 \At{base east}{515.13pt,-143.83pt}{\hypertarget{AB01-PDF1147-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.70pt}{في معرفة كسوف الشمس واقداره المختلفة في كلّ بلد واوقاته فيه ومعرفة الناحية التي منها يبتدئ}}}
 \At{base east}{536.23pt,-143.83pt}{{\fontsize{13.8}{27}\ArBody\Ov{مد}}}
 \At{base east}{515.93pt,-170.83pt}{\hypertarget{AB01-PDF1147-L02}{}{\fontsize{13.8}{27}\ArBody\RLN{307.50pt}{وينجلى الكسوف من دائرة الشمس وصورة ذلك وعمله بالحساب والجدول}}}
@@ -295,7 +296,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{116.13pt,-724.12pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{142.33pt,-751.53pt}{\hypertarget{AB01-PDF1147-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[401.40pt][s]{1 Pro \ArRun{سائر الكواكب}, in capite ipso et apud Platonem legitur \ArRun{الكواكب الثابتة} — 2 Cod. \ArRun{الكائن} —}}}
 \At{base west}{116.13pt,-767.03pt}{\hypertarget{AB01-PDF1147-N02}{}{\fontsize{9.2}{11}\selectfont 3) Cod. \ArRun{التي}}}
-\DSource{1146}{PAG. 6}
+\DSource{1146}{PAG. 6}{صفحة ٦}
 \At{base}{302.73pt,-160.02pt}{\hypertarget{AB01-PDF1146-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الاوّل}}}
 \At{base}{301.78pt,-203.62pt}{\hypertarget{AB01-PDF1146-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في صدر الكتاب}}}
 \At{base east}{491.73pt,-250.02pt}{\hypertarget{AB01-PDF1146-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{402.80pt}{قال إِنّ اوّلَ ما ٱبْتُدِئَ به كلُّ امر وٱسْتُفْتِحَ به كلُّ قول حمد اللّٰه جلّ ذكره والثناء عليه بآلائه}}}
@@ -324,7 +325,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{115.73pt,-734.62pt}{\hypertarget{AB01-PDF1146-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Qor. LXV, 12. — 2) Qor. LXXII, 28. — 3) Qor. XXXIV, 3. — 4) Qor. IX, 33 et XLI, 9. — 5) Cfr.}}}
 \At{base west}{89.43pt,-749.72pt}{\hypertarget{AB01-PDF1146-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[424.50pt][s]{Qor. VII, 70 et VIII, 7. — 6) Cod. \ArRun{قابل}. — 7) Qor. III, 187. — 8) Qor. XXV, 62. — 9) Qor. XXV, 63. —}}}
 \At{base west}{89.43pt,-765.22pt}{\hypertarget{AB01-PDF1146-N03}{}{\fontsize{9.2}{11}\selectfont 10) Qor. X, 5. — 11) Qor. LV, 4.}}
-\DSource{1145}{PAG. 7}
+\DSource{1145}{PAG. 7}{صفحة ٧}
 \At{base east}{548.33pt,-143.84pt}{\hypertarget{AB01-PDF1145-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.60pt}{كثير في كتاب اللّٰه عزّ وجلّ يطول وصْفه ويتّسع القول بذكره واستشهاده. ﴿ وإِنّي\Note{1} لمّا اطَالتُ}}}
 \At{base east}{549.03pt,-170.44pt}{\hypertarget{AB01-PDF1145-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{النظر ﴾ في هذا العلم وادمنتُ الفكر فيه ووقفتُ على اختلاف الكتب الموضوعة لحركات النجوم وما}}}
 \At{base east}{550.13pt,-197.15pt}{\hypertarget{AB01-PDF1145-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.60pt}{تَهَيَّأَ\Note{2} على بعض واضعيها من الخَلَل فيما أَصَّلوه فيها من الاعمال وما ابتنوها\Note{3} عليه وما اجتمع ايضًا في}}}
@@ -349,7 +350,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{129.43pt,-731.00pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{155.33pt,-748.64pt}{\hypertarget{AB01-PDF1145-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[399.60pt][s]{1) Cod. \ArRun{وان} — 2) Cod. \ArRun{تهي} — 3) Cod. \ArRun{ابتدوها} — 4) Cod. semper \ArRun{برخس}: sed ceteri Arabes ut recepi.}}}
 \At{base west}{129.43pt,-763.75pt}{\hypertarget{AB01-PDF1145-N02}{}{\fontsize{9.2}{11}\selectfont Plato: «Abrachis». — 5) Deest in cod.}}
-\DSource{1144}{PAG. 8}
+\DSource{1144}{PAG. 8}{صفحة ٨}
 \At{base}{295.88pt,-164.63pt}{\hypertarget{AB01-PDF1144-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الثاني}}}
 \At{base}{295.18pt,-208.23pt}{\hypertarget{AB01-PDF1144-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في تقسيم دائرة الفلك والضرب والجذور والقسمة}}}
 \At{base east}{485.33pt,-255.83pt}{\hypertarget{AB01-PDF1144-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{402.20pt}{قال إِنَّ الاوائل جزأوا دائرة الفلك بثلاثمائة وستّين جزءًا واحتجّوا في ذلك بغير حجّة منها قرْب}}}
@@ -377,7 +378,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{506.93pt,-713.73pt}{\hypertarget{AB01-PDF1144-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.60pt}{الى العواشر وما بعدها ممّا يتلوه من الاجناس البائنة. ﴿ وامّا معنى الضرب ﴾ فهو أن تُضاعف احدَ عدديْن}}}
 \At{west}{83.73pt,-742.33pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{108.53pt,-770.23pt}{\hypertarget{AB01-PDF1144-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{نقطته}}}
-\DSource{1143}{PAG. 9}
+\DSource{1143}{PAG. 9}{صفحة ٩}
 \At{base east}{546.53pt,-143.08pt}{\hypertarget{AB01-PDF1143-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{بقدر آحاد الآخر اعني ضرب الآحاد في الآحاد. وامّا ضرب الكسور في الآحاد فهو أن تُضاعف الكسورَ}}}
 \At{base east}{546.83pt,-170.08pt}{\hypertarget{AB01-PDF1143-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{بقدر الآحاد او أن تجزّئ الآحادَ بقدر الكسور من الواحد. وامّا ضرب الكسور في الكسور فهو ان}}}
 \At{base east}{548.63pt,-196.78pt}{\hypertarget{AB01-PDF1143-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{تجزّئ احدَ الكسريْن ايّهما شئتَ بقدر الكسر الآخر من الواحد. وذلك أنّ الدرج اذا ضُربت في الدرج}}}
@@ -410,7 +411,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{512.83pt,-783.59pt}{{\fontsize{9}{10}\selectfont\bfseries 2}}
 \At{west}{141.63pt,-750.43pt}{\rule{81.7pt}{0.5pt}}
 \At{base west}{151.33pt,-763.78pt}{\hypertarget{AB01-PDF1143-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{انحظاط} — 2) Cod. \ArRun{يجزي} — 3) Cod. \ArRun{انتهب} — 4) Cod. \ArRun{بقي} — 5) Cod. \ArRun{ضيف}}}
-\DSource{1142}{PAG. 10}
+\DSource{1142}{PAG. 10}{صفحة ١٠}
 \At{base}{505.63pt,-137.45pt}{{\fontsize{11.5}{20}\ArBody\RL{\Ov{\rule{0pt}{10.2pt}ا}}}}
 \At{base}{93.13pt,-136.75pt}{{\fontsize{11.5}{20}\ArBody\RL{\Ov{\rule{0pt}{10.2pt}ب}}}}
 \begin{tikzpicture}[remember picture,overlay]\draw[line width=1.00pt] ([shift={(91.13pt,-150.35pt)}]current page.north west) -- ([shift={(507.13pt,-150.35pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(91.13pt,-569.64pt)}]current page.north west) -- ([shift={(507.13pt,-569.64pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(91.13pt,-150.35pt)}]current page.north west) -- ([shift={(91.13pt,-569.64pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(507.13pt,-150.35pt)}]current page.north west) -- ([shift={(507.13pt,-569.64pt)}]current page.north west);\end{tikzpicture}
@@ -545,7 +546,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{510.43pt,-733.94pt}{\hypertarget{AB01-PDF1142-L05}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{شاء اللّٰه *﴿ وامّا معنى الجذر ﴾ فهو انّ جِذْرَ كلّ عدد مُطْلَق من ايّ الاعداد كان هو ما اذا ضُربَ}}}
 \At{base west}{518.23pt,-733.94pt}{{\fontsize{8}{9}\selectfont f. 7,r.}}
 \At{base east}{510.83pt,-760.94pt}{\hypertarget{AB01-PDF1142-L06}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{في مثله كان المجتمع منه هو ذلك العدد المفروض. وامّا تجذير هذه الاجناس فليس بلازم لهذا الشرط}}}
-\DSource{1141}{PAG. 11}
+\DSource{1141}{PAG. 11}{صفحة ١١}
 \At{base east}{543.23pt,-141.63pt}{\hypertarget{AB01-PDF1141-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{لما قد وصفنا ايضًا من اختلاف ما يقع من ضرب بعض هذه الاجناس في بعض بل انّما يلزَمه جنس}}}
 \At{base east}{543.23pt,-168.63pt}{\hypertarget{AB01-PDF1141-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{الدرج فقط فانّ جذر الدرج هو درج ايضًا وذلك أنّ الدرج اذا ضُربت في الدرج فانّ المجتمع من ذلك}}}
 \At{base east}{544.33pt,-195.33pt}{\hypertarget{AB01-PDF1141-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{درج. فامّا الكسور التي دون الدرج من سائر الاجناس الباقية فما كان منها من جنس الازواج كالثواني}}}
@@ -576,7 +577,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{548.33pt,-705.03pt}{\hypertarget{AB01-PDF1141-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.30pt}{والذي اذا ضربْتَه في الجنس الاعلى الذي قسمْتَه عليه عاد الى الجنس المقسوم. وكذلك اذا اردتّ}}}
 \At{west}{122.53pt,-733.88pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{148.83pt,-761.92pt}{\hypertarget{AB01-PDF1141-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. ......\ArRun{ال} — 2) Cod. \ArRun{ب} — 3) Deest in cod. — 4) Cod. \ArRun{ينتهي}}}
-\DSource{1140}{PAG. 12}
+\DSource{1140}{PAG. 12}{صفحة ١٢}
 \At{base}{504.93pt,-138.35pt}{{\fontsize{11.5}{20}\ArBody\RL{\Ov{\rule{0pt}{10.2pt}ا}}}}
 \At{base}{93.43pt,-138.65pt}{{\fontsize{11.5}{20}\ArBody\RL{\Ov{\rule{0pt}{10.2pt}ب}}}}
 \begin{tikzpicture}[remember picture,overlay]\draw[line width=1.00pt] ([shift={(91.73pt,-150.55pt)}]current page.north west) -- ([shift={(507.23pt,-150.55pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(91.73pt,-569.35pt)}]current page.north west) -- ([shift={(507.23pt,-569.35pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(91.73pt,-150.55pt)}]current page.north west) -- ([shift={(91.73pt,-569.35pt)}]current page.north west);\draw[line width=1.00pt] ([shift={(507.23pt,-150.55pt)}]current page.north west) -- ([shift={(507.23pt,-569.35pt)}]current page.north west);\end{tikzpicture}
@@ -708,7 +709,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{80.43pt,-653.45pt}{{\fontsize{8}{9}\selectfont 20}}
 \At{base east}{511.33pt,-679.75pt}{\hypertarget{AB01-PDF1140-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{حصل لك درجًا. وكذلك كلَّما قسمتَ جنسًا على مثله خرج لك درجًا ان شاء اللّٰه تعالى وباللّٰه}}}
 \At{base east}{508.53pt,-706.45pt}{\hypertarget{AB01-PDF1140-L04}{}{\fontsize{13.8}{27}\ArBody\RLN{30.60pt}{التوفيق.}}}
-\DSource{1139}{PAG. 13}
+\DSource{1139}{PAG. 13}{صفحة ١٣}
 \At{base}{328.13pt,-179.10pt}{\hypertarget{AB01-PDF1139-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الثالث}}}
 \At{base}{328.83pt,-225.70pt}{\hypertarget{AB01-PDF1139-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة اقدار اوتار اجزاء الدارة وإِثبات أنصاف اوتار أضعاف القسيّ في الجداول}}}
 \At{base}{304.93pt,-252.70pt}{\hypertarget{AB01-PDF1139-L03}{}{\fontsize{15.5}{18.6}\ArBody\RL{وجميع ما يتبع ذلك من العملْ بها.}}}
@@ -735,7 +736,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{544.33pt,-704.11pt}{\hypertarget{AB01-PDF1139-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.00pt}{مضروبًا في نفسه ثمّ أُخذ جذر الجميع فنُقص منه مقدار رُبع قطر الدائرة وما بقي هو وتر العُشر من}}}
 \At{west}{117.53pt,-732.71pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{143.43pt,-760.61pt}{\hypertarget{AB01-PDF1139-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{مايتين} — 2) Deest in cod. — 3) Cod. \ArRun{ما نزله}}}
-\DSource{1138}{PAG. 14}
+\DSource{1138}{PAG. 14}{صفحة ١٤}
 \At{base east}{516.93pt,-140.94pt}{\hypertarget{AB01-PDF1138-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.80pt}{تلك الدائرة. وانّ وتر خُمْس الدائرة هو ما يكون من ضرب وتر عُشرها في نفسه اذا أُضيف الى ذلك}}}
 \At{base east}{516.63pt,-167.94pt}{\hypertarget{AB01-PDF1138-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{نصف قطرها مضروبًا في نفسه واخذ جذر ما يجتمع من ذلك فيكون هو الخُمس من تلك الدائرة.}}}
 \At{base east}{516.63pt,-194.94pt}{\hypertarget{AB01-PDF1138-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{وانّ كلّ قوسيْن معلومتيْن\Note{1} الوَتَريْن من دائرة يكون وتر القوس التي بينهما في التفاضل معلومًا ايضًا}}}
@@ -766,7 +767,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{517.73pt,-706.85pt}{\hypertarget{AB01-PDF1138-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{الجهة صارت جميع اوتار اجزاء نصف الدائرة معلومةً ايضًا. ولمّا كان ما يُحتاج اليه في اقدار القسيّ}}}
 \At{west}{95.23pt,-735.65pt}{\rule{101.1pt}{0.5pt}}
 \At{base west}{119.73pt,-763.35pt}{\hypertarget{AB01-PDF1138-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{معلومين} — 2) Cod. \ArRun{واحد} — 3) Deest in cod.}}
-\DSource{1137}{PAG. 15}
+\DSource{1137}{PAG. 15}{صفحة ١٥}
 \At{base east}{544.73pt,-142.47pt}{\hypertarget{AB01-PDF1137-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{المتقاطعة في القسيّ المعلومة انّما يُعْلم باوتار أضعاف القسي المعلومة وكانت الدائرة متى قُسمت بخطّيْن}}}
 \At{base east}{545.03pt,-169.47pt}{\hypertarget{AB01-PDF1137-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{يتقاطعان على مركزها على زوايا قائمة انقسمت لذلك ارباعًا متساوية على اربع زوايا يحيط بكل زاوية}}}
 \At{base east}{545.03pt,-196.47pt}{\hypertarget{AB01-PDF1137-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{منها تسعين جزءًا من المحيط وخطّان يخرجان من المركز الى المحيط مقدار كل واحد منهما نصف القُطر}}}
@@ -797,7 +798,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{119.73pt,-727.87pt}{\rule{94.3pt}{0.5pt}}
 \At{base west}{145.93pt,-748.07pt}{\hypertarget{AB01-PDF1137-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[400.70pt][s]{1) Cod. \ArRun{التي} — 2) Cod. \ArRun{خطا} — 3) Cod. \ArRun{ديناك} — 4) Deest in codice. — 5) Cod. addit \ArRun{نصف} —}}}
 \At{base west}{119.33pt,-763.16pt}{\hypertarget{AB01-PDF1137-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[427.00pt][s]{6) Cod. \ArRun{لكني} — 7) Cod. \ArRun{حاصة} — 8) Cod. sine articulo. — 9) Cod. \ArRun{يبين} — 10) Cod. \ArRun{و} — 11) Cod. \ArRun{المدد}}}}
-\DSource{1136}{PAG. 16}
+\DSource{1136}{PAG. 16}{صفحة ١٦}
 \At{base east}{511.23pt,-143.23pt}{\hypertarget{AB01-PDF1136-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{فإِنْ كان مع الدرج دقائق وكانت اكْثَرَ من ثلثين دقيقةً او اقلّ من ثلثين دقيقةً فخُذْ ما تلقاءَ الدرج}}}
 \At{base east}{510.83pt,-170.63pt}{\hypertarget{AB01-PDF1136-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{التامَّة او الدرج والأنصاف ايّهما كانَ اقرب الى الدرج التي معك والدقائق ممّا هو اقلّ منها فما خرج}}}
 \At{base east}{511.23pt,-197.63pt}{\hypertarget{AB01-PDF1136-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{تِلْقاءَهُ من جدول الاوتار فٱحفَظْه ثمّ ٱنقُص العدد الذي وجدتّ في السَّطْر من الذي معك فما بقي}}}
@@ -828,7 +829,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{520.73pt,-708.83pt}{{\fontsize{8}{9}\selectfont f. 11,r.}}
 \At{west}{88.73pt,-741.18pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{116.13pt,-768.93pt}{\hypertarget{AB01-PDF1136-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{1135}{PAG. 17}
+\DSource{1135}{PAG. 17}{صفحة ١٧}
 \At{base east}{549.03pt,-141.31pt}{\hypertarget{AB01-PDF1135-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{وان اردت ان تعرف القسيّ الراجعة من قبل هذه الاوتار فانظر فان كان الوتر الذي تريد اقلّ من}}}
 \At{base east}{549.03pt,-167.91pt}{\hypertarget{AB01-PDF1135-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{ستّين درجة فانقصه من ستّين فما بقي فاعرف قوسه على ذلك الرسم فما بلغت القوس فانقصه من}}}
 \At{base east}{549.33pt,-194.61pt}{\hypertarget{AB01-PDF1135-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{تسعين فما بقي فهو مقدار القوس الراجعة. وان كان ذلك الوتر اكثر من ستّين\Note{1} فألْقِ منه ستّين واعرف}}}
@@ -858,7 +859,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{511.33pt,-779.61pt}{{\fontsize{9}{10}\selectfont\bfseries 3}}
 \At{west}{125.13pt,-746.46pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{151.73pt,-762.31pt}{\hypertarget{AB01-PDF1135-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{تسعين} — 2) Deest in cod. — 3) Cod. \ArRun{انقص}}}
-\DSource{1134}{PAG. 18}
+\DSource{1134}{PAG. 18}{صفحة ١٨}
 \At{base east}{504.73pt,-143.32pt}{\hypertarget{AB01-PDF1134-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{الانقلابيْن في فلك نصف النهار الذي هو دائرة وسط السماء القاطعة لقطبيْ فلك معدِّل النهار ونقطة}}}
 \At{base east}{505.43pt,-169.62pt}{\hypertarget{AB01-PDF1134-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{سمت الرأس ودائرة الافق\Note{1} وقد ذكر إِبَّرْخُس وحكى بطلميوس في كتابه انّ مقدار القوس التي بين}}}
 \At{base east}{505.13pt,-196.62pt}{\hypertarget{AB01-PDF1134-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{منقلَبَيِ الشتاء والصيف في فلك نصف النهار سبعة واربعون جزءًا واثنتان واربعون دقيقة وانّ الميْل}}}
@@ -888,7 +889,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{505.43pt,-706.02pt}{\hypertarget{AB01-PDF1134-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{مثل ميل التسعين معكوسًا وقد رسمنا ذلك في الجدول على تفاضل درجة درجة وجعلنا سطور الاعداد}}}
 \At{west}{81.53pt,-733.92pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{108.13pt,-762.52pt}{\hypertarget{AB01-PDF1134-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الارض} — 2) Cod. \ArRun{ماية وثمانين} — 3) Deest in codice.}}
-\DSource{1133}{PAG. 19}
+\DSource{1133}{PAG. 19}{صفحة ١٩}
 \At{base east}{547.23pt,-138.62pt}{\hypertarget{AB01-PDF1133-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{فيه اربعة اسطر اثبتنا في السطر الاوّل منها ما كان من اعداد فلك البروج من جزء الى تسعين وفي}}}
 \At{base east}{546.83pt,-165.62pt}{\hypertarget{AB01-PDF1133-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{السطر الثاني ما ينقص اعداد السطر الاوّل من المائة والثمانين وفي السطر الثالث ما تزيد اعداد السطر}}}
 \At{base east}{547.23pt,-192.32pt}{\hypertarget{AB01-PDF1133-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الاوّل على المائة والثمانين مُجْمَلًا وفي السطر الرابع ما ينقص اعداد السطر *الاوّل من الثلثمائة والستّين}}}
@@ -918,7 +919,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{554.73pt,-673.23pt}{\hypertarget{AB01-PDF1133-L21}{}{\fontsize{13.8}{27}\ArBody\RLN{343.00pt}{في الخمس عشرة درجة الثانية قالوا إِنّها في المرتبة الثانية الى بلوغ المرتبة السادسة.}}}
 \At{west}{126.93pt,-728.52pt}{\rule{102.6pt}{0.5pt}}
 \At{base west}{153.53pt,-755.73pt}{\hypertarget{AB01-PDF1133-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{والتامه} — 2) Cod. sine articulo.}}
-\DSource{1132}{PAG. 20}
+\DSource{1132}{PAG. 20}{صفحة ٢٠}
 \At{base}{298.98pt,-179.05pt}{\hypertarget{AB01-PDF1132-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الخامس}}}
 \At{base}{298.98pt,-225.55pt}{\hypertarget{AB01-PDF1132-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة مطالع البروج في الفلك المستقيم}}}
 \At{base east}{79.33pt,-247.15pt}{{\fontsize{8}{9}\selectfont 5}}
@@ -945,7 +946,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{511.23pt,-701.14pt}{\hypertarget{AB01-PDF1132-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{والجَدْي والسَّرَطان مثل مطالع الجوزاء وعلى هذا الرسم تَستخرج مطالع درجة بدرجة وتُثْبِت ذلك}}}
 \At{west}{86.93pt,-732.04pt}{\rule{102.6pt}{0.5pt}}
 \At{base west}{113.23pt,-760.85pt}{\hypertarget{AB01-PDF1132-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وتر تمام}}}
-\DSource{1131}{PAG. 21}
+\DSource{1131}{PAG. 21}{صفحة ٢١}
 \At{base east}{543.63pt,-143.01pt}{\hypertarget{AB01-PDF1131-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{في الجداول وتَبتدئ من اوّل الجدْي لكيْ تعلم مطالع البروج في وسط السماء لكلّ بلد منه ويكون}}}
 \At{base east}{543.63pt,-167.81pt}{\hypertarget{AB01-PDF1131-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{العدد الذي يُعلم به ما يتوسّط السماء وما يطلع من الاجزاء\Note{1} في كلّ بلد عددًا واحدًا بعينه وسنُبين}}}
 \At{base east}{546.83pt,-194.51pt}{\hypertarget{AB01-PDF1131-L03}{}{\fontsize{13.8}{27}\ArBody\RLN{328.30pt}{كيف تَجَدْوَل المطالع عند ذكر مطالع البروج في الاقاليم لكيْلا يتكرّر القول.}}}
@@ -972,7 +973,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{551.53pt,-703.51pt}{\hypertarget{AB01-PDF1131-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.00pt}{الأُفق ودوْر الفلك هناك دَوْلابيّ وهو السَّنْويّ. وليس بمعلوم على الحقيقْة انّ هذا الخطّ من الارض}}}
 \At{west}{125.43pt,-734.26pt}{\rule{100.1pt}{0.5pt}}
 \At{base west}{151.03pt,-761.81pt}{\hypertarget{AB01-PDF1131-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{الافق} — 2) Deest in cod.}}
-\DSource{1130}{PAG. 22}
+\DSource{1130}{PAG. 22}{صفحة ٢٢}
 \At{base east}{510.13pt,-141.51pt}{\hypertarget{AB01-PDF1130-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{المسكون لأنّه لم نَرَ أحدًا يُزْعَم انّه انتهى اليه في زماننا هذا ولا ذكر بطلميوس ذلك في كتابه ولكنّه}}}
 \At{base east}{510.83pt,-168.21pt}{\hypertarget{AB01-PDF1130-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{معروف عند اهل الفهم انّ مِزاج هذا الخطّ معتدل لأنّ الشمس لا تبعَد عنه بُعْدًا مفرِطًا ولا يطول}}}
 \At{base east}{510.13pt,-195.21pt}{\hypertarget{AB01-PDF1130-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{اظلالُها على سمته لسُرْعة مَمرّها عند ذلك في الميْل فلذلك يكون الصيْف والشتاء فيه حَسَنَيِ المزاج.}}}
@@ -1002,7 +1003,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{511.23pt,-703.50pt}{\hypertarget{AB01-PDF1130-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ذلك اعني الجزء الذي تكون الشمس فيه يومئذٍ لانّها اذا كانت في اوّل برج الحَمَل او الميزان كان مجازها}}}
 \At{west}{86.53pt,-735.00pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{113.53pt,-763.31pt}{\hypertarget{AB01-PDF1130-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{وتر الضياء}}}
-\DSource{1129}{PAG. 23}
+\DSource{1129}{PAG. 23}{صفحة ٢٣}
 \At{base east}{545.03pt,-140.73pt}{\hypertarget{AB01-PDF1129-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{في وقت انتصاف النهار على سمت الرؤس في خطّ الاستواء كما قد تقدّم القول فيه ايضًا وذلك}}}
 \At{base east}{545.43pt,-166.63pt}{\hypertarget{AB01-PDF1129-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{لا ينتهي هناك في السنة الّا مرّة واحدة واذا كانت في ناحية الشمال من هاتين النقطتين فانها توافق}}}
 \At{base east}{545.73pt,-193.63pt}{\hypertarget{AB01-PDF1129-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{سمت رؤس من كان يسكُن *تحت مجازها في الميل وهو ان يكون ارتفاع القطب هناك مثل ميل}}}
@@ -1033,7 +1034,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{547.53pt,-701.23pt}{\hypertarget{AB01-PDF1129-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.60pt}{ويكون طول النهار في كلّ خطّ منها معلومًا من جدول الميل وذلك انّ ميل الاجزاء التي تبعَد الشمس}}}
 \At{west}{120.03pt,-729.68pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{146.73pt,-757.73pt}{\hypertarget{AB01-PDF1129-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod. — 2) Cod. \ArRun{منه} — 3) Cod. \ArRun{ذلك}}}
-\DSource{1128}{PAG. 24}
+\DSource{1128}{PAG. 24}{صفحة ٢٤}
 \At{base east}{513.03pt,-137.62pt}{\hypertarget{AB01-PDF1128-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{في هذه الخطوط عن نقطة المنقلب اذا أُنقصَتْ من تسعين كان الذي يبقى هو بُعْد الخطّ الموازي}}}
 \At{base east}{513.03pt,-164.22pt}{\hypertarget{AB01-PDF1128-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{لمعدّل النهار عن معدّل النهار اعني ارتفاع القطب في ذلك الخطّ. والاجزاء التي تقطع الشمس من}}}
 \At{base east}{513.03pt,-191.22pt}{\hypertarget{AB01-PDF1128-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{ناحيتيْ نقطة المنقلب تكون إِمّا ابديّة الظهور وإِمّا ابديّة الخَفاء ولذلك يكون طول النهار في بعض}}}
@@ -1063,7 +1064,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{513.33pt,-700.62pt}{\hypertarget{AB01-PDF1128-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{ان ننتهي الى اوّل الدَّلْو ولذلك يكون طول الليل قريبًا من شهرين ايضا. وامّا\Note{1} الخطّ الذي بُعده عن}}}
 \At{west}{91.63pt,-729.42pt}{\rule{99.7pt}{0.5pt}}
 \At{base west}{116.43pt,-757.12pt}{\hypertarget{AB01-PDF1128-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{ان} — 2) Deest in cod.}}
-\DSource{1127}{PAG. 25}
+\DSource{1127}{PAG. 25}{صفحة ٢٥}
 \At{base east}{546.13pt,-142.43pt}{\hypertarget{AB01-PDF1127-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{معدّل النهار \Ov{عح كح} فانّ الشمس لا تغيب تحت الارض اذا وافقت من ميل الشمال مقدار ما تنقص هذه}}}
 \At{base east}{546.13pt,-168.63pt}{\hypertarget{AB01-PDF1127-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{الاجزاء المذكورة من تسعين ولا تظهر فوق الارض اذا وافقت من ميل الجنوب مثل ذلك ومقدار}}}
 \At{base east}{546.83pt,-195.33pt}{\hypertarget{AB01-PDF1127-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{ما وصفنا \Ov{يا لب} ونجد الشمس توافق مثل هذا المقدار من الميل عند مسيرها الى اوّل الثوْر واوّل}}}
@@ -1095,7 +1096,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{151.33pt,-728.12pt}{\hypertarget{AB01-PDF1127-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[399.60pt][s]{1) Quae sequuntur, usque ad finem capitis, iam edidit \Name{Reinaud}, codicis lectiones servans. —}}}
 \At{base west}{124.93pt,-743.23pt}{\hypertarget{AB01-PDF1127-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.30pt][s]{2) Cod. \ArRun{الهوى}; Reinaud perperam \ArRun{الهدار} quod αἰθήρ esse putavit. — 3) Cod. \ArRun{الخاليات}, sed Plato « Alcha-}}}
 \At{base west}{125.13pt,-758.73pt}{\hypertarget{AB01-PDF1127-N03}{}{\fontsize{9.2}{11}\selectfont lidec ». — 4) Hic et infra cod. \ArRun{تولى} — 5) Cod. \ArRun{فيعترض} et postea \ArRun{ويحد}}}
-\DSource{1126}{PAG. 26}
+\DSource{1126}{PAG. 26}{صفحة ٢٦}
 \At{base east}{503.63pt,-140.49pt}{\hypertarget{AB01-PDF1126-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{هذا السدس الذي هو مقدار العرض في النصف الذي هو مقدار الطول كان ما يظهر من العمران من}}}
 \At{base east}{503.63pt,-166.79pt}{\hypertarget{AB01-PDF1126-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{ناحية الشمال مقدار نصف سُدْس الارض وهو جُزْءٌ من اثنيْ عشر جزءًا ﴿ وقدّروا بحر الهِنْد ﴾ وقالوا}}}
 \At{base east}{503.33pt,-193.79pt}{\hypertarget{AB01-PDF1126-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{أنّ طوله يَعُدّ من المغرب الى المشرق من اقصى الحَبَش الى اقصى الهنْد ثمانية آلاف ميل وعرضه الفانِ}}}
@@ -1127,7 +1128,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{105.33pt,-727.99pt}{\hypertarget{AB01-PDF1126-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Ita quoque \Name{Ibn Rosteh} 84, \Name{Qodāmah} 230, et \Name{al-Kharaqī} in loco quem ad versio-}}}
 \At{base west}{78.63pt,-742.78pt}{\hypertarget{AB01-PDF1126-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[424.80pt][s]{nem nostram adduximus. Est Berberā. — 2) Cfr. quae ad versionem adnotavimus. — 3) Deest in cod.}}}
 \At{base west}{79.03pt,-757.49pt}{\hypertarget{AB01-PDF1126-N03}{}{\fontsize{9.2}{11}\selectfont \makebox[424.40pt][s]{4) Cod. \ArRun{نبنطا}; Plato « Rembata »; \Name{Ibn Rosteh} 85 \ArRun{شَبْطَى}; \Name{Qodāmah} 231; \ArRun{سبطا}; \Name{Maçoudi} I, 257 \ArRun{سيطا}}}}
-\DSource{1125}{PAG. 27}
+\DSource{1125}{PAG. 27}{صفحة ٢٧}
 \At{base east}{542.93pt,-141.27pt}{\hypertarget{AB01-PDF1125-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{غَدِيرَةَ مقابل الأنْدلس الى صُور وصَيْدَاء من ناحية المشرق وطوله خمسة الاف ميل وعرضه في مكان}}}
 \At{base east}{542.93pt,-167.97pt}{\hypertarget{AB01-PDF1125-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{ستّمائة ميل وفي مكان سبعمائة ميل وفي مكان ثماني مائة ميل وفيه خليج واحد يخرج الى ناحية}}}
 \At{base east}{542.53pt,-194.57pt}{\hypertarget{AB01-PDF1125-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الشمال قريبًا من رُومِيَةَ طوله خمسمائة ميل يُسمَّى أَذْرِيَس\Note{1} وخليج آخر يخرج نحو\Note{2} ارض نربونة\Note{3} طوله}}}
@@ -1158,7 +1159,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{121.13pt,-727.07pt}{\hypertarget{AB01-PDF1125-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.90pt][s]{sus terram Verbonensem »; \Name{Ibn Rosteh} 85, \Name{Qodāmah} 231 et \Name{al-Kharaqī} \ArRun{الى}. — 3) Cod. \ArRun{بربوتيه} —}}}
 \At{base west}{121.13pt,-742.16pt}{\hypertarget{AB01-PDF1125-N03}{}{\fontsize{9.2}{11}\selectfont \makebox[426.20pt][s]{4) Cod. hic et infra \ArRun{نيطس} — 5) Cod. \ArRun{طيانس} — 6) Cod. \ArRun{ونصب} — 7) Cod. \ArRun{نابلس} — 8) Ita recte cod. —}}}
 \At{base west}{121.13pt,-757.27pt}{\hypertarget{AB01-PDF1125-N04}{}{\fontsize{9.2}{11}\selectfont 9) Cod. \ArRun{طيانس} — 10) Cod. \ArRun{ماينطس} — 11) Cod. \ArRun{اورنقى} — 12) Cod. \ArRun{طيانس}}}
-\DSource{1124}{PAG. 28}
+\DSource{1124}{PAG. 28}{صفحة ٢٨}
 \At{base east}{507.23pt,-135.81pt}{\hypertarget{AB01-PDF1124-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{الثلثة الاقسام قد جمعت الاقاليم والكُوَر وسائر البلدان العامرة. وامّا ما لا يُعْرَف عمرانه ولا خَرابه فهو}}}
 \At{base east}{506.93pt,-162.41pt}{\hypertarget{AB01-PDF1124-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{احد عشر جزءًا من اثنيْ عشر جزءًا وامّا الجزء الذي فيه العمران المعروف من موضع خطّ الاستواء ففيه}}}
 \At{base east}{506.93pt,-188.71pt}{\hypertarget{AB01-PDF1124-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{البحور والمفاوز. فان قال قائل هل في هذه الاحد عشر جزءًا نبات وحيوان وعمران كان القول فيه}}}
@@ -1189,7 +1190,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{80.83pt,-717.71pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{106.73pt,-737.31pt}{\hypertarget{AB01-PDF1124-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Reinaud \ArRun{يجر واحد} — 2) Perperam apud Reinaud \ArRun{بينا}, quod corrigere vult \ArRun{بيّنّن} (sic). — 3) Cod.}}}
 \At{base west}{81.53pt,-752.50pt}{\hypertarget{AB01-PDF1124-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{الخاليات} ut pag. 25.}}
-\DSource{1123}{PAG. 29}
+\DSource{1123}{PAG. 29}{صفحة ٢٩}
 \At{base}{330.48pt,-160.11pt}{\hypertarget{AB01-PDF1123-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب السابع}}}
 \At{base}{332.48pt,-214.51pt}{\hypertarget{AB01-PDF1123-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة مشارق الشتاء والصيف ومغاربهما من دوائر آفاق البلدان من قِبَل زيادة النهار الاطول}}}
 \At{base}{330.63pt,-240.81pt}{\hypertarget{AB01-PDF1123-L03}{}{\fontsize{15.5}{18.6}\ArBody\RL{ومن قبل ارتفاع القطب اذا كان احدهما معلومًا.}}}
@@ -1217,7 +1218,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{112.13pt,-692.21pt}{{\fontsize{8}{9}\selectfont f. 19,v.}}
 \At{west}{119.33pt,-720.66pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{146.33pt,-748.00pt}{\hypertarget{AB01-PDF1123-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{1122}{PAG. 30}
+\DSource{1122}{PAG. 30}{صفحة ٣٠}
 \At{base east}{505.13pt,-137.67pt}{\hypertarget{AB01-PDF1122-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الجنوب. فان كان عرض البلد مفروضا واردت ان تعرف سمت مطلع ومغيب ايّ درجة شئت من}}}
 \At{base east}{506.13pt,-164.37pt}{\hypertarget{AB01-PDF1122-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{قِبَل ذلك فانقصْ عرض البلد من تسعين فما بقي فهو ارتفاع اوّل الحمل فيه فاعرف وتره ثمّ خذ ميل}}}
 \At{base east}{505.43pt,-190.97pt}{\hypertarget{AB01-PDF1122-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{الدرجة التي تريد واعرف وتره ثمّ اضربه في نصف القُطر فما بلغ فاقسمه على وتر ارتفاع اوّل الحمل فما}}}
@@ -1244,7 +1245,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{509.03pt,-698.26pt}{\hypertarget{AB01-PDF1122-L19}{}{\fontsize{13.8}{27}\ArBody\RLN{276.80pt}{يكون زيادة النهار الاطول ذلك القدر المفروض الذي عملت عليه.}}}
 \At{west}{82.63pt,-726.67pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{109.23pt,-754.07pt}{\hypertarget{AB01-PDF1122-N01}{}{\fontsize{9.2}{11}\selectfont 1) Ita codex ipse.}}
-\DSource{1121}{PAG. 31}
+\DSource{1121}{PAG. 31}{صفحة ٣١}
 \At{base}{331.58pt,-171.84pt}{\hypertarget{AB01-PDF1121-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب التاسع}}}
 \At{base}{332.28pt,-217.65pt}{\hypertarget{AB01-PDF1121-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة زيادة النهار الاطول وما دونه من زيادات النهار من قبل ارتفاع القطب.}}}
 \At{base west}{551.33pt,-244.65pt}{{\fontsize{8}{9}\selectfont 5}}
@@ -1268,7 +1269,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base}{331.23pt,-673.35pt}{\hypertarget{AB01-PDF1121-L16}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة الارتفاع والظلّ احدهما من قبل الآخر بالحساب او الجدول}}}
 \At{base east}{520.53pt,-725.95pt}{\hypertarget{AB01-PDF1121-L17}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.40pt}{قال اذا اردتّ ان تعرف الظلّ من قِبَل الارتفاع فاعرف وَتَر الارتفاع ووتر ما يبقى لتمام الارتفاع}}}
 \At{base east}{545.03pt,-752.25pt}{\hypertarget{AB01-PDF1121-L18}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{الى تسعين ثمّ ٱفرِض اجزاء المقياس كم شئت واضرب وتر تمام الارتفاع في اجزاء المقياس فما بلغ}}}
-\DSource{1120}{PAG. 32}
+\DSource{1120}{PAG. 32}{صفحة ٣٢}
 \At{base east}{501.83pt,-142.37pt}{\hypertarget{AB01-PDF1120-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{فاقسمه على وتر الارتفاع فما خرج فهو مقدار انبساط الظلّ وامتداده على بسيط الارض بالمقدار الذي}}}
 \At{base east}{502.93pt,-169.37pt}{\hypertarget{AB01-PDF1120-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تكون به اجزاء المقياس تلك الاجزاء. والذي عمل عليه اصحاب الحساب وعليه عملنا اقدار الظلّ في}}}
 \At{base east}{501.53pt,-196.37pt}{\hypertarget{AB01-PDF1120-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{هذا الكتاب في مقدار طول المقياس هو انّ اجزاء المقياس اثنا عشر جزءًا وقد يجوز انْ يُجْزَأَ بأَقلّ}}}
@@ -1298,7 +1299,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{503.63pt,-704.67pt}{\hypertarget{AB01-PDF1120-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{فما بلغت القوس فهو الارتفاع. ﴿ وان اردت ان تعرف ﴾ كلّ واحد من الظلَّيْن من قبل الارتفاع}}}
 \At{base east}{502.93pt,-731.37pt}{\hypertarget{AB01-PDF1120-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{بالجدول واردت الظلّ المبسوط فاطلُب في جدول الارتفاع والظلّ في سطور الارتفاع مثل ما معك}}}
 \At{base east}{503.33pt,-758.37pt}{\hypertarget{AB01-PDF1120-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{من الارتفاع وخذ ما تِلْقاءَه في جدول الظلّ فما كان فهو مقدار ظلّ ذلك الارتفاع. وان اردتّ ان}}}
-\DSource{1119}{PAG. 33}
+\DSource{1119}{PAG. 33}{صفحة ٣٣}
 \At{base east}{545.73pt,-142.85pt}{\hypertarget{AB01-PDF1119-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.80pt}{تعرف الارتفاع من قبل هذا الظلّ فاطلب مثل الظلّ الذي تُريد في جدول اصابع الظلّ فحيث ما}}}
 \At{base east}{545.03pt,-169.55pt}{\hypertarget{AB01-PDF1119-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{اصَبْتَ مثله فخذ ما بإِزائه من درج الارتفاع المرسومة في سطر الارتفاع فما بلغ *فهو مقدار الارتفاع}}}
 \At{base east}{112.83pt,-169.55pt}{{\fontsize{8}{9}\selectfont f. 21,v.}}
@@ -1327,7 +1328,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{547.23pt,-731.14pt}{\hypertarget{AB01-PDF1119-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تريد فخذ ميْل ذلك الجزء فاعرف وتره وجهة الميل ثمّ انقص ذلك الميل من تسعين فاعرف وتر ما يبقى}}}
 \At{base east}{547.53pt,-757.35pt}{\hypertarget{AB01-PDF1119-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{وهو وتر تمام الميل للجزء ثمّ اعرف وتر عرض البلد ووتر ما يبقى لتمام عرض البلد الى تسعين ثمّ خذ}}}
 \At{base west}{507.03pt,-780.05pt}{{\fontsize{9}{10}\selectfont\bfseries 5}}
-\DSource{1118}{PAG. 34}
+\DSource{1118}{PAG. 34}{صفحة ٣٤}
 \At{base east}{502.53pt,-138.02pt}{\hypertarget{AB01-PDF1118-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{الارتفاع لأيّ وقت شئت من النهار واعرف وتره ووتر ما يبقى لتمام الارتفاع الى تسعين ثمّ اضرب وتر}}}
 \At{base east}{502.23pt,-165.42pt}{\hypertarget{AB01-PDF1118-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{ميل الجزء في نصف القطر فما بلغ فاقسمه على وتر تمام عرض البلد فما حصل فهو وتر سعة المشرق فاحفَظ}}}
 \At{base east}{502.23pt,-192.42pt}{\hypertarget{AB01-PDF1118-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{واعرف جهته وهي جهة الميل ثمّ اضرب وتر الارتفاع في وتر عرض البلد فما بلغ فاقسمه على وتر تمام}}}
@@ -1355,7 +1356,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{101.73pt,-729.53pt}{\hypertarget{AB01-PDF1118-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.00pt][s]{1) Deest in codice. — 2) Hoc loco, ut e Platonis versione patet, in codice haec desiderantur:}}}
 \At{base west}{73.93pt,-745.42pt}{\hypertarget{AB01-PDF1118-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[424.80pt][s]{\ArRun{التي وَجَدتَ فيها الوترين او الاكثر منهما اذا كانا مختلفين وان كان الجزء فيما بين وسط السماء والغارب فانّ ذلك السمت من}}}}
 \At{base west}{75.43pt,-759.42pt}{\hypertarget{AB01-PDF1118-N03}{}{\fontsize{9.2}{11}\selectfont \makebox[418.70pt][s]{\ArRun{نقطة مغيب اول الحمل والميزان في دائرة الافق الى تلك الجهة} — 3) Deest in codice.}}}
-\DSource{1117}{PAG. 35}
+\DSource{1117}{PAG. 35}{صفحة ٣٥}
 \At{base east}{546.83pt,-137.19pt}{\hypertarget{AB01-PDF1117-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.30pt}{محيط الدائرة نقطة تكون علامة على طَرَف الظلّ ثمّ أَمهِل الظلّ الى ان يجوز نصف النهار ويبتدئ}}}
 \At{base east}{545.43pt,-163.89pt}{\hypertarget{AB01-PDF1117-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{الظلّ بالزيادة حتى اذا انتهى الى محيط الدائرة وكاد ان يخرج فتعلم على طَرَف موضعه في محيط الدائرة}}}
 \At{base east}{546.13pt,-190.49pt}{\hypertarget{AB01-PDF1117-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{نقطة ثانية تكون [علامة على طرف الظلّ]\Note{1} ثمّ اقسم القوس التي بين النقطتين بنصفين وتعلِم على موضع}}}
@@ -1400,7 +1401,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{553.53pt,-728.38pt}{\hypertarget{AB01-PDF1117-L23}{}{\fontsize{13.8}{27}\ArBody\RLN{146.40pt}{فخطّ \Ov{ج} \Ov{ه} \Ov{د} خطّ نصف النهار}}}
 \At{west}{126.13pt,-744.34pt}{\rule{102.6pt}{0.5pt}}
 \At{base west}{152.83pt,-757.88pt}{\hypertarget{AB01-PDF1117-N01}{}{\fontsize{9.2}{11}\selectfont 1) Addidi ex coniectura. — 2) Deest in codice. — 3) Addidi, Platonem sequens.}}
-\DSource{1116}{PAG. 36}
+\DSource{1116}{PAG. 36}{صفحة ٣٦}
 \At{base east}{508.33pt,-134.59pt}{\hypertarget{AB01-PDF1116-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{ونقطة \Ov{د} هي جهة الجنوب ونقطة \Ov{ج} جهة الشمال ثم تقسم قوس \Ov{ج} \Ov{ا} \Ov{د} بنصفين على نقطة \Ov{ط}}}}
 \At{base east}{508.33pt,-161.59pt}{\hypertarget{AB01-PDF1116-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وتُجرّ\Note{1} على نقطتيْ \Ov{ط} \Ov{ه} خطًّا\Note{2} يخرج الى نقطة \Ov{ز} فتكون نقطة \Ov{ز} جهة المشرق ونقطة \Ov{ط} جهة}}}
 \At{base east}{507.93pt,-188.59pt}{\hypertarget{AB01-PDF1116-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{المغرب فكلّما وقع ظلّ العمود الموري على خطّ \Ov{ه} \Ov{ج} كان وقت انتصاف النهار أبدًا. ﴿ وامّا اذا ﴾}}}
@@ -1431,7 +1432,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{507.23pt,-697.29pt}{\hypertarget{AB01-PDF1116-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{مثل ذلك الارتفاع فتعلم على وسط ظل الموري من محيط الدائرة نقطة تكون نقطة المشرق او المغرب}}}
 \At{west}{84.73pt,-726.24pt}{\rule{99.8pt}{0.5pt}}
 \At{base west}{111.43pt,-753.79pt}{\hypertarget{AB01-PDF1116-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{تجبر} — 2) Cod. \ArRun{خط} — 3) Cod. \ArRun{يتهي}}}
-\DSource{1115}{PAG. 37}
+\DSource{1115}{PAG. 37}{صفحة ٣٧}
 \At{base east}{550.43pt,-134.56pt}{\hypertarget{AB01-PDF1115-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{بحسب الوقت الذي تَقيس فيه وهو مشرق الاعتدال او مغربه فرَبِّع الدائرة على هذه النقطة بخطّيْن}}}
 \At{base east}{550.13pt,-161.27pt}{\hypertarget{AB01-PDF1115-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{متقاطعين على المركز على الزوايا القائمة فتعلم بهما جهات الافق. ﴿ ونجعل لذلك مثالًا ﴾ ونصيّره في}}}
 \At{base east}{550.13pt,-188.27pt}{\hypertarget{AB01-PDF1115-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{الاقليم الرابع حيث يكون ارتفاع القطب \Ov{لو} \Ov{كب} ونفرِض موضع الشمس في اوّل السرطان فيكون لذلك}}}
@@ -1462,7 +1463,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{125.43pt,-717.97pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{152.13pt,-738.26pt}{\hypertarget{AB01-PDF1115-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[401.40pt][s]{1) Cod. \ArRun{ج} — 2) Cod. \ArRun{ا ج} — 3) Cod. \ArRun{الفلك} — 4) Deest in cod. — 5) Cod. \ArRun{يخرج} — 6) Cod.}}}
 \At{base west}{125.83pt,-753.07pt}{\hypertarget{AB01-PDF1115-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{خط ل} — 7) Cod. \ArRun{ج}}}
-\DSource{1114}{PAG. 38}
+\DSource{1114}{PAG. 38}{صفحة ٣٨}
 \At{base east}{503.33pt,-139.63pt}{\hypertarget{AB01-PDF1114-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{مطلع اوّل السرطان وهو وتر السمت المنصَّف. وايضًا تُخْرِج\Note{1} من نقطة \Ov{ز} عمودًا الى خطّ \Ov{ه ب} موازيًا}}}
 \At{base east}{504.03pt,-166.63pt}{\hypertarget{AB01-PDF1114-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{لخطّ \Ov{ه ا} وهو عمود \Ov{ز ك} وهو وتر الارتفاع نصفَ النهار ولذلك يبقى خطّ \Ov{ك ه} وتر قوس \Ov{ز ا} التي هي}}}
 \At{base east}{504.33pt,-193.23pt}{\hypertarget{AB01-PDF1114-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{تمام الارتفاع فنُريد وجود خطّ \Ov{ه م} الذي هو وتر الارتفاع الذي لا ميْلَ لسمته اذ كان خطّ \Ov{ه م} مساويًا}}}
@@ -1506,7 +1507,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{84.43pt,-725.73pt}{\rule{102.2pt}{0.5pt}}
 \At{base west}{111.43pt,-745.52pt}{\hypertarget{AB01-PDF1114-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.70pt][s]{1) Cod. \ArRun{يخرج} — 2) Cod. \ArRun{مناسبة} — 3) Cod. \ArRun{خط ك ج الى نسبة خط ج م} — 4) Deest in cod. —}}}
 \At{base west}{84.03pt,-762.02pt}{\hypertarget{AB01-PDF1114-N02}{}{\fontsize{9.2}{11}\selectfont 5) Cod. \ArRun{قوس}}}
-\DSource{1113}{PAG. 39}
+\DSource{1113}{PAG. 39}{صفحة ٣٩}
 \At{base}{335.88pt,-166.27pt}{\hypertarget{AB01-PDF1113-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الثالث عشر}}}
 \At{base}{335.88pt,-215.97pt}{\hypertarget{AB01-PDF1113-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة مطالع البروج في كلّ بلد بجهتيْن بالحساب وبالجدول وما يتبع ذلك من العمل}}}
 \At{base}{333.93pt,-242.56pt}{\hypertarget{AB01-PDF1113-L03}{}{\fontsize{15.5}{18.6}\ArBody\RL{بها ان شاء اللّٰه.}}}
@@ -1533,7 +1534,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{547.53pt,-696.87pt}{\hypertarget{AB01-PDF1113-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{شئت فانظر فان كان ميل الدرجة شماليًّا فانقص الحصّة التي خرجت لك من ازمان المطالع التي}}}
 \At{base east}{547.93pt,-723.16pt}{\hypertarget{AB01-PDF1113-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{فيما بين اوّل الحمل الى تلك الدرجة في الفلك المستقيم فان كان الميل للدرجة جنوبيًّا فزِد الحِصّة على}}}
 \At{base east}{547.93pt,-750.16pt}{\hypertarget{AB01-PDF1113-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.60pt}{تلك المطالع فما بلغَتِ المطالع بعد الزيادة او النُقْصان فهو مطالع ما بين اوّل الحمل الى تلك الدرجة في}}}
-\DSource{1112}{PAG. 40}
+\DSource{1112}{PAG. 40}{صفحة ٤٠}
 \At{base east}{505.83pt,-138.29pt}{\hypertarget{AB01-PDF1112-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{ذلك البلد. ﴿ واعلَمْ ﴾ أنَّ مطالع الحوت مثل مطالع الحَمَل ومطالع السُّنْبُلة مثل مطالع الميزان ومطالع}}}
 \At{base east}{505.43pt,-165.29pt}{\hypertarget{AB01-PDF1112-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الدَّلْو مثل مطالع الثَّوْر ومطالع الجَدْي مثل مطالع الجَوْزاء ومطالع القَوْس مثل مطالع السَّرَطان ومطالع}}}
 \At{base east}{505.43pt,-192.29pt}{\hypertarget{AB01-PDF1112-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{الأَسَد مثل مطالع العَقْرَب فقد تكتفي في معرفة المطالع بمعرفة حِصَص ما بين اوّل الحمل الى اوّل}}}
@@ -1563,7 +1564,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{505.43pt,-701.38pt}{\hypertarget{AB01-PDF1112-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{دقائق فٱعرِف مقدارها من ستّين اذا كان تفاضُل العدد بدرجة واحدة فما كان فخُذْ بقَدْره من فَضْل}}}
 \At{west}{81.93pt,-730.13pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{108.53pt,-757.88pt}{\hypertarget{AB01-PDF1112-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. sine articulo. — 2) Deest in codice. — 3) Cod. \ArRun{ثلثمايه وستين}}}
-\DSource{1111}{PAG. 41}
+\DSource{1111}{PAG. 41}{صفحة ٤١}
 \At{base east}{544.33pt,-140.12pt}{\hypertarget{AB01-PDF1111-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{ما بين تلك المطالع والمطالع الّتي تتلوها بدرجة فما حصل فزِدْه على المطالع *الّتي حصلت لك بإِزاء}}}
 \At{base east}{111.73pt,-140.12pt}{{\fontsize{8}{9}\selectfont f. 27,r.}}
 \At{base east}{544.33pt,-166.43pt}{\hypertarget{AB01-PDF1111-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{الدرج التامّة فما بلغ فهو مطالع الدرجة والدقيقة الّتي اردتّ. وان كان تفاضُل العدد بعَشَر درجاتٍ}}}
@@ -1595,7 +1596,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{505.23pt,-778.73pt}{{\fontsize{9}{10}\selectfont\bfseries 6}}
 \At{west}{120.03pt,-729.92pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{145.23pt,-757.83pt}{\hypertarget{AB01-PDF1111-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. scribit semper \ArRun{بديا} — 2) Cod. \ArRun{و}}}
-\DSource{1110}{PAG. 42}
+\DSource{1110}{PAG. 42}{صفحة ٤٢}
 \At{base east}{502.23pt,-141.67pt}{\hypertarget{AB01-PDF1110-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{مطالع درجة الشمس يكون الباقي قوْسَ النهار. فاذا عرَفْتَ قوس النهار فانقصه من دَوْرة يكون الباقي}}}
 \At{base east}{502.53pt,-168.27pt}{\hypertarget{AB01-PDF1110-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{قوس الليل. ﴿ وإِن شئتَ قوس النهار بجِهَة أُخْرَى ﴾ فخُذْ ازمان المطالع الّتي بازاء\Note{1} جزء الشمس في}}}
 \At{base east}{501.83pt,-194.97pt}{\hypertarget{AB01-PDF1110-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{الاقليم وازمان المطالع الّتي بإِزاء جزء الشمس ايضًا في الفلك المستقيم فما كانت فانقُص منها تسعين}}}
@@ -1625,7 +1626,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{498.23pt,-703.26pt}{\hypertarget{AB01-PDF1110-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{ازمان ساعات النهار بالجدول فأَدْخِلْ جزء الشمس او غيرها من درج البروج في جدول مطالع الاقاليم}}}
 \At{west}{74.33pt,-732.97pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{100.93pt,-760.47pt}{\hypertarget{AB01-PDF1110-N01}{}{\fontsize{9.2}{11}\selectfont 1) In cod. semper scribitur \ArRun{بازى} — 2) Cod. \ArRun{بينهما} — 3) Cod. \ArRun{فلما}}}
-\DSource{1109}{PAG. 43}
+\DSource{1109}{PAG. 43}{صفحة ٤٣}
 \At{base east}{548.33pt,-139.03pt}{\hypertarget{AB01-PDF1109-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{المحدود الى تلك المدينة منه في سَطْر العدد المشترك وخذْ ما بإِزائه من ازمان الساعات المرسومة في}}}
 \At{base east}{548.63pt,-166.03pt}{\hypertarget{AB01-PDF1109-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{جدول البرج الّذي ذلك العدد منه فما حصل فهو ازمان ساعات النهار. وان شئتَ أن تعلَم ازمان}}}
 \At{base east}{548.33pt,-192.62pt}{\hypertarget{AB01-PDF1109-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{ساعات الليل فأَدْخِلْ نظير درجة الشمس المقابِلة لها او نظير الدرجة الّتي تُريد في تلك المطالع وخذْ}}}
@@ -1653,7 +1654,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{122.53pt,-721.53pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{148.53pt,-742.42pt}{\hypertarget{AB01-PDF1109-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[400.60pt][s]{1) Plato « unum » vertit. Auctor fortasse \ArRun{اجزاء احد} scripserat. — 2) Cod. \ArRun{و} — 3) Deest in}}}
 \At{base west}{121.83pt,-756.42pt}{\hypertarget{AB01-PDF1109-N02}{}{\fontsize{9.2}{11}\selectfont cod. — 4) Deest in cod.}}
-\DSource{1108}{PAG. 44}
+\DSource{1108}{PAG. 44}{صفحة ٤٤}
 \At{base east}{505.13pt,-141.27pt}{\hypertarget{AB01-PDF1108-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{بعد الزيادة او النُّقْصان فهو ارتفاع أوّل الحَمَل او\Note{1} اوّل الميزان في ذلك البلد فانقُصْه من تسعين فما}}}
 \At{base east}{506.13pt,-168.27pt}{\hypertarget{AB01-PDF1108-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{بَقِيَ فهو عرض ذلك البلد. وإِن عرفتَ عرض البلد من جَدْوَل عرض المُدُن كان ذلك بالتقريب}}}
 \At{base east}{505.43pt,-194.97pt}{\hypertarget{AB01-PDF1108-L03}{}{\fontsize{13.8}{27}\ArBody\RLN{153.70pt}{وليس في الصِّحّة كالمأخوذة بالرصد.\Note{2}}}}
@@ -1680,7 +1681,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{79.73pt,-724.37pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{105.33pt,-744.67pt}{\hypertarget{AB01-PDF1108-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Cod. \ArRun{و} — 2) Quae, pauci momenti, Plato addit, vide in versione nostra. — 3) Deest in cod. —}}}
 \At{base west}{78.63pt,-759.47pt}{\hypertarget{AB01-PDF1108-N02}{}{\fontsize{9.2}{11}\selectfont 4) Deest in cod.}}
-\DSource{1107}{PAG. 45}
+\DSource{1107}{PAG. 45}{صفحة ٤٥}
 \At{base east}{546.83pt,-142.07pt}{\hypertarget{AB01-PDF1107-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الشمس برُبْع او بالظِّلّ واذا عرفتَ الارتفاع في ايّ وقت شئتَ من النهار فٱعرف وَتَر نصف قوْس}}}
 \At{base east}{546.83pt,-168.27pt}{\hypertarget{AB01-PDF1107-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{النهار رَاجِعًا\Note{1} على الجهة المرسومة في صَدْر الكتاب في باب معرفة الأوْتار الراجعة من قِبَل القِسِيّ ثمّ}}}
 \At{base east}{548.63pt,-194.57pt}{\hypertarget{AB01-PDF1107-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{خُذْ وَتَر ارتفاع الشمس في وقت القياس فٱضرِبْه في وتر نصف قوس النهار الراجع فما بلغ فاقسِمْه على}}}
@@ -1709,7 +1710,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{120.43pt,-723.22pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{147.03pt,-743.97pt}{\hypertarget{AB01-PDF1107-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[401.40pt][s]{1) Expectandum potius erat \ArRun{الراجع}; sed ita quoque in cap. XVII, XXI et XXII legitur. Videtur}}}
 \At{base west}{120.03pt,-758.67pt}{\hypertarget{AB01-PDF1107-N02}{}{\fontsize{9.2}{11}\selectfont ergo \ArRun{حال} pronominis secundae personae esse, a verbo \ArRun{فاعرف} pendens. — 2) Cod. \ArRun{ترده}}}
-\DSource{1106}{PAG. 46}
+\DSource{1106}{PAG. 46}{صفحة ٤٦}
 \At{base}{292.88pt,-173.01pt}{\hypertarget{AB01-PDF1106-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب السابع عشر}}}
 \At{base west}{516.03pt,-173.01pt}{{\fontsize{8}{9}\selectfont f. 30,r.}}
 \At{base}{297.73pt,-220.11pt}{\hypertarget{AB01-PDF1106-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في معرفة الارتفاع من قِبَل الساعات.}}}
@@ -1733,7 +1734,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{507.63pt,-700.40pt}{\hypertarget{AB01-PDF1106-L16}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{لا عَرْضَ له فإِنَّ مَجْراه مَجْرَى الشمس في مَيْله عن معدِّل النهار الّذي هو بُعْدها عنه وأمّا ما كان}}}
 \At{west}{84.73pt,-729.71pt}{\rule{99.8pt}{0.5pt}}
 \At{base west}{110.33pt,-757.61pt}{\hypertarget{AB01-PDF1106-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cf. cap. praecedens, p. \ArRun{٤٥}, adnot. 1.}}
-\DSource{1105}{PAG. 47}
+\DSource{1105}{PAG. 47}{صفحة ٤٧}
 \At{base east}{543.23pt,-140.94pt}{\hypertarget{AB01-PDF1105-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{منها له عرض في إِحْدَى الجهتيْن فإِنَّ بُعْدَه عن معدِّل النهار يقع اقلَّ من عرضِهِ وميْلِ الجزء الّذي}}}
 \At{base east}{542.53pt,-167.55pt}{\hypertarget{AB01-PDF1105-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{هو فيه اذا جُمِعَا جَميعًا او نُقِصَ احدُهما من الآخر بَحسَب الاستحقاق. وذلك أنّ عرض الكوكب}}}
 \At{base east}{543.23pt,-194.55pt}{\hypertarget{AB01-PDF1105-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{يخرُج من قوس نجوز\Note{1} على قُطْبَيْ فلك البروج وموضِع الكوكب في الطول والعرض وبُعْدُه عن مُعَدِّل}}}
@@ -1765,7 +1766,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{116.83pt,-724.35pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{141.63pt,-745.35pt}{\hypertarget{AB01-PDF1105-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[399.60pt][s]{1) Cod. \ArRun{يجوز} — 2) Deest in cod. — 3) Cod. \ArRun{فخرج} — 4) Cod. \ArRun{فيها} — 5) Cod. \ArRun{ذوات} —}}}
 \At{base west}{115.03pt,-759.45pt}{\hypertarget{AB01-PDF1105-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{يلقا}}}
-\DSource{1104}{PAG. 48}
+\DSource{1104}{PAG. 48}{صفحة ٤٨}
 \At{base east}{505.83pt,-137.99pt}{\hypertarget{AB01-PDF1104-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{ثلثمائة وستّين فما حصَل من ايّ الجهتين كان\Note{1} فهو بُعْد الكوكب عن رأس الجدي. وإِن كانت اكثرَ من}}}
 \At{base east}{505.43pt,-164.59pt}{\hypertarget{AB01-PDF1104-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{تسعين الى مائة وثمانين نقصْتَها من مائة وثمانين فما بقي اخذتَّه وإِن كانت اكثرَ من مائة وثمانين الى}}}
 \At{base east}{505.43pt,-191.99pt}{\hypertarget{AB01-PDF1104-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{تمام مائتَيْن وسبعين القَيْتَ منها \Ov{قف} فما حصَل من إِحدَى الجهتين فهو بُعْد الدرجة عن رأْس}}}
@@ -1795,7 +1796,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{79.03pt,-728.38pt}{\hypertarget{AB01-PDF1104-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.50pt][s]{plebant, quam scriptor apographi, ex quo codex noster et codex Platonis orti sunt, neglegentia omisit.}}}
 \At{base west}{79.33pt,-743.49pt}{\hypertarget{AB01-PDF1104-N03}{}{\fontsize{9.2}{11}\selectfont \makebox[425.60pt][s]{Postea lector aliquis, rerum mathematicarum haud valde peritus, lacunam supplevit verbis \ArRun{نصف القطر},}}}
 \At{base west}{79.33pt,-758.59pt}{\hypertarget{AB01-PDF1104-N04}{}{\fontsize{9.2}{11}\selectfont quae codex noster et Plato inepte habent. — 3) Cod. \ArRun{ساعات}}}
-\DSource{1103}{PAG. 49}
+\DSource{1103}{PAG. 49}{صفحة ٤٩}
 \At{base east}{540.33pt,-135.55pt}{\hypertarget{AB01-PDF1103-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{عن معدِّل النهار في وَتَر عَرْض البلد فما بلغ فاقسِمْه على وتر ما يبقَى لتمام عرض البلد الى تسعين فما}}}
 \At{base east}{540.33pt,-162.15pt}{\hypertarget{AB01-PDF1103-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{حصل فاضربه في نِصْف القُطْر فما بلغ فاقسمْه على وتر ما يبقى لتمام بُعْد الكوكب عن فلك معدِّل}}}
 \At{base east}{539.63pt,-189.15pt}{\hypertarget{AB01-PDF1103-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{النهار الى تسعين فما حصَل من فلك فقوّسْه فما بلغَتِ القوس فهو اختلاف رُبْع دائرة الكوكب فان}}}
@@ -1823,7 +1824,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{541.83pt,-723.45pt}{\hypertarget{AB01-PDF1103-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{معها الكوكب في ذلك البلد فاعرفْ ما بإِزائها من درج البروج في مطالع الاقليم فما كان فهو الجزء}}}
 \At{base east}{541.13pt,-750.04pt}{\hypertarget{AB01-PDF1103-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{الّذي يطلُع معه الكوكب في ذلك البلد من ذلك البرج الّذي وقع عدد الازمان فيه. ﴿ وان اردت أن}}}
 \At{base west}{502.43pt,-772.75pt}{{\fontsize{9}{10}\selectfont\bfseries 7}}
-\DSource{1102}{PAG. 50}
+\DSource{1102}{PAG. 50}{صفحة ٥٠}
 \At{base east}{506.53pt,-138.07pt}{\hypertarget{AB01-PDF1102-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تعرف الدرجة ﴾ الّني يغيب معها ذلك الكوكب فخُذِ الازمان الّتي بإِزاء الدرجة النظيرة للدرجة}}}
 \At{base east}{505.43pt,-164.67pt}{\hypertarget{AB01-PDF1102-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الّتي تتوسَّط السماءَ مع الكوكب في ذلك الاقليم ثمّ انظُرْ فإِن كان نصف قوس نهار الكوكب اكثرَ}}}
 \At{base east}{505.43pt,-191.37pt}{\hypertarget{AB01-PDF1102-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{من نصف قوس نهار الدرجة الّتي تتوسَّط السماءَ معه فزِدْ نصف اختلاف النهارين على تلك الازمان}}}
@@ -1850,7 +1851,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{500.73pt,-699.67pt}{\hypertarget{AB01-PDF1102-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{الّتي تتوسَّط السماءَ مع الكوكب ونصف قوس نهار الكوكب والدرجة الّتي يطلُع معها الكوكب بما قد}}}
 \At{base east}{501.13pt,-725.97pt}{\hypertarget{AB01-PDF1102-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{تقدّم لك بَيَانُهُ فيما قَبْلَ هذا الباب واعرفْ مع ذلك ارتفاع الكوكب في وسط السماء وذلك بأَنْ}}}
 \At{base east}{500.43pt,-752.57pt}{\hypertarget{AB01-PDF1102-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{تأْخُذَ بُعْدَ الكوكب عن فلك معدِّل النهار فإِن كان شَماليًّا فزِدْه على ارتفاع أوّل الحَمَل في ذلك}}}
-\DSource{1101}{PAG. 51}
+\DSource{1101}{PAG. 51}{صفحة ٥١}
 \At{base east}{544.73pt,-138.78pt}{\hypertarget{AB01-PDF1101-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{البلد وإِن كان جَنوبيًّا فانقُصْه منه فما بلغ ارتفاع الحمل بَعْدَ الزيادة عليه او النقصان منه فهو ارتفاع}}}
 \At{base east}{545.73pt,-165.38pt}{\hypertarget{AB01-PDF1101-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{ذلك الكوكب في وسط السماء فمَتَى وقع ذلك اكثرَ من تسعين فانقصه من مائة وثمانين فما بقِيَ فهو}}}
 \At{base east}{545.43pt,-192.78pt}{\hypertarget{AB01-PDF1101-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.30pt}{ارتفاعه عن أُفْق الشَّمال والكوكب حِينَئذٍ في ناحية الشمال من ناحية سَمْت الرأس ثمّ اعرِفْ وَتَر}}}
@@ -1880,7 +1881,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{549.73pt,-699.68pt}{\hypertarget{AB01-PDF1101-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{على ازمان المطالع الّتي بإِزاء الجزء الّذي يطلُع معه الكوكب في الاقليم فما بلغ فاعرف به الطالع ووسط}}}
 \At{west}{122.93pt,-729.18pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{149.53pt,-756.88pt}{\hypertarget{AB01-PDF1101-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cfr. cap. XVI, pag. \ArRun{٤٥}.}}
-\DSource{1100}{PAG. 52}
+\DSource{1100}{PAG. 52}{صفحة ٥٢}
 \At{base east}{502.93pt,-140.57pt}{\hypertarget{AB01-PDF1100-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{السماء *على الرَّسْم المتقدِّم. فإِن شئتَ أن تعرف الطالع بجهة أُخْرَى فخُذْ تلك القوس الراجعة الّني}}}
 \At{base west}{510.63pt,-140.57pt}{{\fontsize{8}{9}\selectfont f. 33,v.}}
 \At{base east}{503.63pt,-168.27pt}{\hypertarget{AB01-PDF1100-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{خرجَتْ لك فتنقُصها من ازمان المطالع الّتي تتوسَّط السماءَ مع الكوكب في الفلك المستقيم اذا كان}}}
@@ -1908,7 +1909,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{508.53pt,-704.37pt}{{\fontsize{8}{9}\selectfont f. 34,r.}}
 \At{base east}{501.53pt,-730.26pt}{\hypertarget{AB01-PDF1100-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{تعلَم ذلك بجهة أُخْرَى فخُذِ الأزمان الّتي تِلقاءَ الجزء الّذي يطلُع معه الكوكب في الإِقليم وخذ}}}
 \At{base east}{500.73pt,-756.57pt}{\hypertarget{AB01-PDF1100-L21}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{الازمان الّتي تلقاءَ نظير الجزء الّذي يغيب معه الكوكب فإِن كان الجزء الّذي يتوسَّط السماء مع}}}
-\DSource{1099}{PAG. 53}
+\DSource{1099}{PAG. 53}{صفحة ٥٣}
 \At{base east}{545.03pt,-135.45pt}{\hypertarget{AB01-PDF1099-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{الكوكب في ناحية المشرق من وسط السماء فانقُص الازمان الّتي تلقاءَ الدرجة الّتي يطلُع معها الكوكب}}}
 \At{base east}{545.43pt,-161.75pt}{\hypertarget{AB01-PDF1099-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{من الازمان الّتي تلقاءَ الجزء الطالع. وإِن كانت الدرجة في ناحية المغرب من وسط السماء فانقص}}}
 \At{base east}{545.43pt,-188.35pt}{\hypertarget{AB01-PDF1099-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الازمان الّتي تلقاءَ الجزء الطالع من الازمان الّتي تلقاءَ نظير الجزء الّذي يَغيب معه الكوكب فما حصل}}}
@@ -1936,7 +1937,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{546.83pt,-695.55pt}{\hypertarget{AB01-PDF1099-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{النهار بَدَلَ ميْلِ الدرجة الّتي للشمس. واذا اردت معرفة سمت القمر فاعمَلْ ذلك ببُعْده المَرْئيّ عن}}}
 \At{west}{121.83pt,-724.25pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{147.43pt,-751.75pt}{\hypertarget{AB01-PDF1099-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cfr. cap. XVI, pag. \ArRun{٤٥}. — 2) Cod. addit \ArRun{الى} — 3) Cod. \ArRun{عن}}}
-\DSource{1098}{PAG. 54}
+\DSource{1098}{PAG. 54}{صفحة ٥٤}
 \At{base east}{505.13pt,-140.49pt}{\hypertarget{AB01-PDF1098-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{معدِّل النهار ليصِحَّ لك سَمْت القمر في دائرة الارتفاع وكذلك كلّ كوكب تُريد أن تعرِف سَمْته}}}
 \At{base east}{505.13pt,-165.69pt}{\hypertarget{AB01-PDF1098-L02}{}{\fontsize{13.8}{27}\ArBody\RLN{125.70pt}{من دائرة الأُفْق إِن شاء اللّٰه.}}}
 \At{base}{292.53pt,-216.09pt}{\hypertarget{AB01-PDF1098-L03}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الرابع والعشرون}}}
@@ -1962,7 +1963,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base}{289.08pt,-689.49pt}{\hypertarget{AB01-PDF1098-L18}{}{\fontsize{15.5}{18.6}\ArBody\RL{وما يتوسَّط السماءَ معه من درج البروج.}}}
 \At{base east}{479.13pt,-729.38pt}{\hypertarget{AB01-PDF1098-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{401.00pt}{قال فإِن اردتَّ أن تعلَم الجزء الّذي فيه الكوكب وعرض الكوكب من قِبَل بُعْده عن فلك}}}
 \At{base east}{502.23pt,-755.69pt}{\hypertarget{AB01-PDF1098-L20}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{معدّل النهار وما يتوسَّط السماء معه اذا كان ذلك معلومًا بقياس ارتفاع الكوكب في وسط السماء والدرجة}}}
-\DSource{1097}{PAG. 55}
+\DSource{1097}{PAG. 55}{صفحة ٥٥}
 \At{base east}{549.03pt,-138.17pt}{\hypertarget{AB01-PDF1097-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{التي تتوسَّط السماء معه او بقياسه عند الأُفْق وذلك أنَّ الكوكب اذا أُخِذ ارتفاعه في وسط السماء}}}
 \At{base east}{549.33pt,-164.87pt}{\hypertarget{AB01-PDF1097-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.60pt}{وعُرِفَ فَضْل ما بينه وبين ارتفاع رأْس الحَمَل في ذلك البلد كان ذلك هو بُعْده عن معدِّل النهار}}}
 \At{base east}{549.73pt,-191.47pt}{\hypertarget{AB01-PDF1097-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{في الجهة الّتي تتَّفِقُ فيها لأَنَّه اذا كان الارتفاع اكثرَ من ارتفاع اوّل الحَمَل كان البُعْد في الشَّمال ومتى}}}
@@ -1992,7 +1993,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{547.23pt,-699.07pt}{\hypertarget{AB01-PDF1097-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.00pt}{أَعْني من وَرَائها او من أَمامها بمطالع الفلك المستقيم فما حصل فاقسِمْه على نصف القطر فما خرج فقَوِّسْه}}}
 \At{west}{121.83pt,-727.32pt}{\rule{99.7pt}{0.5pt}}
 \At{base west}{146.73pt,-755.97pt}{\hypertarget{AB01-PDF1097-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{يتهى} — 2) Cod. \ArRun{الاول} — 3) Cod. \ArRun{اخرى}}}
-\DSource{1096}{PAG. 56}
+\DSource{1096}{PAG. 56}{صفحة ٥٦}
 \At{base east}{500.43pt,-141.71pt}{\hypertarget{AB01-PDF1096-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{فما بلغَتِ القوس فهو اختلاف الكوكب فاحفَظْه ثمّ انظُرْ فإِن كان الجزء الّذي يتوسَّط السماء مع}}}
 \At{base east}{500.43pt,-168.31pt}{\hypertarget{AB01-PDF1096-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{الكوكب فيما بين اوّل السَّرَطان الى آخِر القَوْس وكان بُعْد الكوكب عن معدِّل النهار شَماليًّا فانقصِ}}}
 \At{base east}{499.73pt,-196.41pt}{\hypertarget{AB01-PDF1096-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{اختلاف الكوكب من ازمان مطالع الجزء الّذي يتوسَّط السماء مع الكوكب في الفلك المستقيم وإِن}}}
@@ -2022,7 +2023,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{495.73pt,-705.81pt}{\hypertarget{AB01-PDF1096-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الى تسعين فما حصل فقوّسْه فما بلغَتِ القوس نظرتَ فإِن كان اكثرَ من ميل الدرجة الّتي وجدتَّ فيها}}}
 \At{west}{70.73pt,-732.06pt}{\rule{101.9pt}{0.5pt}}
 \At{base west}{97.03pt,-760.90pt}{\hypertarget{AB01-PDF1096-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{والدرجه} — 2) Deest in codice.}}
-\DSource{1095}{PAG. 57}
+\DSource{1095}{PAG. 57}{صفحة ٥٧}
 \At{base east}{545.43pt,-136.49pt}{\hypertarget{AB01-PDF1095-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{الكوكب فانقُصْ منها ميل تلك الدرجة. وإِن كانت القوس هي الاقلُّ *فانقصْها من ميل تلك الدرجة}}}
 \At{base east}{114.63pt,-136.49pt}{{\fontsize{8}{9}\selectfont f. 36,v.}}
 \At{base east}{545.73pt,-163.49pt}{\hypertarget{AB01-PDF1095-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{فما حصل بعد الزيادة او النقصان فهو عرض الكوكب. فإِن اردتَّ أن تعرِف جهة العرض نظرتَ فإِن}}}
@@ -2052,7 +2053,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{120.73pt,-718.63pt}{\rule{100.1pt}{0.5pt}}
 \At{base west}{147.43pt,-739.49pt}{\hypertarget{AB01-PDF1095-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[400.30pt][s]{1) Cod. \ArRun{الكوكب} — 2) Cod. \ArRun{تقع} — 3) Cod. \ArRun{كرى او بسيط} — 4) Cod. \ArRun{و} pro \ArRun{ف} — 5) Cod. \ArRun{النقطتين} —}}}
 \At{base west}{120.43pt,-753.59pt}{\hypertarget{AB01-PDF1095-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{خط}}}
-\DSource{1094}{PAG. 58}
+\DSource{1094}{PAG. 58}{صفحة ٥٨}
 \At{base east}{504.33pt,-137.99pt}{\hypertarget{AB01-PDF1094-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{ومعرفة خطّ \Ov{ا ط} وقوس \Ov{ا ط} يكون بأَنْ تُخْرِجَ خطًّا من نقطة \Ov{ط} موازِيًا لخطّ \Ov{ب ا} وهو خطّ \Ov{ط ه} ومن}}}
 \At{base east}{504.73pt,-164.99pt}{\hypertarget{AB01-PDF1094-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{نقطة \Ov{ز} الّتي هي القطْب خطًّا الى نصف خطّ \Ov{ب ا} وهو خطّ \Ov{ز ج} وتَرْسُمَ على موضعه الّذي يقْطَع}}}
 \At{base east}{504.73pt,-191.19pt}{\hypertarget{AB01-PDF1094-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{فيه خطّ \Ov{ط ه} عَلامةَ \Ov{م} فقد صار مُرَبَّع \Ov{ط ب ا ه} ذا اربعة اضلاع ضِلْعَا \Ov{ب ا} و\Ov{ط ه} منه مُتَوازيانِ و\Ov{ط ب}}}}
@@ -2091,7 +2092,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{107.83pt,-728.38pt}{\hypertarget{AB01-PDF1094-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.50pt][s]{1) Verba uncis inclusa videntur additio imperiti lectoris; cfr. p. \ArRun{٤٨}. — 2) Locus corruptus}}}
 \At{base west}{82.23pt,-743.49pt}{\hypertarget{AB01-PDF1094-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[423.70pt][s]{videtur, ut ad versionem notavi. — 3) Desunt in cod. — 4) Cod. \ArRun{جزوا} — 5) \ArRun{دقيقه} — 6) Cod.}}}
 \At{base west}{81.93pt,-758.59pt}{\hypertarget{AB01-PDF1094-N03}{}{\fontsize{9.2}{11}\selectfont \ArRun{انهما} — 7) Cf. quae adnotavi ad versionem. — 8) Deest in cod. — 9) Cod. \ArRun{نط}}}
-\DSource{1093}{PAG. 59}
+\DSource{1093}{PAG. 59}{صفحة ٥٩}
 \At{base east}{543.23pt,-139.55pt}{\hypertarget{AB01-PDF1093-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الاضلاع وقُطْر \Ov{ط ا} معلوم ايضًا بما قد تقدَّم ذكره من معرفة الأوتار التامَّة الّتي تقع في\Note{1} هذه الاضلاع}}}
 \At{base east}{543.93pt,-166.55pt}{\hypertarget{AB01-PDF1093-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.00pt}{وإِذْ كان وتر \Ov{ط م} المنصَّف قد بانَ أنَّه \Ov{كه نح نا} فلذلك يكون خطّ \Ov{ط ه} الّذي هو وَتَر \Ov{ط ه} التامّ ضِعْف}}}
 \At{base east}{544.33pt,-193.55pt}{\hypertarget{AB01-PDF1093-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ذلك وهو \Ov{نا نز مب}. وايضًا وتر قوس \Ov{ب ا} التامّ ضِعْف \Ov{ب ج} المنصَّف وهو ستّون جزءًا وامّا وتر قوس}}}
@@ -2122,7 +2123,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{122.53pt,-708.64pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{148.53pt,-741.75pt}{\hypertarget{AB01-PDF1093-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[399.20pt][s]{1) Deest in cod. — 2) Cod. \ArRun{ه ب} — 3) Cod. \ArRun{وكان} — 4) Cod. addit \ArRun{م} — 5) Deest in cod.}}}
 \At{base west}{121.83pt,-757.25pt}{\hypertarget{AB01-PDF1093-N02}{}{\fontsize{9.2}{11}\selectfont figura, quam in versione supplevi.}}
-\DSource{1092}{PAG. 60}
+\DSource{1092}{PAG. 60}{صفحة ٦٠}
 \At{base east}{509.73pt,-140.67pt}{\hypertarget{AB01-PDF1092-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{بلغ فاقسمْه على نصف القُطْر فما حصل فاحفَظْه بعينه ثمّ خذْ قوس ذاك فما بلَغَتِ القوس فأَضْعِفْها فهي}}}
 \At{base east}{510.13pt,-167.37pt}{\hypertarget{AB01-PDF1092-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الضِلْع الثاني ثم اعرفْ وتر عرض الكوكب التامَّ على الرَّسْم الّذي أُوتِيَك في صَدْر الكتاب وهو أن}}}
 \At{base east}{510.53pt,-193.97pt}{\hypertarget{AB01-PDF1092-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{تأُخذ وتر نصف العرض المنصَّفَ فتُضْعِفه فما بلغ فهو وتر العرض التامُّ ثمّ اعرف وتر الضلع الاوّل التامَّ}}}
@@ -2152,7 +2153,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{509.03pt,-701.26pt}{\hypertarget{AB01-PDF1092-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{حصل فقوّسْه وأَضعِف القوس فما بلغ فهو بُعْد ما بين الكوكبين. ومعلوم انّه متَى كان الكوكبان معًا في}}}
 \At{base east}{509.03pt,-727.47pt}{\hypertarget{AB01-PDF1092-L23}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{درجة واحدة وكان لأحدهما فقط عرض او كان لهما جميعًا عرض في جهة واحدة او جهتين مختلفتين إِنّ}}}
 \At{base east}{508.73pt,-754.47pt}{\hypertarget{AB01-PDF1092-L24}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{الّذي بينهما في البُعْد إِنّما هو بمقدار ما بينهما من اجزاء العرض وإِذا لم يكن لأحدهما عرض فإِنَّ بُعْد ما}}}
-\DSource{1091}{PAG. 61}
+\DSource{1091}{PAG. 61}{صفحة ٦١}
 \At{base east}{538.53pt,-137.25pt}{\hypertarget{AB01-PDF1091-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{بينهما هو مقدار اجزاء الطول كائن ما كان وأكثرُ ما يُحْتاج الى\Note{1} هذا الباب في عًمل التَسْيِيرات\Note{2}}}}
 \At{base east}{540.13pt,-162.45pt}{\hypertarget{AB01-PDF1091-L02}{}{\fontsize{13.8}{27}\ArBody\RLN{47.10pt}{في المواليد.}}}
 \At{base}{323.13pt,-226.55pt}{\hypertarget{AB01-PDF1091-L03}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب السابع والعشرون}}}
@@ -2179,7 +2180,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{544.33pt,-698.44pt}{\hypertarget{AB01-PDF1091-L19}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{الاعتدال الخريفيّ لصَفاء الجوّ ونَقائه في ذلك الزمان اكثر من صفائه ونقائه في زمان الاعتدال}}}
 \At{west}{118.93pt,-730.00pt}{\rule{100.5pt}{0.5pt}}
 \At{base west}{145.63pt,-757.14pt}{\hypertarget{AB01-PDF1091-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod. — 2) Cod. \ArRun{التسيرات} — 3) Cod. \ArRun{يقول} — 4) Cod. hic \ArRun{بُرْخُس}}}
-\DSource{1090}{PAG. 62}
+\DSource{1090}{PAG. 62}{صفحة ٦٢}
 \At{base east}{509.03pt,-137.99pt}{\hypertarget{AB01-PDF1090-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الربيعيّ. وذلك انّ الشمس اذا جازت على نقطة المنقلب كانت بطيئة الحركة في الميْل واذا كان مجازها}}}
 \At{base east}{509.73pt,-164.59pt}{\hypertarget{AB01-PDF1090-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{على نقطتي الاعتدالين كانت حركتها في الميل سريعةً جِدًّا ولذلك ما اعتمد بطلميوس إِلّا\Note{1} على الأرصاد}}}
 \At{base east}{509.03pt,-191.59pt}{\hypertarget{AB01-PDF1090-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{الخريفيّة وجعل قياسه اليها وكان احد أرصاد إِبَّرْخُس الذي عمِل عليه ولم يشُكّ في حقيقته الرصْد}}}
@@ -2211,7 +2212,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{84.03pt,-720.78pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{110.33pt,-740.99pt}{\hypertarget{AB01-PDF1090-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.90pt][s]{1) Deest in cod. — 2) Cod. \ArRun{انطينش} — 3) Cod. \ArRun{خمس ماية} — 4) Cod, \ArRun{اقشورس} — 5) Cod.}}}
 \At{base west}{82.93pt,-756.09pt}{\hypertarget{AB01-PDF1090-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{اثيذوس} — 6) Cod. \ArRun{وستين سنه} — 7) Cod. \ArRun{فامبوث} — 8) Cod. \ArRun{مشرى}}}
-\DSource{1089}{PAG. 63}
+\DSource{1089}{PAG. 63}{صفحة ٦٣}
 \At{base east}{549.03pt,-136.37pt}{\hypertarget{AB01-PDF1089-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.70pt}{وسبعين سنة مصريّة ومائة واربعين يومًا ونصف وثُلْث يوم مكانَ مائة واثنين واربعين يومًا ونصف}}}
 \At{base east}{549.33pt,-163.77pt}{\hypertarget{AB01-PDF1089-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{ورُبْع يوم تجتمع من أرباع السنين المذكورة لو كانت الارباع تامّةً في السنين. فوجد الانقلاب الصيفيّ}}}
 \At{base east}{549.73pt,-189.67pt}{\hypertarget{AB01-PDF1089-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{قد تقدّم زمانُه زمانَ الربْع التامّ بيوم واحد وثُلْثَيْ يوم ورُبع يوم ونسبة هذا اليوم والثلْثَيْ\Note{1} يوم والربْع}}}
@@ -2242,7 +2243,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{129.03pt,-719.22pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{153.93pt,-739.76pt}{\hypertarget{AB01-PDF1089-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.80pt][s]{1) Cod. \ArRun{والثلثين} — 2) Deest in cod. — 3) Cod. \ArRun{يعتمد} — 4) Cod. \ArRun{يثق} — 5) Cod. \ArRun{ناحور} —}}}
 \At{base west}{126.53pt,-754.47pt}{\hypertarget{AB01-PDF1089-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. sine articulo.}}
-\DSource{1088}{PAG. 64}
+\DSource{1088}{PAG. 64}{صفحة ٦٤}
 \At{base east}{503.33pt,-132.75pt}{\hypertarget{AB01-PDF1088-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{وستّين يومًا واربع عشرة دقيقة وستًّا وعشرين ثانية بالتقريب فاذا قسمنا اجزاء دائرة الفلك الثلثمائة}}}
 \At{base east}{502.93pt,-159.75pt}{\hypertarget{AB01-PDF1088-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{والستّين على مقدار زمان السنة الموجود صارت حركة الشمس الوُسْطَى في اليوم وليلته \Ov{\AbjadZero{}} \Ov{نط} \Ov{ح}}}}
 \At{base east}{503.33pt,-188.54pt}{\hypertarget{AB01-PDF1088-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{\Ov{ك} \Ov{مو} \Ov{نو} \Ov{يد} وفي الثلثين يومًا التي هي مقدار الشهر المصريّ \Ov{كط}\Note{1} \Ov{لد} \Ov{ي} \Ov{كج} \Ov{كح} \Ov{و} \Ov{مز} وفي}}}
@@ -2270,7 +2271,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{76.83pt,-717.24pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{103.83pt,-737.55pt}{\hypertarget{AB01-PDF1088-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[397.80pt][s]{1) Cod. \ArRun{\AbjadZero{} كط} — 2) Cod. \ArRun{واحدى} — 3) Cod. \ArRun{تريد} — 4) Cod. quartum \ArRun{\AbjadZero{}} addidit. — 5) Cod. \ArRun{ل}}}}
 \At{base west}{76.83pt,-752.74pt}{\hypertarget{AB01-PDF1088-N02}{}{\fontsize{9.2}{11}\selectfont — 6) Cod. \ArRun{مب} — 7) Cod. tertium \ArRun{\AbjadZero{}} addidit. — 8) Cod. \ArRun{تهى}}}
-\DSource{1087}{PAG. 65}
+\DSource{1087}{PAG. 65}{صفحة ٦٥}
 \At{base east}{545.43pt,-138.65pt}{\hypertarget{AB01-PDF1087-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{في زمانٍ أطْوَلَ من ذلك والذي وجدناه بالرصد بحَسَب الاجتهاد يكون مسيرها الحقيقيّ الذي يُرَى}}}
 \At{base east}{545.03pt,-165.65pt}{\hypertarget{AB01-PDF1087-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{بالقياس في مائة وستّة وثمانين يومًا واربع عشرة ساعة معتدلة ونصف وربع ساعة بالتقريب. فتبيَّن بما}}}
 \At{base east}{545.73pt,-192.35pt}{\hypertarget{AB01-PDF1087-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.50pt}{ذكرنا انّ نقطة بُعْدها الابعد في هذا النصف المذكور ثمّ رصدنا فوجدناها تقطَع من اوّل الحًمل الى}}}
@@ -2302,7 +2303,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{509.23pt,-776.25pt}{{\fontsize{9}{10}\selectfont\bfseries 9}}
 \At{west}{124.73pt,-729.44pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{150.63pt,-757.14pt}{\hypertarget{AB01-PDF1087-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{ض} — 2) Cod. \ArRun{وينفذه}}}
-\DSource{1086}{PAG. 66}
+\DSource{1086}{PAG. 66}{صفحة ٦٦}
 \At{base east}{503.63pt,-138.53pt}{\hypertarget{AB01-PDF1086-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{\Ov{لا ك ل ض م س} من الفلك الخارج مقدار ما يفضَل الشمس من دائرة الفلك الخارج بمسيرها الأَوْسَط}}}
 \At{base east}{504.03pt,-164.83pt}{\hypertarget{AB01-PDF1086-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{فيما بين اوّل الحمل الى اوّل الميزان وهو كما قد تقدّم ذكره \Ov{قفج} جزءًا و\Ov{نو} دقيقة و\Ov{ب} ثانية وقوس}}}
 \At{base east}{503.63pt,-192.53pt}{\hypertarget{AB01-PDF1086-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{\Ov{ك ل ض م} يكون نصف دائرة الفلك الخارج وهي \Ov{قف} جزءًا فتبقَى كلّ واحدة من قوسيْ \Ov{ك ل} و\Ov{س م}}}}
@@ -2332,7 +2333,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{502.93pt,-701.23pt}{\hypertarget{AB01-PDF1086-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{\Ov{ب ط} من فلك البروج التي بمعرفتها تكون قوس \Ov{ط ا} الباقيةُ معلومةَ القَدْر وذلك انّ نقطة \Ov{ع} هي نقطة}}}
 \At{west}{80.13pt,-730.57pt}{\rule{99.7pt}{0.5pt}}
 \At{base west}{104.93pt,-758.12pt}{\hypertarget{AB01-PDF1086-N01}{}{\fontsize{9.2}{11}\selectfont 1) Littera \ArRun{ض} omissa est in cod. — 2) Deest \ArRun{ض} in cod.}}
-\DSource{1085}{PAG. 67}
+\DSource{1085}{PAG. 67}{صفحة ٦٧}
 \At{base east}{550.13pt,-136.00pt}{\hypertarget{AB01-PDF1085-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.30pt}{البُعْد الابعد من الفلك الخارج الشمسيّ لأنّه لمّا اخرجنا خطّ \Ov{ه ز} الذي يجوز على المركزين وانفذناه}}}
 \At{base east}{550.43pt,-162.70pt}{\hypertarget{AB01-PDF1085-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{الى فلك البروج قطع دائرة \Ov{ك ل م ن} على نقطة \Ov{ع} وفلك البروج على نقطة \Ov{ط} فنُريد انْ نعلَم ما نسبة}}}
 \At{base east}{551.13pt,-189.70pt}{\hypertarget{AB01-PDF1085-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{427.30pt}{خطّ \Ov{ه ز} الى خطّ \Ov{ه ط} الذي هو نصف القُطْر ومقدار قوس \Ov{ب ط} من فلك البروج ولانّه قد تَبَيَّنَ انّ}}}
@@ -2383,7 +2384,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{554.73pt,-723.90pt}{\hypertarget{AB01-PDF1085-L23}{}{\fontsize{13.8}{27}\ArBody\RLN{207.90pt}{بيّن بطلميوس واوضح أنّ الحركات المختلِفة تُرَى}}}
 \At{west}{130.13pt,-737.61pt}{\rule{100.4pt}{0.5pt}}
 \At{base west}{155.73pt,-754.11pt}{\hypertarget{AB01-PDF1085-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{يفذ} — 2) Deest in cod. — 3) Deest in cod.}}
-\DSource{1084}{PAG. 68}
+\DSource{1084}{PAG. 68}{صفحة ٦٨}
 \At{base east}{503.63pt,-136.19pt}{\hypertarget{AB01-PDF1084-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{وتُظَنّ على جهتين احداهما ان يُتوهّم أنّ للكوكب فلكًا مركزه مركز فلك البروج وعلى هذا الفلك}}}
 \At{base east}{504.03pt,-162.79pt}{\hypertarget{AB01-PDF1084-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{فلك آخر معلَّق عليه يجري مركره على دائرة هذا الفلك ويدور عليه ويكون هذا الفلك الثاني فلكًا}}}
 \At{base east}{503.63pt,-189.79pt}{\hypertarget{AB01-PDF1084-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{صغيرًا غير مُحيط بالارض ويكون الفلك الكبير هو الذي يُدير مركز هذا الفلك الصغير الى توالي}}}
@@ -2414,7 +2415,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{106.33pt,-725.78pt}{\hypertarget{AB01-PDF1084-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.60pt][s]{1) Cod. \ArRun{التاليه} — 2) Cod. \ArRun{من} — 3) Cod. \ArRun{ط ز ع}. In figura codicis et Platonis desunt punctum \ArRun{ن}}}}
 \At{base west}{79.73pt,-740.99pt}{\hypertarget{AB01-PDF1084-N02}{}{\fontsize{9.2}{11}\selectfont \makebox[425.50pt][s]{lineaque \ArRun{ن ع}; punctum \ArRun{ع} autem ponitur loco quo epicyclus \ArRun{ز ط} secat eclipticam. — 4) Deest in}}}
 \At{base west}{80.13pt,-756.09pt}{\hypertarget{AB01-PDF1084-N03}{}{\fontsize{9.2}{11}\selectfont cod. — 5) Cod. addit \ArRun{شس وتلك}}}
-\DSource{1083}{PAG. 69}
+\DSource{1083}{PAG. 69}{صفحة ٦٩}
 \At{base east}{546.83pt,-133.51pt}{\hypertarget{AB01-PDF1083-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{\Ov{ا ب ج د} ثلثمائة\Note{1} وستّين جزءًا. ونفرِض بَعْدَ ذلك قوس \Ov{ط ز} التي بين الشمس وبين نقطة البُعْد الابعد}}}
 \At{base east}{547.23pt,-160.11pt}{\hypertarget{AB01-PDF1083-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{من فلك التدوير ثلثين جزءًا بالمقدار الذي به فلك التدوير \Ov{شس} ونُخرج خطّ \Ov{ه ز} في هذا الشَّكْل}}}
 \At{base east}{547.53pt,-187.51pt}{\hypertarget{AB01-PDF1083-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{ونطلب وُجود قوس خطّ\Note{2} \Ov{ز م} التي هي اختلاف حركة الشمس هناك وقد كان تَبَيَّنَ انّ خطّ \Ov{ه ا}}}}
@@ -2446,7 +2447,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{125.13pt,-717.21pt}{\rule{84.6pt}{0.5pt}}
 \At{base west}{153.13pt,-737.61pt}{\hypertarget{AB01-PDF1083-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.20pt][s]{1) Deest in cod. — 2) Deest in cod. — 3) Cod. \ArRun{ط ه ز} — 4) Deest in cod. — 5) Cod. \ArRun{ز ط} —}}}
 \At{base west}{124.73pt,-752.71pt}{\hypertarget{AB01-PDF1083-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{ه ز} — 7) Cod. \ArRun{انه} — 8) Cod. \ArRun{ح ب ق} — 9) Cod. \ArRun{م ح}}}
-\DSource{1082}{PAG. 70}
+\DSource{1082}{PAG. 70}{صفحة ٧٠}
 \At{base east}{507.63pt,-140.31pt}{\hypertarget{AB01-PDF1082-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.40pt}{\Ov{ق} التي هي البعد الابعد مائة وخمسين جزءًا فتبقى قوس \Ov{ي ح} التي من موضع الشمس الى نقطة البعد}}}
 \At{base east}{507.93pt,-167.31pt}{\hypertarget{AB01-PDF1082-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{الاقرب ثلثين جزءًا ايضًا ونُخرج خطّ \Ov{ه ح} وعَمود \Ov{ح ك} فبَيِّن ايضًا انّ مثلَّث \Ov{ب ك ح} ومثلَّث \Ov{ح ك ه}}}}
 \At{base east}{508.73pt,-192.91pt}{\hypertarget{AB01-PDF1082-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{كلّ واحد منهما قائم الزاوية وكلّ واحد من ضِلْعَيْ \Ov{ب ح} و\Ov{ب ه} معلوم امّا \Ov{ب ح} فإِنّه نصف قطر فلك}}}
@@ -2493,7 +2494,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{87.63pt,-723.00pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{111.73pt,-745.11pt}{\hypertarget{AB01-PDF1082-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.60pt][s]{1) Cod. \ArRun{البروج} — 2) Deest in cod. — 3) Deest in cod. — 4) Cod. \ArRun{قوسا} — 5) Cod. \ArRun{ف ب} —}}}
 \At{base west}{85.53pt,-760.61pt}{\hypertarget{AB01-PDF1082-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{واربع دقايق} — 7) Cod. \ArRun{التاليه}}}
-\DSource{1081}{PAG. 71}
+\DSource{1081}{PAG. 71}{صفحة ٧١}
 \At{base east}{549.03pt,-137.19pt}{\hypertarget{AB01-PDF1081-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{الشمس من الفلك الخارج المركز بدئًا نقطة \Ov{م} وقوس \Ov{ز م} *التي قد تحرّكت الشمس في الفلك الخارج}}}
 \At{base east}{117.93pt,-137.19pt}{{\fontsize{8}{9}\selectfont f. 46,v.}}
 \At{base east}{550.43pt,-163.89pt}{\hypertarget{AB01-PDF1081-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.90pt}{ثلثين جزءًا فزاوية \Ov{ز ط م}\Note{1} تكون ايضًا ثلثين جزءًا وخطّ \Ov{ه ط} الذي بين المركزين فقد كان تَبَيَّنَ انّه جزءان}}}
@@ -2525,7 +2526,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{123.63pt,-720.09pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{151.03pt,-740.99pt}{\hypertarget{AB01-PDF1081-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[398.90pt][s]{1) Cod. \ArRun{ز ط} — 2) Cod. \ArRun{ه ا} — 3) Cod. addit \ArRun{ايضا} — 4) Deest in cod. — 5) Cod. \ArRun{ثانيه} —}}}
 \At{base west}{123.63pt,-755.69pt}{\hypertarget{AB01-PDF1081-N02}{}{\fontsize{9.2}{11}\selectfont 6) Cod. \ArRun{ا د} — 7) Cod. \ArRun{ط د ح} — 8) Cod. \ArRun{ط س} — 9) Cod. \ArRun{خط د}}}
-\DSource{1080}{PAG. 72}
+\DSource{1080}{PAG. 72}{صفحة ٧٢}
 \At{base east}{505.13pt,-141.10pt}{\hypertarget{AB01-PDF1080-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.20pt}{الذي هو عَمود \Ov{ه س} ثلثون جزءًا ايضًا بالمقدار الذي به يكون خطّ \Ov{ه ط} ستّين جزءًا وهو نصف قطر}}}
 \At{base east}{505.13pt,-168.10pt}{\hypertarget{AB01-PDF1080-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{هذه الدائرة وامّا بالمقدار الذي به يكون خطّ \Ov{ط ه} جزءَين واربع دقائق ونصفًا وربعًا فبه يكون عمود}}}
 \At{base east}{505.13pt,-195.81pt}{\hypertarget{AB01-PDF1080-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.80pt}{\Ov{ه س} جزءًا ودقيقتين واثنتين وعشرين ثانية ونصفًا ولذلك يبقى خطّ \Ov{س ط} لتمام اضلاع المثلَّث جزءًا وثماني}}}
@@ -2569,7 +2570,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{503.63pt,-705.90pt}{\hypertarget{AB01-PDF1080-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.30pt}{وتر جُمْلة التعديل المنصَّف فما بلغ فاقسِمْه على نصف القطر فما حصَل لوتر تمام الاجزاء فزِدْه على}}}
 \At{west}{80.13pt,-732.90pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{105.63pt,-761.71pt}{\hypertarget{AB01-PDF1080-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. tantum \ArRun{جزؤ} habet (1°). — 2) Cod. \ArRun{منهم}}}
-\DSource{1079}{PAG. 73}
+\DSource{1079}{PAG. 73}{صفحة ٧٣}
 \At{base east}{549.03pt,-141.03pt}{\hypertarget{AB01-PDF1079-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.10pt}{الستّين\Note{1} التي هي نصف القُطْر فما بلغ فاضرِبْه في مثله وزِدْ عليه ما يحصُل لوتر الاجزاء مضروبًا في}}}
 \At{base east}{549.73pt,-167.73pt}{\hypertarget{AB01-PDF1079-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{مثله وخُذْ جِذْر ما اجتمع فاحفَظْه. ثمّ عُدْ الى ما حصَل لتلك الاجزاء ايضًا فاضربْه في نصف القطر}}}
 \At{base east}{549.73pt,-194.73pt}{\hypertarget{AB01-PDF1079-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{واقسِمْه على الجذر الذي حفِظتَّ فإِن كانت الاجزاء التي تعمَل بها اكثرَ من تسعين فأَلْقِ منها تسعين}}}
@@ -2597,7 +2598,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{513.93pt,-778.23pt}{{\fontsize{9}{10}\selectfont\bfseries 10}}
 \At{west}{128.73pt,-732.02pt}{\rule{99.7pt}{0.5pt}}
 \At{base west}{155.33pt,-759.23pt}{\hypertarget{AB01-PDF1079-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. sine articulo. — 2) Cod. \ArRun{ب ه مه} — 3) Cod. \ArRun{و يه} — 4) Cod. \ArRun{يط} — 5) Cod. \ArRun{كط}}}
-\DSource{1078}{PAG. 74}
+\DSource{1078}{PAG. 74}{صفحة ٧٤}
 \At{base east}{505.13pt,-141.81pt}{\hypertarget{AB01-PDF1078-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{يطلُع من ازمان معدِّل النهار ايضًا مع التسع والخمسين الدقيقة التي تسيرها الشمس بحركتها الوُسْطَى في}}}
 \At{base east}{505.13pt,-168.41pt}{\hypertarget{AB01-PDF1078-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{اليوم والليلة. واليوم الواحد المختلف مع ليلته هو الذي تطلُع ازمان معدّل النهار الثلثمائة والستّون كلّها}}}
 \At{base east}{505.13pt,-195.10pt}{\hypertarget{AB01-PDF1078-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.60pt}{مع زيادة ما يطلُع مع مسير الشمس المختلف في اليوم والليلة الذي يقع الاضطرار عليه انّه\Note{1} إِمَّا اكثر}}}
@@ -2627,7 +2628,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{505.43pt,-703.71pt}{\hypertarget{AB01-PDF1078-L22}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الحقيقيّة التي تُرَى فيها في عشرين جزءًا منه والى هذا اليوم بليلته تَقِيس باقِيَ الايّام من السنة في}}}
 \At{west}{81.93pt,-732.40pt}{\rule{101.5pt}{0.5pt}}
 \At{base west}{109.63pt,-759.90pt}{\hypertarget{AB01-PDF1078-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod. — 2) Cod. addit \ArRun{معدل}}}
-\DSource{1077}{PAG. 75}
+\DSource{1077}{PAG. 75}{صفحة ٧٥}
 \At{base east}{550.83pt,-137.01pt}{\hypertarget{AB01-PDF1077-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.70pt}{هذا الكتاب. ﴿ قال ﴾ فاذا اردتَّ انْ تحوِّل الايّام المختلفة فتنقُلها الى الايّام الوسطى التي بها}}}
 \At{base east}{551.53pt,-163.61pt}{\hypertarget{AB01-PDF1077-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.40pt}{تَسْتَخْرِج الحركات الوسطى من الجداول فخُذْ ما بين موضع الشمس الاوّل الاوسط المفروض وبين}}}
 \At{base east}{551.93pt,-190.31pt}{\hypertarget{AB01-PDF1077-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{موضعها الثاني الذي تسير اليه بالمسير الاوسط ايضًا فما كان من الاجزاء فاحفَظْه ثمّ خُذْ ايضًا ما بين}}}
@@ -2655,7 +2656,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base west}{563.53pt,-644.61pt}{{\fontsize{8}{9}\selectfont 20}}
 \At{west}{132.33pt,-726.81pt}{\rule{101.1pt}{0.5pt}}
 \At{base west}{160.73pt,-755.11pt}{\hypertarget{AB01-PDF1077-N01}{}{\fontsize{9.2}{11}\selectfont 1) Deest in cod.}}
-\DSource{1076}{PAG. 76}
+\DSource{1076}{PAG. 76}{صفحة ٧٦}
 \At{base}{287.83pt,-167.75pt}{\hypertarget{AB01-PDF1076-L01}{}{\fontsize{21.0}{25.2}\ArBody\RL{الباب الموفي ثلثين}}}
 \At{base west}{512.13pt,-167.75pt}{{\fontsize{8}{9}\selectfont f. 50,r.}}
 \At{base}{293.78pt,-217.25pt}{\hypertarget{AB01-PDF1076-L02}{}{\fontsize{15.5}{18.6}\ArBody\RL{في صفة افلاك القمر واختلاف حركاته وزيادة ضَوْئه ونُقْصَانه وعِلَل الكُسُوفين وابعاد النَيِّرين}}}
@@ -2684,7 +2685,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{81.93pt,-720.04pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{109.23pt,-739.95pt}{\hypertarget{AB01-PDF1076-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.40pt][s]{1) Supplevi ex coniectura. In codice tantum pars superior litterarum \ArRun{ال الا} legitur. — 2) Cod.}}}
 \At{base west}{81.93pt,-755.14pt}{\hypertarget{AB01-PDF1076-N02}{}{\fontsize{9.2}{11}\selectfont \ArRun{العقدتين} — 3) Cod. \ArRun{الذى}}}
-\DSource{1075}{PAG. 77}
+\DSource{1075}{PAG. 77}{صفحة ٧٧}
 \At{base east}{550.83pt,-133.65pt}{\hypertarget{AB01-PDF1075-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الشمس الاوسط ولذلك يقَعُ مركز فلك التدوير على نقطة البعد الابعد مَرَّتَيْن في الشَّهْر القمريّ عند}}}
 \At{base east}{550.83pt,-160.25pt}{\hypertarget{AB01-PDF1075-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{423.00pt}{الاجتماع الاوسط مرّةً وعند المقابلة أُخْرَى والقمر يتحرّك على دائرة فلك التدوير في اليوم قريبًا من ثلث}}}
 \At{base east}{551.13pt,-187.25pt}{\hypertarget{AB01-PDF1075-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.60pt}{عشرة درجة واربع دقائق ويبتدئ من نقطة البعد الابعد التي تُرَى على مركز الفلك الخارج الى خِلاف}}}
@@ -2736,7 +2737,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{base east}{552.23pt,-722.25pt}{\hypertarget{AB01-PDF1075-L23}{}{\fontsize{13.8}{27}\ArBody\RLN{193.50pt}{\Ov{ا م ف} مخطوطة ببُعْد \Ov{ا ز} ونفرِض قوس \Ov{ا م}}}}
 \At{west}{125.83pt,-730.85pt}{\rule{100.8pt}{0.5pt}}
 \At{base west}{152.43pt,-751.75pt}{\hypertarget{AB01-PDF1075-N01}{}{\fontsize{9.2}{11}\selectfont 1) Cod. \ArRun{من} — 2) Cod. \ArRun{فتمثل}}}
-\DSource{1074}{PAG. 78}
+\DSource{1074}{PAG. 78}{صفحة ٧٨}
 \At{base east}{500.03pt,-140.27pt}{\hypertarget{AB01-PDF1074-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{حركة مركز فلك التدوير من نقطة \Ov{ا} التي هي نقطة البعد الابعد وموضع الشمس الى نقطة \Ov{م} كَمْ شِئْنا}}}
 \At{base east}{500.03pt,-166.87pt}{\hypertarget{AB01-PDF1074-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{425.10pt}{ونتّخِذ نقطة \Ov{م}\Note{1} مركزًا لفلك التدوير ونُدير عليه دائرةً لفلك التدوير عليها \Ov{ح ط ض ك}\Note{2} ونُخْرِج خطَّيْ}}}
 \At{base east}{500.03pt,-193.87pt}{\hypertarget{AB01-PDF1074-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.80pt}{\Ov{ه م ط} و\Ov{ز م ح} فتكون نقطة \Ov{ط} من فلك التدوير موضع البُعْد الابعد الذي يُرَى من مركز نقطة \Ov{ه} التي}}}
@@ -2767,7 +2768,7 @@ marginibus stant ubi impressi sunt. Haec transcriptio a nullo homine recognita e
 \At{west}{79.33pt,-724.51pt}{\rule{101.2pt}{0.5pt}}
 \At{base west}{106.73pt,-744.26pt}{\hypertarget{AB01-PDF1074-N01}{}{\fontsize{9.2}{11}\selectfont \makebox[396.40pt][s]{1) Deest in cod. — 2) Aliquid fortasse excidit in archetypo ex quo orti sunt codex noster et}}}
 \At{base west}{79.33pt,-759.47pt}{\hypertarget{AB01-PDF1074-N02}{}{\fontsize{9.2}{11}\selectfont Platonis versio. — 3) Cod. \ArRun{ك ن} — 4) Cod. \ArRun{وهو} — 5) Cod. sine articulo.}}
-\DSource{1073}{PAG. 79}
+\DSource{1073}{PAG. 79}{صفحة ٧٩}
 \At{base east}{550.83pt,-135.69pt}{\hypertarget{AB01-PDF1073-L01}{}{\fontsize{13.8}{27}\ArBody\RLJ{422.30pt}{الذي يُرَى فيه من فلك البروج فيكون عند ذلك ما بين موضع القمر بمَسِيره الاوسط وبين الجزء}}}
 \At{base east}{551.13pt,-162.29pt}{\hypertarget{AB01-PDF1073-L02}{}{\fontsize{13.8}{27}\ArBody\RLJ{426.20pt}{المقابل لجزء الشمس الحقيقيّ هو اختلاف حركة القمر المُفْرَد بحَسَب موضع القمر من فلك التدوير}}}
 \At{base east}{551.93pt,-188.99pt}{\hypertarget{AB01-PDF1073-L03}{}{\fontsize{13.8}{27}\ArBody\RLJ{424.50pt}{ويصير لذلك جميع هذا الاختلاف المفرد معلومًا. وقد رصَدْنا نحن ايضًا كُسوفات قمريّة كثيرة وقَفْنا}}}
