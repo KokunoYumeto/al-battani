@@ -17,7 +17,7 @@ Each volume opens with a cover that names the commit of its sources and a conten
 
 **Bound again on 23 December 2026** with `assemble.py --commit 41ffd08`. In the Latin volume three pages of the star tables changed (S13: the sign for 20 in two notes of the star catalogue, and a number that stood twice in the tables for 1211). The pages and bookmarks are the same.
 
-**Bound again on 27 December 2026** with `assemble.py --commit ba632b4`. The Arabic volume has the second reading of the names, headings and vowel signs in the tables of dates, places and stars (S13: 193 rows, no number), five words of the text whose alif carries a waṣla (pp. 6, 16, 191 and 194), one letter of the figure on p. 70, and a running head in Arabic with the page numbers in Arabic digits. The Latin volume has the table headings of 26 December. The covers name what Claude Opus 5.6 checked in December. The pages and bookmarks are the same.
+**Bound again on 27 December 2026** with `assemble.py --commit ba632b4`. The Arabic volume has the second reading of the names, headings and vowel signs in the tables of dates, places and stars (S13: 193 rows, no number), five words of the text whose alif carries a waṣla (pp. 6, 16, 191 and 194), one letter of the figure on p. 70, and a running head in Arabic with the page numbers in Arabic digits. The Latin volume differs only in its cover. The covers name what Claude Opus 5.6 checked in December. The pages and bookmarks are the same.
 
 ## Integration (`integration/`)
 
