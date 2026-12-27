@@ -15,13 +15,13 @@
    "S03": "b899b124f012332806e7484df6a7693e883372be5bf50d6a71ce5b17e3071f75",
    "S04": "5a14ee05c60fdc147cf321bb97e645f78b5f96cae4af894d77ef88b3c450927a",
    "S05": "513061b289eb32bf649ed12a3027fbd95ff19c71be87b6409ba56a988c935c53",
-   "S06": "7f23f1ad46a7565550ec60404f97bd6fef509e48123297c6ec1bf8d95acd7da4",
+   "S06": "5a8490fb28747a752cbb6c1d8dcafd153ab3f5338947628ac27f5d0b9072dabf",
    "S07": "dee3205576e32d8a97e05a8821d69779105fe49ae3d6e966cbf6aa721183aa4e",
    "S09": "666e49effe67f8ab6a398e30de31d27ffd48556d5eddde4ef7410f050d233048",
-   "S10": "ed2f0c64ff0171c42c11023c2f2ba430fe920f557d3aca90abe7302a74f4cdd8",
-   "S11": "4df2aa2d169f7aed874e1f31256a5f0317ab8b008af53d7e75f5129fcb519b9a",
-   "S12": "953a77f4e7fc4d6c181680111135db04864051561e1d47f82c60b960161d25ed",
-   "S13": "802890fb07d23ddb4d07230e545ab1689f8e46f93db042e2a9bcd654b37083ce",
+   "S10": "a22a24fd834b928f2bd5f48b6d94948415769f915a4b37ef9c0b918c49b38d45",
+   "S11": "9c34013c99abc9f0139286b29fd9d641c4a2bd0bdf3f9e4bc14f40e8b7734251",
+   "S12": "0ba55ce69206b8e50dad53ec174a8277ef24159ef0cc2d29aa31331aaaad91c2",
+   "S13": "af4be767d61c8c60eb24304b7bab0194886b016d43316b98fa79eb2bf1cf8c4e",
    "S14": "6282b290b2f30f3c8b1750814f5e484ff93d20ab39caa52f9e26c2abd38fb6a4",
    "S15": "28c5cbea5d624245f3d04f7b9253ed0fa4b1e18f990ac99c75a5f9850980125b"
   }
@@ -54,16 +54,16 @@
    "file": "S16/assembly/AB01_Latin_Nallino_edition.pdf",
    "pages": 874,
    "bookmarks": 697,
-   "sha256": "c21dca7140fb00a3be915a997e9f346c0696a9ac735af3d14d44a3fb73f8dfab",
-   "sources_at_commit": "41ffd081f4ea948d4a95da0eb3591d64f7a7a571",
+   "sha256": "f499a74f1cf71ac4d3b728fee310176790825ac54fe4322ada2a44b6418cea22",
+   "sources_at_commit": "ba632b4c956e32d4e483c5cf6c6b5822fd30f849",
    "build": "deterministic; built twice, byte-identical"
   },
   {
    "file": "S16/assembly/AB01_Arabic_edition.pdf",
    "pages": 290,
    "bookmarks": 244,
-   "sha256": "830f50dcdcd0dbf2d88ee98b9b82d7b6ce327216c3a41f806c62988cb95a9e84",
-   "sources_at_commit": "41ffd081f4ea948d4a95da0eb3591d64f7a7a571",
+   "sha256": "3f928d0b770dfb81faf0453e94fbaf5f7792e851875b79994af3fef85ba48006",
+   "sources_at_commit": "ba632b4c956e32d4e483c5cf6c6b5822fd30f849",
    "build": "deterministic; built twice, byte-identical"
   }
  ],
