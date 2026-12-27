@@ -21,6 +21,7 @@
 \newcount\Sc@cnt
 \newcommand{\RtoL}[1]{\leavevmode{\GS@rtltrue\beginR#1\endR}}
 \newcommand{\AR}[1]{\leavevmode{\ScaleText{1.14}\GlyphFace{AR}\GS@rtltrue\beginR#1\GS@flush\endR}}
+\newcommand{\InL}[1]{\LR{\ScaleText{.8772}\mbox{#1}}}
 \newcommand{\Wd}[2]{\leavevmode\begingroup\GlyphFace{#1}\ifcsname GS@u@#1@\detokenize{#2}\endcsname\edef\GS@word{\csname GS@u@#1@\detokenize{#2}\endcsname}\else\def\GS@word{#2}\fi\GS@flush\endgroup}
 \newcommand{\WK}[3]{\expandafter\gdef\csname GS@u@#1@\detokenize{#2}\endcsname{#3}}
 \newcommand{\Gr}[1]{{\fontencoding{LGR}\selectfont\hyphenchar\font=-1 #1}}
@@ -48,7 +49,7 @@
 \def\ps@zij{\def\@oddhead{\HeadLine{\HereName\enspace\textcolor{Hairline}{/}\enspace\Cur\UnMarks}{\Go{contents}{Contents}\quad\textcolor{Hairline}{\textbar}\enspace Arabic p.~\Cur\ArMarks\OtherLinks{\Cur\ArMarks}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
 \def\ps@zijfirst{\ps@zij\def\@oddhead{\FirstPagetrue\HeadLine{\HereName}{\Go{contents}{Contents}}}}
 \def\ps@guide{\def\@oddhead{\HeadLine{}{\Go{contents}{Contents}\quad\Go{glossary}{Glossary}\quad\Go{notation}{Notation}\quad\Go{edition}{Edition}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
-\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\thepage}\hfil}
+\newcommand{\Foot}{\hfil{\normalfont\sffamily\small\color{Ink}\ArNum{\thepage}}\hfil}
 \long\def\@makefntext#1{\noindent\hangindent=1.7em\hangafter=1 \hb@xt@1.7em{\hss\@makefnmark\kern.35em}#1}
 \makeatother
 % ---- the margins: pages of the print (Arabic to the right, Nallino's Latin to the left), at the height of the line
@@ -58,12 +59,20 @@
 \newlength{\SideGap}\setlength{\SideGap}{4.5mm}
 \newcommand{\SideL}[1]{\vbox to 0pt{\vss\hbox to\hsize{\llap{\normalfont\sffamily\footnotesize #1\hskip\SideGap}\hfil}\kern\dp\strutbox}}
 \newcommand{\ArBack}{ar}
-\newcommand{\Ar}[1]{\leavevmode\strut\AtKey{\Here-a#1}\marks\ArMarks{#1}\vadjust{\SideR{\Go{\ArBack-a#1}{#1}}}}
+% ---- the Arabic part has the digits of the Arab world, set one by one from left to right
+\makeatletter\def\AraCode{ar}
+\@namedef{AN@0}{٠}\@namedef{AN@1}{١}\@namedef{AN@2}{٢}\@namedef{AN@3}{٣}\@namedef{AN@4}{٤}\@namedef{AN@5}{٥}\@namedef{AN@6}{٦}\@namedef{AN@7}{٧}\@namedef{AN@8}{٨}\@namedef{AN@9}{٩}
+\let\AN@end\relax
+\def\AN@do#1{\ifx#1\AN@end\else\ifcsname AN@#1\endcsname\csname AN@#1\endcsname\GS@flush\else#1\fi\expandafter\AN@do\fi}
+\newcommand{\AN}[1]{\leavevmode\begingroup\edef\AN@s{#1}\ScaleText{1.14}\GlyphFace{AR}\GS@rtlfalse\beginL\expandafter\AN@do\AN@s\AN@end\endL\endgroup}
+\newcommand{\ArNum}[1]{\ifx\Here\AraCode\AN{#1}\else#1\fi}
+\makeatother
+\newcommand{\Ar}[1]{\leavevmode\strut\AtKey{\Here-a#1}\marks\ArMarks{#1}\vadjust{\SideR{\Go{\ArBack-a#1}{\ArNum{#1}}}}}
 \newcommand{\ArRep}[1]{\leavevmode\strut\marks\ArMarks{#1}\vadjust{\SideR{\Go{\ArBack-a#1}{#1}}}}
 \newcommand{\ArSay}[1]{\leavevmode\marks\ArMarks{#1}\Go{\ArBack-a#1}{\LangName{arp}#1}}
 \newcommand{\ArHid}[1]{\AtKey{\Here-a#1}\marks\ArMarks{#1}}
 \newcommand{\ArAlso}[1]{\leavevmode\AtKey{\Here-a#1}\marks\ArMarks{#1}\Go{\ArBack-a#1}{\LangName{arp}#1}}
-\newcommand{\Ln}[1]{\leavevmode\strut\vadjust{\SideL{\scriptsize\textcolor{Faint}{#1}}}}
+\newcommand{\Ln}[1]{\leavevmode\strut\vadjust{\SideL{\scriptsize\textcolor{Faint}{\ArNum{#1}}}}}
 % ---- headings
 \newcommand{\UnitHead}[5]{\par\setcounter{footnote}{0}\addvspace{20pt plus 6pt minus 4pt}\needspace{7\baselineskip}\noindent\Drop{\Here-c#2}{1}{#5}\marks\UnMarks{\unexpanded{#1}}%
  {\interlinepenalty=10000 \noindent\Series{\MakeUppercase{#1}}\par\nobreak\vskip 4pt\noindent{\large\bfseries\color{Ink}\raggedright\strut#3#4\par}}\nobreak\vskip 7pt\nobreak}
@@ -96,16 +105,29 @@
 \DefWords{zh}{\ZhW{目录}}{\ZhW{阿文}\,}{\ZhW{阿拉伯文}}{\ZhW{拉丁文}}{\ZhW{英文}}{\ZhW{中文}}
 \DefWords{ar}{\AR{الفهرس}}{\AR{صفحة} }{\AR{العربيّة}}{\AR{اللاتينيّة}}{\AR{الإنجليزيّة}}{\AR{الصينيّة}}
 \newcommand{\ZhW}[1]{{\GlyphFace{SC}#1}}
+% ---- the author's name at the head of the Chinese pages
+\def\ZhCode{zh}\renewcommand{\HeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}\Go{cover}{\ifx\Here\ZhCode\ZhW{巴塔尼}\else\bfseries al-Battānī\fi}\quad #1\hfil #2}\kern4pt\Rule}}% end of the Chinese head
 \renewcommand{\LangName}[1]{\csname W@\Here @#1\endcsname}
-\def\AraCode{ar}
 \renewcommand{\Enter}[1]{\clearpage\renewcommand{\Here}{#1}\renewcommand{\HereName}{\LangName{#1}}\setcounter{footnote}{0}\marks\UnMarks{}\renewcommand{\ArBack}{ar}\ifx\Here\AraCode\renewcommand{\ArBack}{en}\fi}
 \newcommand{\UnitWord}{\if\relax\detokenize\expandafter{\firstmarks\UnMarks}\relax\else\enspace\textcolor{Hairline}{/}\enspace\firstmarks\UnMarks\fi}
-\def\ps@zij{\def\@oddhead{\HeadLine{\HereName\UnitWord}{\Go{contents}{\LangName{cont}}\quad\textcolor{Hairline}{\textbar}\enspace\LangName{arp}\Cur\ArMarks\OtherLinks{\Cur\ArMarks}}}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
-\def\ps@zijfirst{\ps@zij\def\@oddhead{\HeadLine{\HereName}{\Go{contents}{\LangName{cont}}}}}
+% the head of the Arabic part is read from right to left: the title at the right, the links at the left
+\newcommand{\ArHeadLine}[2]{\vbox{\hbox to\textwidth{\normalfont\sffamily\footnotesize\color{Ink}#1\hfil #2\quad\Go{cover}{\bfseries\AR{البتّانيّ}}}\kern4pt\Rule}}
+\newcommand{\ArOthers}[1]{\@for\LC:=zh,en,la\do{\edef\@tempa{\LC-a#1}\Go{\@tempa}{\LangName{\LC}}\quad}}
+\newcommand{\ArUnitWord}{\if\relax\detokenize\expandafter{\firstmarks\UnMarks}\relax\else\firstmarks\UnMarks\enspace\textcolor{Hairline}{/}\enspace\fi}
+\newcommand{\ArChap}[1]{\AN{#1}\enspace\AR{الباب}}
+\def\ps@zij{\def\@oddhead{\ifx\Here\AraCode\ArHeadLine{\ArOthers{\Cur\ArMarks}\AN{\Cur\ArMarks}~\AR{صفحة}\enspace\textcolor{Hairline}{\textbar}\enspace\Go{contents}{\AR{الفهرس}}}{\ArUnitWord\HereName}\else\HeadLine{\HereName\UnitWord}{\Go{contents}{\LangName{cont}}\quad\textcolor{Hairline}{\textbar}\enspace\LangName{arp}\Cur\ArMarks\OtherLinks{\Cur\ArMarks}}\fi}\let\@evenhead\@oddhead\def\@oddfoot{\Foot}\let\@evenfoot\@oddfoot}
+\def\ps@zijfirst{\ps@zij\def\@oddhead{\ifx\Here\AraCode\ArHeadLine{\Go{contents}{\AR{الفهرس}}}{\HereName}\else\HeadLine{\HereName}{\Go{contents}{\LangName{cont}}}\fi}}
 % a note of the print: its number, the page of the print, the text
-\newcommand{\PrMark}[1]{\nobreak\hbox{\textsuperscript{\normalfont\footnotesize#1)}}}
-\newcommand{\PrText}[3]{\begingroup\def\@thefnmark{}\long\def\@makefntext##1{\EndRtl\normalfont\linespread{1}\footnotesize\noindent\hangindent=1.7em\hangafter=1 ##1}\@footnotetext{\hbox to 1.7em{#1)\hss}{\sffamily\scriptsize[#2]}\enspace #3}\endgroup}
-\newcommand{\PrNote}[3]{\PrMark{#1}\PrText{#1}{#2}{#3}}
+\newcommand{\PrMark}[1]{\nobreak\hbox{\textsuperscript{\normalfont\footnotesize\ifx\Here\AraCode(\AN{#1})\else#1)\fi}}}
+\newcommand{\PrText}[3]{\begingroup\def\@thefnmark{}\long\def\@makefntext##1{\EndRtl\normalfont\linespread{1}\footnotesize\noindent\hangindent=\ifx\Here\AraCode2.1em\else1.7em\fi\hangafter=1 ##1}\@footnotetext{\ifx\Here\AraCode\hbox to 2.1em{\Go{en-an#2.#1}{(\AN{#1})}\hss}{\sffamily\scriptsize[\AN{#2}]}\else\hbox to 1.7em{#1)\hss}{\sffamily\scriptsize[#2]}\fi\enspace #3}\endgroup}
+\newcommand{\PrNote}[3]{\ifx\Here\AraCode\NoteKey{ar-an#2.#1}\fi\PrMark{#1}\PrText{#1}{#2}{#3}}
+% Nallino's notes to the Arabic: the number under the Arabic leads to the English of the note, the number in the English to its place in the Arabic
+\newcommand{\NoteKey}[1]{\Hy@raisedlink{\hypertarget{#1}{}}}
+\newcommand{\ArMk}[2]{\NoteKey{ar-an#1.#2}\ArMkA{#2}}\newcommand{\ArMkA}[1]{\textsuperscript{\normalfont\scriptsize(\AN{#1})}}
+\newcommand{\ArMkN}[2]{\NoteKey{ar-an#1.#2}\hbox to 0pt{\hss\raisebox{.75ex}{\fontsize{4.8}{5}\selectfont\AN{#2}}}}
+\newcommand{\ArFt}[2]{\Go{en-an#1.#2}{(\AN{#2})}~}\newcommand{\ArFtA}[1]{(\AN{#1})~}
+\newcommand{\ArtPage}[1]{\par\noindent\ArRep{#1}\ignorespaces}
+\newcommand{\ArtNote}[3]{\NoteKey{en-an#1.#2}\hbox{\bfseries\Go{ar-an#1.#2}{#2)}}~#3\hskip.9em plus.4em minus.2em\ignorespaces}
 \newcommand{\Name}[1]{\textls[60]{#1}}
 \newcommand{\Fo}[1]{*\vadjust{\SideR{\hskip 1.9em\textcolor{Ochre}{\scriptsize#1}}}}
 \newcommand{\FoOnly}[1]{\vadjust{\SideR{\hskip 1.9em\textcolor{Ochre}{\scriptsize#1}}}}
@@ -117,7 +139,9 @@
 \newcommand{\ArTitle}[4]{\begingroup\color{Ochre}\noindent\Drop{\Here-start}{0}{#4}{\large\bfseries#1}\par\endgroup\vspace{4pt}\begingroup\color{Ink}\noindent{\fontsize{27}{36}\selectfont#2}\par\endgroup\vskip 3pt\noindent{\large#3}\par\vspace{9pt}\Rule\vspace{12pt}}
 \newcommand{\ArItem}[2]{\par\hangindent=-2.6em\hangafter=1 \noindent\hbox to 2.6em{\beginR\Over{#2}\hss\endR}\def\ArItemKey{#1}}
 % (a link cannot stand in text that runs from right to left; the page number stands in the margin)
-\newcommand{\ArItemEnd}{\strut\vadjust{\SideL{\Go{ar-c\ArItemKey}{\PageFor{ar-c\ArItemKey}}}}\par}
+\newcommand{\ArItemEnd}{\strut\vadjust{\SideL{\Go{ar-c\ArItemKey}{\AN{\PageFor{ar-c\ArItemKey}}}\hskip 6.5mm}}\par}
+% the key to Nallino's Latin notes, in Arabic: the Latin at the right, its meaning at the left
+\newcommand{\ArKeyRow}[2]{\par\noindent\LR{\hbox to\linewidth{\vtop{\hsize=.60\linewidth\parskip=0pt\noindent\strut#2\strut\par}\hfil\vtop{\hsize=.37\linewidth\parskip=0pt\EndRtl\normalfont\fontsize{10}{13.5}\selectfont\raggedright\noindent\strut#1\strut\par}}}\par\nobreak\vskip-1pt\Rule\vskip 1.6pt}
 \newcommand{\ArCenter}[1]{\par\addvspace{8pt}{\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent\large#1\par}\addvspace{6pt}}
 \newcommand{\ArFig}[1]{\par\addvspace{8pt}\hbox to\hsize{\hfil\beginL\GS@rtlfalse #1\endL\hfil}\par\addvspace{8pt}}
 \newcommand{\ArLab}[1]{\AR{#1}}

@@ -1,6 +1,6 @@
 # S13 — The geographical tables, in both of Nallino's versions
 
-al-Battānī gives the longitude and latitude, in degrees and minutes, of the regions (the heading speaks of 94) and of the cities, after the *Book of the Figure of the Earth* (*kitāb ṣūrat al-arḍ*). Nallino numbers the rows 1–273; his table of cities begins with no. 94. A later table of 29 Andalusian and Maghribi cities follows in the codex.
+al-Battānī gives the longitude and latitude, in degrees and minutes, of the regions (the heading speaks of 94) and of the cities, after the *Book of the Image of the Earth* (*kitāb ṣūrat al-arḍ*). Nallino numbers the rows 1–273; his table of cities begins with no. 94. A later table of 29 Andalusian and Maghribi cities follows in the codex.
 
 | Witness | Pages | What it is |
 |---|---|---|
@@ -52,10 +52,13 @@ As in the star catalogue (see `../star_catalogue/README.md`). In addition:
 - **An extra printed letter** is kept: the latitude of Aṣīlā’ is printed ه له, with U+200C keeping the print's non-joining; it is ledgered.
 - **Ottoman letters** in Nallino's notes are kept apart: ڭ (U+06AD, kāf with three dots) and گ (U+06AF).
 
+## Second reading
+
+On 27 December 2026 Claude Opus 5.6 at effort max read all names, headings and vowel signs of pp. 234–242 a second time beside enlargements of the print. 42 of the 317 rows and two footnotes were corrected, 6 of the rows in their letters (234 L03; 235 R10, R16, L03, L04; 239 L11), the others in their vowel signs. The two heads of p. 234 have rows of their own now. The remarks in `doubt` were brought up to date. No number changed.
+
 ## Not done yet
 
 - Part II pp. 209–218 (master PDF 658–667): Nallino's general notes on the geographical tables (*Ad pag. 33–54*), his index of the places by region, and his comparison with the Castilian version and the Escorial codex.
-- An independent second reading of the Arabic names and their harakat.
 
 ## Credits
 

@@ -521,6 +521,45 @@ def fig_tex(b):
     raise SystemExit(f"figure {b['file']} not found")
 
 
+# Arabic passages with a note, a page mark or a few English words inside them: one run from right to left (as two runs,
+# their halves would stand in the order of an English line); the first words of the passage, and its pieces in the source
+ONE_RUN = [("المقالة الثالثة في جمل", 4), ("هذا كتاب هرمس", 4), ("وقد اسمت لكم كلامي", 2), ("شمس وقمررا", 2)]
+
+
+def one_run(t):
+    def group(i):          # t[i] is an opening brace: the index after its closing brace
+        d = 0
+        while True:
+            if t[i - 1] != "\\":
+                d += {"{": 1, "}": -1}.get(t[i], 0)
+            i += 1
+            if d == 0:
+                return i
+    head = r"\RL{\ArNote "
+    for key, n in ONE_RUN:
+        assert t.count(head + key) == 1, (key, t.count(head + key))
+        i = t.index(head + key)
+        e = group(i + 3)
+        run = t[i:e - 1]
+        for _ in range(n - 1):
+            gap = ""
+            while not t.startswith(head, e):
+                m = re.compile(r"\\(footnote|Pg)(?=\{)").match(t, e)
+                if m:
+                    z = group(m.end())
+                    run += (r"\LTRfootnote" + t[m.end():z] if m.group(1) == "footnote" else r" \LR{" + t[e:z] + "}")
+                    e = z
+                else:
+                    gap += t[e]
+                    e += 1
+                    assert len(gap) < 60, (key, gap)
+            z = group(e + 3)
+            run += (r" \LR{" + gap.strip() + "} " if gap.strip() else " ") + t[e + len(head):z - 1]
+            e = z
+        t = t[:i] + run + "}" + t[e:]
+    return t
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     rows, where = load_sources()
@@ -633,7 +672,7 @@ def main():
     lead = "This volume holds " if len(done) == len(units) else "The translation is in progress. This version holds "
     status = lead + ", ".join(held[:-1]) + " and " + held[-1] if len(held) > 1 else lead + "".join(held)
     tex = [PREAMBLE, front(status)] + body + [r"\end{document}"]
-    (HERE / "nallino_en.tex").write_text("\n".join(tex) + "\n", encoding="utf-8", newline="\n")
+    (HERE / "nallino_en.tex").write_text(one_run("\n".join(tex) + "\n"), encoding="utf-8", newline="\n")
     with open(HERE / "alignment.tsv", "w", encoding="utf-8", newline="\n") as fh:
         fh.write("block\tunit\tkind\tlines\tpages\tenglish_words\n")
         for row in align:

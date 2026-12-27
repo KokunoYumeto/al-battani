@@ -1,6 +1,6 @@
 """enpart.py : the English of Nallino's prefaces, notes, commentary, glossary and indexes, from the unit files in EN/nallino/text.
 His page numbers stand in the margin at the place that answers the lines of his pages (to the nearest sentence or word)."""
-import importlib.util, re, collections, common as c, latin as L
+import importlib.util, re, collections, common as c, onerun, latin as L
 from pathlib import Path
 E = Path(c.B) / "EN/nallino"
 _s = importlib.util.spec_from_file_location("build_nallino", E / "build_nallino.py"); N = importlib.util.module_from_spec(_s); _s.loader.exec_module(N)
@@ -136,11 +136,12 @@ def build():
             have = [int(x) for x in ANCH["N"]]
             for q in range(1, 151):
                 if q not in have: nx = min([x for x in have if x > q] or [max(have)]); i = next(i for i, x in enumerate(O) if A0 + str(nx) + A1 in x); O[i] = O[i].replace(A0 + str(nx) + A1, r"\NalHid{%d}" % q + A0 + str(nx) + A1, 1)
-        t = "\n\n".join(O).replace("\uF8F2", ""); t = re.sub(A0 + "([^" + A1 + "]*)" + A1, r"\\Nal{\1}", t); (c.UP / (f + ".tex")).write_bytes(L.finish(t).encode()); done.append(f)
+        t = "\n\n".join(O).replace("\uF8F2", ""); t = re.sub(A0 + "([^" + A1 + "]*)" + A1, r"\\Nal{\1}", t); (c.UP / (f + ".tex")).write_bytes(onerun.run(f, L.finish(t)).encode()); done.append(f)
     print("English of Nallino", {k: len(v) for k, v in ANCH.items()}, dict(REP)); return done
 def order():
     o = [r"\clearpage\pagestyle{nal}\renewcommand{\thefootnote}{\TNote{footnote}}"]
     for f, part, title in PARTS:
+        if part == "N": import artnotes; q = artnotes.TITLE.replace("'", "’"); o.append(r"\clearpage\pagestyle{zij}\PartOne\NalPart{art}{%s}{%s}\input{art-en}\clearpage\pagestyle{nal}" % (q, c.pdfstr(q)))
         if part == "T": import tnopart; o.append(r"\clearpage\PartTwo\NalPart{tno}{%s}{%s}\input{tno-en}" % (tnopart.TITLE.replace("'", "’"), c.pdfstr(tnopart.TITLE.replace("'", "’"))))
         h = (r"\PartTwo" if part in ("P2", "T", "G", "I") else r"\PartOne") + r"\NalPart{%s}{%s}{%s}" % (f[:3], title.replace("'", "’"), c.pdfstr(title.replace("'", "’")))
         if part == "I": o.append(r"\clearpage" + h + r"\begin{multicols}{2}\InCols \input{%s}\end{multicols}" % f)

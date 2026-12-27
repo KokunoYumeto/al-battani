@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{glyphsource}[2026/12/22 Characters outside pdfLaTeX's fonts, drawn from outlines in the source]
+\ProvidesPackage{glyphsource}[2026/12/27 Characters outside pdfLaTeX's fonts, drawn from outlines in the source]
 % The outlines of the characters are part of the LaTeX source (files *-glyphs.tex). Each character is set as a small
 % form that shows one glyph as text, with its Unicode value, so the page can be searched and copied.
 \newbox\GS@box
@@ -148,6 +148,8 @@
 \newcommand\LR[1]{\GS@flush\beginL{\GS@rtlfalse#1}\endL}
 \def\GS@rpar{}
 \AddToHook{para/begin}[glyphsource]{\GS@rpar}
-\newenvironment{RightToLeft}[1]{\par\TeXXeTstate=1 \GS@rtltrue\GlyphFace{#1}\def\GS@rpar{\setbox\z@\lastbox\beginR\ifvoid\z@\else\box\z@\fi}}{\par}
+% the box of the paragraph's indentation is kept in a register of its own: \multirow holds its text in box 0 while a paragraph begins
+\newbox\GS@parbox
+\newenvironment{RightToLeft}[1]{\par\TeXXeTstate=1 \GS@rtltrue\GlyphFace{#1}\def\GS@rpar{\setbox\GS@parbox\lastbox\beginR\ifvoid\GS@parbox\else\box\GS@parbox\fi}}{\par}
 
 \endinput

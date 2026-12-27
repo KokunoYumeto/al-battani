@@ -1,6 +1,7 @@
 pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 918	234	T01	title	REG		جَدْوَل اوساط البُلْدان وهي اربعة وتسعون بَلَدًا على نحو ما في كتاب صورة الارض					the table begins below the last chronological table on this page
-918	234	H01	colhead	REG		من اسماء البُلْدان					the same head over both panels
+918	234	H01R	colhead	REG		من اسْماء البُلْدان					head of the right panel, with a sukūn
+918	234	H01L	colhead	REG		من اسماء البُلْدان					
 918	234	R01	row	REG	1	جزيرة يوبرنيا{fn1} برهطانيقا	يج	{0}	يح	ل	latitude يح (18) in both copies, as Nallino's note 1 (the ح has no dot, unlike the ج of يج in the longitude)
 918	234	R02	row	REG	2	جزيرة الويون{fn2} برهطانيقي	ك	{0}	ند	{0}	
 918	234	R03	row	REG	3	سفانيا بهطقا{fn3} على الأَنْدَلُس	ط	ط	لح	ك	longitude minutes ط (9) in both copies; Part II 20 with no note
@@ -9,7 +10,7 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 918	234	R06	row	REG	6	غاليا اقويطانيا{fn6}	يج	{0}	مه	ل	longitude يج (13) in both copies, as Nallino's note 6
 918	234	L01	row	REG	7	غاليا لوغدنيسيا	ك	م	مح	ب	
 918	234	L02	row	REG	8	غاليا بلغيقي{fn7}	كو	ن	مز	ا	
-918	234	L03	row	REG	9	غاليا زبونيسيا{fn8}	كب	{0}	مد	ل	printed زبونيسيا in both copies (no tooth before the ز); Part II reads *Narbūnisiyā (= نربونيسيا)
+918	234	L03	row	REG	9	غاليا نربونيسيا{fn8}	كب	{0}	مد	ل	the tooth before the ر is clear, one dot above the two letters; Part II reads *Narbūnisiyā (= نربونيسيا)
 918	234	L04	row	REG	10	جهرمانيا الكُبْرَى	لد	ب	نب	{0}	
 918	234	L05	row	REG	11	راطيا ويندليقيا	لب	ل	مو	ل	
 918	234	L06	row	REG	12	نوريقن{fn9}	لد		مو	{0}	longitude minutes blank in both copies; degrees لد (34) as Nallino's note 12
@@ -23,20 +24,20 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 917	235	R07	row	REG	19	جزيرة سَرْدَانِيَة	لا	ن	لح	و	
 917	235	R08	row	REG	20	جزيرة سِقِلِّيَة	لط	ح	لو	يط	
 917	235	R09	row	REG	21	سرماطيا اوروفي{fn5}	لز	{0}	مط	{0}	longitude لز (37) as Nallino's note 21
-917	235	R10	row	REG	22	طاوريقي كرسونيسس{fn6} بارالاس	صب	{0}	لح	{0}	latitude لح (38) as Nallino's note 22; the footnote mark 6 is printed like a small ring in both copies
+917	235	R10	row	REG	22	طاوريقي كرسونيسس{fn6} بارالىاس	صب	{0}	لح	{0}	latitude لح (38) as Nallino's note 22; the footnote mark 6 is printed like a small ring in both copies
 917	235	R11	row	REG	23	يازوغوس{fn7} مهطانيسا	مج		مح		minutes cells blank in both copies
 917	235	R12	row	REG	24	داقيا	ن		مد		latitude مد (44) in both copies; Part II 46 with no note; minutes blank
 917	235	R13	row	REG	25	موهسيا العُلْيا	مو		مج		
 917	235	R14	row	REG	26	موهسيا السُّفْلَى	نج		مه		confirms that the values printed one line low in Part II (53 0, 45 0) belong to nr. 26
-917	235	R15	row	REG	27	ماقى بلد القُسْطَنْطينِيّة	نب		مج		
-917	235	R16	row	REG	28	كرسونيسس{fn8} اطربزماليقه	ند		ما		اطربزماليقه printed as one word in both copies; Part II has two words
+917	235	R15	row	REG	27	ماقى بلد القُسْطَنْطينيّة	نب		مج		
+917	235	R16	row	REG	28	كرسونيسس{fn8} اطربزمالياقيه	ند		ما		printed as one word; Part II has two words
 917	235	R17	row	REG	29	ماقاذونيا	ن		ما		
 917	235	R18	row	REG	30	ايفروس{fn9}	مو		لط		
 917	235	R19	row	REG	31	اخايا{fn10}	ن		لح	ل	
 917	235	L01	row	REG	32	جزيرة هوبوا	نب		لز		
 917	235	L02	row	REG	33	جزيرة فولوفونيسوس{fn11}	نا		لو		
-917	235	L03	row	REG	34	جزيرة طرقى	ند		له		printed طرقى in both copies; Nallino's note 34 gives the codex form طرنقى
-917	235	L04	row	REG	35	مورطانيا طنجطانيا بَلَد طَنْجَة	ح		لب		
+917	235	L03	row	REG	34	جزيرة طرنقى	ند		له		the three dots stand side by side; Nallino's note 34 gives the same form
+917	235	L04	row	REG	35	مورطانيا طجطانيا بَلَد طَنْجَة	ح		لب		
 917	235	L05	row	REG	36	مورطانيا قهسرنسيا{fn12}	يج		لب		longitude يج (13) as Nallino's note 36
 917	235	L06	row	REG	37	بَلَد إِفْرِيقِيَة	لو		لا		
 917	235	L07	row	REG	38	نوميذية{fn13}	ل	ل	ل		
@@ -46,7 +47,7 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 917	235	L11	row	REG	42	اغفطس{fn17} السُّفْلَى بلد مِصْر	ما		لب		longitude ما (41) as Nallino's note 42
 917	235	L12	row	REG	43	ثيبايس{fn18}	مو		كد		longitude مو (46) as Nallino's note 43
 917	235	L13	row	REG	44	ليبواي{fn19} داخل إِفْرِيقِيَة	يح		كب		longitude يح (18) as Nallino's note 44
-917	235	L14	row	REG	45	كوش{fn20} التي فوق مِصْر	صب		لو		latitude لو (36) as Nallino's note 45
+917	235	L14	row	REG	45	كوش{fn20} التي فوْق مِصْر	صب		لو		latitude لو (36) as Nallino's note 45
 917	235	L15	row	REG	46	كوش{fn21} الداخلة التى خَلْفَ / خَطّ الأُسْتِواء	ن		ب		latitude printed ب (2) in both copies; Part II 12 austr.; Nallino's note 46: the codex has no dots, and he reads يب 12
 917	235	L16	row	REG	47	بيثونيا{fn22}	نح		مب		
 917	235	L17	row	REG	48	آسيا{fn23}	نح		لح		
@@ -68,16 +69,16 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 916	236	R14	row	REG	63	سوريا العميقة بلد حَلَب / والعَمْق	عا		لو		kashida in العميقة and بلد not recorded
 916	236	R15	row	REG	64	سوريا فونيقي{fn9} بلد الغَوْر{fn10} / ودِمَشْق	عا		لج		kashida in الغور not recorded
 916	236	R16	row	REG	65	بلاد اليَهُود فِلَسْطِين	صز		لا		
-916	236	R17	row	REG	66	بلاد الأَعراب العامرة	صح		كط		
+916	236	R17	row	REG	66	بلاد الأعراب العامرة	صح		كط		
 916	236	R18	row	REG	67	ببلونيا بلد بابل	عح		لب		
 916	236	R19	row	REG	68	اثور بلد المَوْصِل	ف		لز		
-916	236	R20	row	REG	69	آذربيجان	فج		لط		
+916	236	R20	row	REG	69	آذربيْجان	فج		لط		
 916	236	L01	row	REG	70	السوس بلد الأَهْواز	فج		لد		
 916	236	L02	row	REG	71	بلد فارِس	ض		لب		
 916	236	L03	row	REG	72	بلد إِصْفَهان	ضو		لز		
 916	236	L04	row	REG	73	كِرْمان الخَرِبة	ضو		لب		
 916	236	L05	row	REG	74	كِرْمان العامرة	ضط		كه		
-916	236	L06	row	REG	75	بلد الأَعراب العامرة اليَمَن / والحِجاز	فج		كب		kashida in بلد not recorded
+916	236	L06	row	REG	75	بلد الأعراب العامرة اليَمَن / والحِجَاز	فج		كب		kashida in بلد not recorded
 916	236	L07	row	REG	76	بلد جُرْجان	ضه		م		
 916	236	L08	row	REG	77	بلد مَرْو الرُّوذ	قد		ما		
 916	236	L09	row	REG	78	بلد بَلْخ	قيو		ما		
@@ -125,7 +126,7 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 915	237	L09	row	CIT	119	طَرَسُوس	صز	م	لو	نه	
 915	237	L10	row	CIT	120	أَذَنَة	صح	يه	لو	ن	
 915	237	L11	row	CIT	121	المَصِّيصَة	صز	ن	لو	مه	longitude صز (67) as Nallino's note 121
-915	237	L12	row	CIT	122	اللَّاذِقِيَّة	صح	ل	له	ه	
+915	237	L12	row	CIT	122	اللَّاذِقيّة	صح	ل	له	ه	
 915	237	L13	row	CIT	123	أَطْرَابُلُس	صز	ل	لد	ك	
 915	237	L14	row	CIT	124	عِرْقَة{fn15}	صح	ل	لد	{0}	
 915	237	L15	row	CIT	125	صُور	صز	{0}	لج	ك	
@@ -144,27 +145,27 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 914	238	R05	row	CIT	137	قِنَّسْرِين	ع	م	له	له	
 914	238	R06	row	CIT	138	مَعَرَّة النُّعْمانِ	صط	نه	لد	{0}	
 914	238	R07	row	CIT	139	قُورُس{fn1}	ع	ن	لو	ك	longitude minutes ن (50) as Nallino's note 139
-914	238	R08	row	CIT	140	دُلُوك	ع	م	لز	{0}	
-914	238	R09	row	CIT	141	رَعْبان{fn2}	عا	{0}	لز	يه	
+914	238	R08	row	CIT	140	دُلوك	ع	م	لز	{0}	
+914	238	R09	row	CIT	141	رَعْبانُ{fn2}	عا	{0}	لز	يه	
 914	238	R10	row	CIT	142	أَنْطاكِيَة	صط	{0}	له	ل	
 914	238	R11	row	CIT	143	مَلَطْيَة	عا	{0}	لط	{0}	
 914	238	R12	row	CIT	144	شِمْشاط{fn3}	عج	ك	لح	م	
-914	238	R13	row	CIT	145	مَيَّافارِقِين	عو	{0}	لح	{0}	
+914	238	R13	row	CIT	145	مَيَّافارِقين	عو	{0}	لح	{0}	
 914	238	R14	row	CIT	146	آمِد	عه	يه	لح	{0}	
 914	238	R15	row	CIT	147	أَرْزَن{fn4}	عو	م	لح	{0}	
 914	238	R16	row	CIT	148	سُمَيْساط	عب	{0}	لد	ن	latitude لد (34) in both copies; Part II 37 50 with no note
-914	238	R17	row	CIT	149	بالِس{fn5}	عا	م	له	ن	
-914	238	R18	row	CIT	150	مدينة الرَّقَّة مُمْتَحَنة	عج	يه	لو	{0}	
+914	238	R17	row	CIT	149	بالس{fn5}	عا	م	له	ن	
+914	238	R18	row	CIT	150	مدينة الرَّقَّة مُمْتَحَنَة	عج	يه	لو	{0}	
 914	238	R19	row	CIT	151	قِرْقِيسِياء	عد	م	لد	ك	latitude لد (34) as Nallino's note 151
 914	238	R20	row	CIT	152	حَرَّان	عج	{0}	لو	م	
 914	238	R21	row	CIT	153	الرُّهاء{fn6}	عب	ن	لز	{0}	
 914	238	R22	row	CIT	154	مَنْبِج{fn7}	عا	يه	لو	يه	
-914	238	L01	row	CIT	155	تَلّ مَوْزَن{fn8}	عج	ل	لز	{0}	
+914	238	L01	row	CIT	155	تَلُّ مَوْزَن{fn8}	عج	ل	لز	{0}	
 914	238	L02	row	CIT	156	رَأْس العَيْن	عد	{0}	لو	ن	
 914	238	L03	row	CIT	157	كَفَر تُوثا	عد	له	لز	ه	
 914	238	L04	row	CIT	158	نَصِيبِين	عه	ل	لز	{0}	
-914	238	L05	row	CIT	159	دارا	عه	يه	لز	ى	
-914	238	L06	row	CIT	160	مارِدِين	عه	{0}	لز	يه	
+914	238	L05	row	CIT	159	دَارَا	عه	يه	لز	ى	
+914	238	L06	row	CIT	160	مَارِدِين	عه	{0}	لز	يه	
 914	238	L07	row	CIT	161	بَلَد{fn9}	عز	م	لو	له	
 914	238	L08	row	CIT	162	المَوْصِل	عح	ى	لو	ل	
 914	238	L09	row	CIT	163	سِنْجار	عز	ل	لو	{0}	
@@ -173,11 +174,11 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 914	238	L12	row	CIT	166	تَفْلِيس{fn12}	فب	{0}	مج	{0}	
 914	238	L13	row	CIT	167	بَرْذَعَة	فد	{0}	مب	{0}	
 914	238	L14	row	CIT	168	بَغْداد مَدينة السَّلام مُمْتَحَنة	ف	{0}	لج	ط	
-914	238	L15	row	CIT	169	سُرَّ مَن رَأَى{fn13}	عط	ى	لد	{0}	
+914	238	L15	row	CIT	169	سُرَّ مَنْ رَأَى{fn13}	عط	ى	لد	{0}	
 914	238	L16	row	CIT	170	الكُوفة	عط	ل	لا	ل	
 914	238	L17	row	CIT	171	بابِل المشهورة	عط	{0}	له	{0}	
 914	238	L18	row	CIT	172	الرَّيّ	صو	{0}	لو	ل	longitude صو (66) as Nallino's note 172
-914	238	L19	row	CIT	173	نِينَوَى	عح	{0}	لو	و	latitude minutes و (6) in both copies; Part II 36 40 with no note
+914	238	L19	row	CIT	173	نِينُوَى	عح	{0}	لو	و	latitude minutes و (6) in both copies; Part II 36 40 with no note
 914	238	L20	row	CIT	174	البَصْرة	قى	{0}	لا	{0}	longitude قى (110) as Nallino's note 174
 914	238	L21	row	CIT	175	سِيراف	فط	ل	كط	كط	
 914	238	L22	row	CIT	176	واسِط	فا	ل	ل	ل	latitude ل (30) as Nallino's note 176
@@ -187,21 +188,21 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 913	239	R03	row	CIT	179	عَيْنُ زَرْبَةَ	صح	ل	ل	{0}	latitude ل (30) as Nallino's note 179
 913	239	R04	row	CIT	180	الجِسْر جِسْر انطاكِيَة	صط	د	ل	م	latitude ل (30) as Nallino's note 180
 913	239	R05	row	CIT	181	رومِيَة العُظْمَى	لو	م	ما	م	
-913	239	R06	row	CIT	182	القُسْطَنطِينِيَّة	لو	م	مج	ى	longitude لو (36) as Nallino's note 182
+913	239	R06	row	CIT	182	القُسْطَنْطِينيَّة	لو	م	مج	ى	longitude لو (36) as Nallino's note 182
 913	239	R07	row	CIT	183	عَمُّورِيَة	لح	ك	مط	مد	latitude مط (49) as Nallino's note 183; minutes مد (44) in both copies, Part II 45 with no note
-913	239	R08	row	CIT	184	صَنعاء	عج	{0}	لد	ل	latitude لد (34) as Nallino's note 184
+913	239	R08	row	CIT	184	صَنْعاء	عج	{0}	لد	ل	latitude لد (34) as Nallino's note 184
 913	239	R09	row	CIT	185	عَدَنُ	عد	{0}	لج	لح	latitude لج (33) as Nallino's note 185
 913	239	R10	row	CIT	186	تُبَّت	فو	{0}	لح	{0}	longitude فو (86) as Nallino's note 186
 913	239	R11	row	CIT	187	جُرْزان{fn1}	فا	{0}	مد	{0}	
 913	239	R12	row	CIT	188	سُوَان{fn2} الحَبَشة	صه	{0}	كب	ل	
 913	239	R13	row	CIT	189	الدَّيْبُل	ق	{0}	كه	ك	
-913	239	R14	row	CIT	190	قَزوِين	كد	{0}	لز	{0}	longitude كد (24) as Nallino's note 190
+913	239	R14	row	CIT	190	قَزْوِين	كد	{0}	لز	{0}	longitude كد (24) as Nallino's note 190
 913	239	R15	row	CIT	191	مدينة هَراة	فه	{0}	لز	{0}	longitude فه (85) as Nallino's note 191
 913	239	R16	row	CIT	192	اليَمامة	عو	{0}	كا	ل	
 913	239	R17	row	CIT	193	الطائِف	عد	ل	كا	ك	
 913	239	R18	row	CIT	194	تِنِّيس	صد	{0}	لا	ك	
 913	239	R19	row	CIT	195	الفَرَما{fn3}	صد	م	لا	ل	
-913	239	R20	row	CIT	196	الطُّرارَبَند{fn4}	قو	{0}	لو	{0}	
+913	239	R20	row	CIT	196	الطُّرارَبَنْد{fn4}	قو	{0}	لو	{0}	
 913	239	R21	row	CIT	197	قُمّ	{rd:ڡ=ف}د	{0}	لو	{0}	longitude: the fā' has no dot in both copies (ڡد), read فد (84) as Nallino's note 197; the mark over م is a short flat stroke in both copies, read as shadda
 913	239	R22	row	CIT	198	حُلْوَان	{rd:ڡ=ف}ا	{0}	لح	{0}	longitude: the fā' has no dot in both copies (ڡا), read فا (81) as Part II; latitude لح (38) as Nallino's note 198
 913	239	L01	row	CIT	199	قسطفان{fn5} المَدَائِن	ف	{0}	له	نه	
@@ -214,22 +215,22 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 913	239	L08	row	CIT	206	شَيْزَر	صط	ك	لد	ل	
 913	239	L09	row	CIT	207	تَلّ مَنَّس{fn9}	ع	{0}	له	{0}	
 913	239	L10	row	CIT	208	حُوَّارِين{fn10}	ع	{0}	لج	م	
-913	239	L11	row	CIT	209	الماقول	عط	{0}	لج	نه	
+913	239	L11	row	CIT	209	العاقول	عط	{0}	لج	نه	
 913	239	L12	row	CIT	210	هَمَذَان	ص	ك	لو	{0}	longitude ص (60) as Nallino's note 210
 913	239	L13	row	CIT	211	عَمَوَاس	ض	ى	لا	مه	longitude ض (90) as Nallino's note 211
 913	239	L14	row	CIT	212	رافية{fn11}	صه	{0}	لا	ل	
-913	239	L15	row	CIT	213	أَسْدود{fn12}	صه	يه	لا	نه	
+913	239	L15	row	CIT	213	أسْدود{fn12}	صه	يه	لا	نه	
 913	239	L16	row	CIT	214	زِبَطْرَة	ع	{0}	لح	مد	
 913	239	L17	row	CIT	215	كسومي بلد ملك كوش	صه	{0}	يا	{0}	
 913	239	L18	row	CIT	216	داڡا مدينه الفرس	عا	{0}	و	{0}	first word: the fā'/qāf head has no dot in both copies; Part II prints the same form
 913	239	L19	row	CIT	217	اثينس{fn13} مدينة الحُكَماء	نب	م	لز	ك	
 913	239	L20	row	CIT	218	طراقية	نز	{0}	ما	م	longitude نز (57) as Nallino's note 218
-913	239	L21	row	CIT	219	الإسْكندَرُونة	صط	{0}	لو	ى	
-913	239	L22	row	CIT	220	جِندَارُس	ع	{0}	له	م	latitude له (35) in both copies; Part II keeps the codex 36 in italics and note 220 proposes له 35
+913	239	L21	row	CIT	219	الإسْكَنْدَرُونة	صط	{0}	لو	ى	
+913	239	L22	row	CIT	220	جِنْدَارُس	ع	{0}	له	م	latitude له (35) in both copies; Part II keeps the codex 36 in italics and note 220 proposes له 35
 912	240	H01	colhead	CIT		من اسماء البُلْدان					the same head over both panels
 912	240	R01	row	CIT	221	وَجْه الحَجَر	صز	له	لد	يه	latitude لد يه (34° 15′) in both copies; note 221 gives the codex له م (35° 40′), Part II 34° 10′
 912	240	R02	row	CIT	222	ارثوسية	صز	له	لج	ك	latitude لج (33) as Nallino's note 222
-912	240	R03	row	CIT	223	سَنجَة	عا	{0}	لو	كب	latitude لو (36) as Nallino's note 223
+912	240	R03	row	CIT	223	سَنْجَة	عا	{0}	لو	كب	latitude لو (36) as Nallino's note 223
 912	240	R04	row	CIT	224	جَبَلَة	صح	كب	لد	له	
 912	240	R05	row	CIT	225	رُوسِس	صط	ك	له	م	
 912	240	R06	row	CIT	226	قارا{fn1}	صط	مط	لج	ل	
@@ -243,7 +244,7 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 912	240	R14	row	CIT	234	مدينة القس من اليَمَن	عج	{0}	لب	نه	latitude: minutes نه (55) as Nallino's note 234; degrees لب (32) in both copies, Part II 12 with no note
 912	240	R15	row	CIT	235	مارا{fn5} من اليَمَن	عج	{0}	نه	نه	latitude degrees نه (55) as Nallino's note 235
 912	240	R16	row	CIT	236	برهور من اليمن	عط	{0}	نج	{0}	latitude نج (53) as Nallino's note 236
-912	240	R17	row	CIT	237	حَضرَمَوْت	{rd:ڡ=ف}ا	{0}	ىد	ل	longitude: the fā' has no dot in both copies (ڡا), read فا 81 as Part II; latitude degrees with a dotless tooth (ىد = 14)
+912	240	R17	row	CIT	237	حَضْرَمَوْت	{rd:ڡ=ف}ا	{0}	ىد	ل	longitude: the fā' has no dot in both copies (ڡا), read فا 81 as Part II; latitude degrees with a dotless tooth (ىد = 14)
 912	240	R18	row	CIT	238	مدينة الطِّيب	{rd:ڡ=ف}ب	{0}	د	ل	longitude: the fā' has no dot in both copies (ڡب, read فب 82), Part II 81 with no note; latitude د (4) as Nallino's note 238
 912	240	R19	row	CIT	239	مدينة الميد{fn6}	{rd:ٯ=ق}ز	{0}	ط	{0}	longitude: the head has no dots in both copies, read قز 107 as Part II
 912	240	R20	row	CIT	240	مدينة المعلىٰ	فج	نه	نه	مب	latitude degrees نه (55) in both copies, Part II 15 with no note
@@ -253,24 +254,24 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 912	240	L03	row	CIT	244	مَهْرَة	عد	{0}	نح	ل	latitude نح (58) as Nallino's note 244
 912	240	L04	row	CIT	245	تَبَالة	عز	{0}	لط	{0}	latitude لط (39) in both copies, Part II 19 with no note
 912	240	L05	row	CIT	246	البَحْرَيْن	فد	ك	كه	مه	
-912	240	L06	row	CIT	247	عُمان	ضد	ل	ىط	مه	latitude degrees with a dotless tooth (ىط = 19)
+912	240	L06	row	CIT	247	عُمانُ	ضد	ل	ىط	مه	latitude degrees with a dotless tooth (ىط = 19)
 912	240	L07	row	CIT	248	النِّيرُون{fn9}	صد	ك	كح	ل	longitude صد (64) as Nallino's note 248; latitude كح (28) in both copies, Part II 23 with no note
 912	240	L08	row	CIT	249	مصره من اليمن	صو	{0}	كه	كه	
 912	240	L09	row	CIT	250	أَخْمِيم	صو	ل	له	ل	latitude له (35) as Nallino's note 250
 912	240	L10	row	CIT	251	قُوص{fn10}	صه	ل	ك	ل	
 912	240	L11	row	CIT	252	القُلْزُم	صو	ل	كز	ل	
-912	240	L12	row	CIT	253	الجار ساحِل مَكَّة	صط	ل	ل	{0}	
+912	240	L12	row	CIT	253	الجار ساحِل مَكّة	صط	ل	ل	{0}	
 912	240	L13	row	CIT	254	هَجَرُ	فج{fn11}	ك	مه	مه	latitude مه (45) as Nallino's note 254; footnote 11 stands on the longitude degrees
-912	240	L14	row	CIT	255	جِيرُفت{fn12}	صح	{0}	لا	يه	longitude صح (68) in both copies, Part II 98 with no note
+912	240	L14	row	CIT	255	جِيرُفْت{fn12}	صح	{0}	لا	يه	longitude صح (68) in both copies, Part II 98 with no note
 912	240	L15	row	CIT	256	كابُل	قى	{0}	كح	{0}	
-912	240	L16	row	CIT	257	دُنقُلَة{fn13} مدينة النُّوبة	صج	{0}	ىد	يه	latitude degrees with a dotless tooth (ىد = 14)
+912	240	L16	row	CIT	257	دُنْقُلة{fn13} مدينة النُّوبة	صج	{0}	ىد	يه	latitude degrees with a dotless tooth (ىد = 14)
 912	240	L17	row	CIT	258	الرُّويَان	فو	له	لز	ى	
 912	240	L18	row	CIT	259	المُحَمَّدِيّة	ق	{0}	لا	مه	
 912	240	L19	row	CIT	260	قَصْر المِلْح	صا	{0}	لب	{0}	longitude صا (61) in both copies, Part II 91 with no note
-912	240	L20	row	CIT	261	السِّيرَجان	ضج	{0}	ىد	{zero:لا}	latitude: degrees ىد as the codex form of Nallino's note 261 (he reads لب 32); minutes printed as the word لا (none)
-912	240	L21	row	CIT	262	دُنْباوَند	{rd:ڡ=ف}له	ل	نز	له	longitude degrees printed ڡله (a dotless head and an extra ل) in both copies; note 262 gives the codex فه ل (85° 30′); latitude نز (57) as note 262
+912	240	L20	row	CIT	261	السِّيرَجَان	ضج	{0}	ىد	{zero:لا}	latitude: degrees ىد as the codex form of Nallino's note 261 (he reads لب 32); minutes printed as the word لا (none)
+912	240	L21	row	CIT	262	دُنْباوَنْد	{rd:ڡ=ف}له	ل	نز	له	longitude degrees printed ڡله (a dotless head and an extra ل) in both copies; note 262 gives the codex فه ل (85° 30′); latitude نز (57) as note 262
 912	240	L22	row	CIT	263	آمُل	فز	ك	لز	مه	
-911	241	H01R	colhead	CIT		من اْسماء البُلْدان					right panel head: a dot (sukun) above the alif of اسماء in both copies
+911	241	H01R	colhead	CIT		من اسْماء البُلْدان					head of the right panel: the sukūn stands between the alif and the sīn
 911	241	H01L	colhead	CIT		من اسماء البُلْدان					
 911	241	R01	row	CIT	264	سارِيَة	فز	ل	لح	{0}	
 911	241	R02	row	CIT	265	أَطْرَابَزُنْدة{fn1}	عج	{0}	مج	{0}	
@@ -285,11 +286,11 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 911	241	2F01	fol	AND		Fol. 176,r.{fn4}					printed above the second table
 911	241	2T01	title	AND		اطوال مدائن ومعاقل معروفة مُمْتَحَنة وعروضها بالأَنْدَلُس والمَغْرِب					
 911	241	2H01	colhead	AND		من اسماء المُدُن					the same head over both panels
-911	241	2R01	row	AND	A01	أَطْرَابُلُس بَرْقَة	ما	م	لب	{0}	latitude minutes: the master copy shows a short stroke above the zero sign, absent in the IA copy (a blemish)
+911	241	2R01	row	AND	A01	أَطْرَابُلُس بَرْقَةَ	ما	م	لب	{0}	latitude minutes: the master copy shows a short stroke above the zero sign, absent in the IA copy (a blemish)
 911	241	2R02	row	AND	A02	قَرْطَجَنَّة الأَنْدَلُسِ	لج	مه	نب	{0}	
 911	241	2R03	row	AND	A03	قُرْطُبَة	كز	{0}	لح	لح	
 911	241	2R04	row	AND	A04	إِشْبِيلِيَة{fn5}	كه	م	لز	يه	
-911	241	2R05	row	AND	A05	طُلَيْطُلَة	كح	{0}	م	{0}	
+911	241	2R05	row	AND	A05	طُلَيْطُلة	كح	{0}	م	{0}	
 911	241	2R06	row	AND	A06	غَرْناطة	كز	ل	لز	ل	
 911	241	2R07	row	AND	A07	شَنْتَرِين{fn6}	كج	م	مه	يه	
 911	241	2R08	row	AND	A08	مالقة	كو	كب	لز	{0}	longitude printed كوكب: degrees and minutes run together in the cell
@@ -306,7 +307,7 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 911	241	2L09	row	AND	B02	آصِيلاء	كو	يه	ه‌له	يه	latitude degrees: an isolated ه stands before له in both copies (40 if counted); Part II 35
 911	241	2L10	row	AND	B03	مارِدة	ح	{0}	ما	نه	
 910	242	H01	colhead	AND		من اسماء المُدُن					the same head over both panels
-910	242	R01	row	AND	B04	مدينة سالِمِ	ط	ل	م	يه	a kasra under ل and another under م in both copies
+910	242	R01	row	AND	B04	مدينة سالِمٍ	ط	ل	م	يه	the two strokes of the last sign run together
 910	242	R02	row	AND	B05	طُرْطُوشَة	لب	{0}	لز	يه	
 910	242	R03	row	AND	B06	سَرَقُسْطَة	ح	ل	ما	ل	
 910	242	R04	row	AND	B07	تُدْمِير	ى	يه	لز	ل	longitude degrees a dotless tooth (ى = 10)
@@ -314,4 +315,4 @@ pdf	ppage	line	kind	section	p2	text	lon_d	lon_m	lat_d	lat_m	doubt
 910	242	L01	row	AND	B09	جَيَّان	كح	{0}	لح	{0}	
 910	242	L02	row	AND	B10	الجزيرة الخَضْرَاء	كو	{0}	لو	ل	
 910	242	L03	row	AND	B11	بَطَلْيُوس	كه	ك	لط	ل	
-910	242	L04	row	AND	B12	قَلْعَة رَباحِ	ط	ك	لط	ل	
+910	242	L04	row	AND	B12	قَلْعَة رَباحٍ	ط	ك	لط	ل	

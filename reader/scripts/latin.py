@@ -150,6 +150,7 @@ def joinl(a, b, mark=''):
         w1, h, cl = m.groups(); pb = plain(b); w2 = re.match(f'[{W}]+(?:[-–][{W}]+)*', pb); w2 = w2.group(0) if w2 else ''
         head = a[:m.start(2)]; last = re.split('[-–]', w1)[-1].lower()
         if (w1 + w2).lower() in JOIN: keep = False; why = 'list'
+        elif (w1, w2) == ('Arabica', 'orientali'): keep = True; why = 'list'
         elif w1.isdigit() or not w2: keep = True; why = 'no word'
         elif last in ART and (len(w1) <= 4 or '-' in w1) and (not w2[:1].islower() or LEX[(w1 + w2).lower()] == 0 and last not in ('in', 'es', 'et', 'er', 'ed')): keep = True; why = 'article'
         else:
@@ -324,6 +325,14 @@ def flow(items, T, M, page, first_mark='', role='body', prefix='X'):
         flush()
         m = re.match(r'[\d.]+\^:(\{bi:[a-z]\}\) .*)$', t) if kind == 'at' else None
         if m: kind = 'center'; t = M.markup(m.group(1))
+        n_ = int(lid[8:12]) if role == 'body' and lid else 0
+        if 733 <= n_ <= 735:      # Part II, pp. 284-286: what each source says of a red star, one paragraph to a source; the further lines stand at 7.6 mm
+            m = re.match(r'7\.6:(.*)$', t) if kind == 'at' else None
+            if m and re.match(r'\*\w+\*, [α-ω] ', m.group(1)): T.block((mk and r'\LMark{' + mk + '}') + r'\LStarHead{' + M.markup(m.group(1)) + '}', lid); T.star = True; pend = ''; continue
+            if m: T.line(M.markup(m.group(1)), False, lid, mk); pend = ''; continue
+            if kind == 'line' and par: T.star = False
+            if kind == 'line' and T.__dict__.get('star'): T.line(t, True, lid, mk, 'h'); pend = ''; continue
+        if n_ == 743 and kind == 'at' and re.match(r'(?:0:nr\.|7\.5:)', t): T.line(' '.join(M.markup(x.split(':', 1)[1].strip()) for x in t.split(' | ')), t[0] == '0', lid, mk, 'h'); pend = ''; continue      # p. 294: one paragraph to a star
         if kind in ('line', 'hang'):
             if kind == 'hang': T.line(t, False, lid, mk)
             else:
@@ -495,6 +504,7 @@ def finish(tex):
     tex = re.sub(r'\\textsyriac\{([^{}]*)\}([\u0300-\u036f]+)(?:\\textsyriac\{([^{}]*)\})?', lambda m: r'\textsyriac{%s%s%s}' % (m.group(1), m.group(2), m.group(3) or ''), tex); tex = tex.replace('κ\u0301', r'\AcK{}'); tex = re.sub(r'\\textgreek\{([^{}]*)([^{}])\}\u0304', r'\\textgreek{\1}\\Over{\\textgreek{\2}}', tex).replace(r'\textgreek{}', '')
     for a, b in ((r'\MoonSym{}', '{\\MoonFont ☾}'), (r'\SunSym{}', '{\\MoonFont ⊙}')): tex = tex.replace(a, b.replace('\\\\', '\\'))
     tex = re.sub(r'\\fontsize\{11\.1\}\{13\.8\}\\selectfont ', '', tex)
+    tex = re.sub('« (?=\\S)', '«~', tex); tex = re.sub('(?<=\\S) »', '~»', tex)       # a quotation mark is not torn from its words at the end of a line
     tex = c.scripts(tex); return re.sub(r'\n{3,}', '\n\n', tex).strip() + '\n'
 def put_notes(tex, ALL):
     def r(m): pdf, k = m.group(1).split('.'); return r'\PrNote{%s}{%s}{%s}' % (k, PP[int(pdf)], ALL[int(pdf)][k])

@@ -54,10 +54,13 @@ As in the star catalogue (see `../star_catalogue/README.md`). In addition:
 - **Codex forms in the footnotes** keep their printed dots, including three dots in a row below a tooth (ݐ, U+0750, p. 230 fn. 10) and dotless teeth (ى).
 - **Nallino's emendations** stay as printed in Part III. His footnotes give the codex reading, and his later notes in Part II sometimes take the emendation back. For p. 229, أَرْنَب, he writes «vix recte» on Part II p. 194, and Part II translates the codex name at p. 230 L15. Both are noted in the row's `doubt`.
 
+## Second reading
+
+On 27 December 2026 Claude Opus 5.6 at effort max read all names, headings and vowel signs of pp. 228–234 a second time beside enlargements of the print. 19 of the 179 rows and one footnote were corrected, 8 of the rows in their letters (228 R03, R04; 229 R01, L10, L12; 231 R05; 232 R19; 234 R08), the others in their vowel signs. The remarks in `doubt` were brought up to date. No number changed.
+
 ## Not done yet
 
 - Part II pp. 191–198 (master PDF 640–647): Nallino's notes on these tables (*Ad pag. 1–6*), with the comparison with Ptolemy's canon, al-Bīrūnī and al-Masʿūdī. Only the codex value of I1 is entered from them so far.
-- An independent second reading of the Arabic names and their harakat.
 
 ## Credits
 

@@ -63,7 +63,7 @@ def build(lang):
         key = ''
         if n in TITLE: x = TITLE[n]; key = r'\TabKey{tf-%s}{%s}' % (x[0], c.pdfstr(x[k])) + '\n'
         L.append(key + r'\begin{NTab}{%d}{%dmm}{%s}{%s}' % (n, W, 'S' if lib else 'N', '0' * d) + '\n' + conv(body, n) + '\n' + r'\end{NTab}')
-    (c.UP / f'tab-{lang}.tex').write_bytes(('\n'.join(L) + '\n').encode()); print('tables', lang, len(P), 'pages', P[0][0], '-', P[-1][0]); return [q[0] for q in P]
+    (c.UP / f'tab-{lang}.tex').write_bytes(re.sub('(?<=\\S) »', '~»', re.sub('« (?=\\S)', '«~', '\n'.join(L) + '\n')).encode()); print('tables', lang, len(P), 'pages', P[0][0], '-', P[-1][0]); return [q[0] for q in P]
 def rows():
     """how many entries stand on each of Nallino's pages of names, places and stars"""
     R = {}

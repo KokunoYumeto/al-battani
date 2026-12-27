@@ -29,7 +29,7 @@ def contents():
     S = lambda t: o.append(r"\CSub{%s}" % t)
     S("Before the text"); row("", "Nallino's preface: al-Battānī's life and works, the translations and the manuscript", "", "la-part-pre", "en-part-pre", "")
     row("", "Books and manuscripts that Nallino cites; his additions and corrections to Part I", "", "la-P25", "en-P25", "")
-    S("The Sabian Zīj"); row("", "Opening and list of the chapters", "ar-start", "la-n1", "en-start", "zh-start")
+    S("The Sabian Zīj"); row("", "Opening and list of the chapters", "ar-a1", "la-n1", "en-start", "zh-start")
     for k, (n, t) in T.items(): row(n, t, *["%s-c%s" % (l, k) for l in ("ar", "la", "en", "zh")])
     S("The tables")
     KEY = {"kings": "tab-chronology", "places": "tab-geography", "climes": "tab-climes", "stars": "tab-stars", "status": "tab-status1211"}
@@ -37,7 +37,7 @@ def contents():
     for p, (k, en, la, zh) in nalt.TITLE.items():
         q = KEY.get(k); row("", en, "ar-" + q if q else "", "la-tf-" + k, "en-" + (q or "tf-" + k), "zh-" + (q or "tf-" + k))
     row("", "The astrological figure", "ar-tab-astrological", "la-nII.299", "en-tab-astrological", "zh-tab-astrological")
-    S("Nallino on the text and the tables"); row("", "Notes to his translation (in the Latin at the foot of the pages)", "", "la-n1", "en-part-nte", "")
+    S("Nallino on the text and the tables"); row("", "Notes to the Arabic text and tables (in Latin at the foot of the Arabic pages; a key in Arabic stands before the text)", "ar-key", "", "en-part-art", ""); row("", "Notes to his translation (in the Latin at the foot of the pages)", "", "la-n1", "en-part-nte", "")
     row("", "Commentary on the chapters", "", "la-part-com", "en-part-com", ""); row("", "Preface to the tables; additions and corrections to the three parts", "", "la-part-int", "en-part-int", ""); row("", "Notes under the tables of the places and the stars", "", "la-tf-places", "en-part-tno", ""); row("", "Notes on the tables", "", "la-part-not", "en-part-not", "")
     row("", "Glossary of al-Battānī's Arabic", "", "la-part-glo", "en-part-glo", ""); row("", "Indexes", "", "la-part-ind", "en-part-ind", "")
     (c.UP / "contents.tex").write_bytes((r"""\clearpage\Drop{contents}{0}{Contents}
@@ -57,7 +57,7 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \vskip 3mm
 \noindent{\Large\color{Ink}Opus astronomicum\quad\textcolor{Hairline}{\textbar}\quad\ZhW{《萨比积尺》}\par}
 \vskip 3.5mm\Rule\vskip 3.5mm
-\noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of the Arabic and of all that Nallino wrote around it; and a Chinese translation of the book and its tables.\par}
+\noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of the Arabic and of all that Nallino wrote around it, his notes under the Arabic text and tables included; and a Chinese translation of the book and its tables.\par}
 \vskip 3.5mm
 \newcommand{\ReadingChoice}[3]{\par\vskip 4.5pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{16}{19}\selectfont #2}\kern 3.5pt\hbox{\normalsize\color{Ink}#3}}\hfil\raisebox{8pt}{\normalsize\sffamily p.~\PageFor{#1}\enspace{\large\(\longrightarrow\)}}}}\par\vskip 4.5pt\Rule}
 \noindent\Series{READ THE TEXT}\par\vskip 4pt\Rule
@@ -74,7 +74,7 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \noindent\begin{minipage}{\linewidth}\raggedright\small The numbers in the right margin are the pages of Nallino's Arabic text; each opens the Arabic at that page, and from the Arabic the English. The bold numbers in the left margin are the pages of Nallino's Latin; each opens the same page in Latin or in English. The line at the head of each page leads to the same place in the other languages.\par\end{minipage}
 \vskip 2mm\Rule\vskip 1.5mm
 \noindent{\sffamily\small\color{Ink}Generated under the coordination of Floris Alderliefste}\par\vskip 1pt
-\noindent{\scriptsize\color{Ink}AI-transcribed by Anthropic Claude Opus 5.5 at effort max (with Part~I front matter and pp.~1–53 by OpenAI ChatGPT at reasoning effort ultra, scan-checked by Claude Opus 5.6 at effort max). English canons AI-translated by OpenAI GPT-6.2 Sol at reasoning effort max, reviewed by Claude Opus 5.6 at effort high and max, and lexically aligned against primary Arabic sources by Google Gemini 4 Neon at extra high effort and Gemini 4 Carbon at high effort; Nallino's writings, tables, and Chinese AI-translated by Claude Opus 5.5 and 5.6 at effort max and GPT-6.2 Sol at reasoning effort max; AI-typeset by Claude Opus 5.6 at effort max.\par}
+\noindent{\scriptsize\color{Ink}AI-transcribed by Anthropic Claude Opus 5.5 at effort max (with Part~I front matter and pp.~1–53 by OpenAI ChatGPT at reasoning effort ultra, scan-checked by Claude Opus 5.6 at effort max). English canons AI-translated by OpenAI GPT-6.2 Sol at reasoning effort max, reviewed by Claude Opus 5.6 at effort high and max, and lexically aligned against primary Arabic sources by Google Gemini 4 Neon at extra high effort and Gemini 4 Carbon at high effort; Nallino's writings, tables, and Chinese AI-translated by Claude Opus 5.5 and 5.6 at effort max and GPT-6.2 Sol at reasoning effort max (his notes under the Arabic by Claude Opus 5.6 at effort max); AI-typeset by Claude Opus 5.6 at effort max.\par}
 \clearpage
 """
 def made():

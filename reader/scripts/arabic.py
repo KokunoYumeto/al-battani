@@ -1,11 +1,12 @@
 """arabic.py : the Arabic text of Nallino's Part III (S10-S12), its printed lines joined to paragraphs."""
-import re, json, csv, collections, common as c
+import re, json, csv, collections, onerun, common as c
 PAGES = sorted((f for s in ("S10", "S11", "S12") for f in (c.B / s / "textus/pages").glob("*.txt")), key=lambda f: -int(f.stem[-4:]))
 DIGIT = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 RUN = re.compile("([%s]+(?:[ ][%s]+)*)" % (c.AR, c.AR)); LAT = re.compile(r"[A-Za-z][A-Za-z.]*(?: [A-Za-z][A-Za-z.]*)*")
 # paragraphs that end without a full stop, before a figure
 CLOSE = {("95", "ذكَرْنا أنَّنا نرسُمها"), ("207", "الباقِيَيْن{n:2} ان شاء اللّٰه"), ("214", "وهذه صُورة اللّبْنَة"), ("216", "وهذه صورة العِضادة الطويلة")}
 REPORT = collections.defaultdict(list); FIRST = []
+ABJAD = dict(zip("ABCDEFGH", "ابجدهوزح"))      # the eight short chapters after the last, which have no number
 def inline(s, page, notes, used):
     """a line of the Arabic text: marks -> commands"""
     s = s.replace("{0}", "\uE000")
@@ -26,7 +27,7 @@ def inline(s, page, notes, used):
     return s.replace("\uE002", "}")
 def latin(s):
     """a note of Nallino's: Latin with Arabic words"""
-    keep = []
+    keep = []; s = re.sub(r"(?<=[A-Za-zāīū])- (?=[a-zāīū])", "", s)      # a word divided at the end of a printed line
     def st(x): keep.append(x); return "\uE010%d\uE011" % (len(keep) - 1)
     s = s.replace("{0}", st(r"\AbjadZero{}")); s = s.replace("&", r"\&").replace("%", r"\%")
     s = re.sub(r"\{ov:([^}]*)\}", lambda m: st(r"\AR{\Over{%s}}" % m.group(1)), s)
@@ -34,7 +35,8 @@ def latin(s):
     s = re.sub(r"\{sc:([^}]*)\}", r"\\textsc{\1}", s); s = re.sub(r"\{sp:([^}]*)\}", r"\\Name{\1}", s); s = re.sub(r"\{b:([^}]*)\}", r"\\textbf{\1}", s); s = re.sub(r"\{n:([^}]*)\}", r"\\textsuperscript{\1}", s)
     s = re.sub(r"\*([^*]+)\*", r"\\emph{\1}", s)
     s = RUN.sub(lambda m: r"\AR{%s}" % m.group(1), s)
-    return re.sub("\uE010(\\d+)\uE011", lambda m: keep[int(m.group(1))], s)
+    s = re.sub(r"\\AR\{([^{}]*)\}(\u200d?)((?:\. ?){3})\\AR\{([^{}]*)\}", r"\\AR{\1\2\3\4}", s)      # what is left of a worn place is one piece from right to left
+    return onerun.notes(re.sub("\uE010(\\d+)\uE011", lambda m: keep[int(m.group(1))], s))
 def parse(f):
     pdf = int(f.stem[-4:]); L = [l.rstrip("\n") for l in f.read_text(encoding="utf-8").split("\n") if l.strip() and not l.startswith(("%", "@obs"))]
     pr = L[0].split()[2].translate(DIGIT); L = L[1:]; k = L.index("@notes") if "@notes" in L else len(L); body, nt = L[:k], [x for x in L[k + 1:] if not x.startswith("@")]
@@ -97,7 +99,7 @@ def build():
                 else: state["head"].append(t)
                 if anchor == state["until"]:
                     u = state["unit"]; ti = " ".join(state["head"])
-                    out.append(r"\ArHead{%s}{%s}{%s}{%s}{%s}" % (state["label"] or r"\LR{%s}" % u[-1], u, ti + fresh, c.pdfstr(bookmark(u, H, rows)), r"\AR{الباب} %d" % int(u) if u.isdigit() else u[-1])); fresh = ""; state["until"] = None
+                    out.append(r"\ArHead{%s}{%s}{%s}{%s}{%s}" % (state["label"] or ABJAD[u[-1]], u, ti + fresh, c.pdfstr(bookmark(u, H, rows)), r"\ArChap{%d}" % int(u) if u.isdigit() else r"\AR{باب %s}" % ABJAD[u[-1]])); fresh = ""; state["until"] = None
                 continue
             if k == "text":
                 m = re.match(r"\{num:([^}]*)\}(.*)", a, re.S)
@@ -117,7 +119,7 @@ def build():
                 if cnt != len(it[q][2]): REPORT["figure labels"].append((pr, cnt, len(it[q][2])))
                 def lab(m):
                     x = next(labs, "?"); return m.group(1) + (r"\ArLab{%s}" % inline(x, pr, note, done)) + m.group(3)
-                fig = re.sub(r"(\\node\[[^\]]*\] at \([^)]*\) \{\\(?:normalsize|scriptsize|footnotesize|small) ?)((?:[^{}]|\{[^{}]*\})*)(\};)", lab, t); flushfig = r"\ArFig{%s}" % fig
+                fig, nf = re.subn(r"(\\node\[[^\]]*\] at \([^)]*\) \{\\[A-Za-z]+ ?)((?:[^{}]|\{[^{}]*\})*)(\};)", lab, t); assert nf == cnt == len(it[q][2]), ("figure labels", pr, nf, cnt, len(it[q][2])); fig = fig.replace(r"\LARGE", r"\normalsize"); flushfig = r"\ArFig{%s}" % fig
                 if par: state.setdefault("figs", []).append(flushfig)
                 else: out.append(flushfig)
             elif k == "table": flush(); out.append(table(a, it[q][2]))
@@ -132,7 +134,7 @@ def build():
     (c.UP / "zij-ar.tex").write_bytes((t + "\n").encode("utf-8")); return ends, num
 def bookmark(u, H, rows):
     a, (uu, b) = next((k, v) for k, v in H.items() if v[0] == u); R = [r for d in sorted({int(a[8:12]), int(b[8:12])}, reverse=True) for r in rows[d] if r["kind"] in ("h1", "h2", "text", "display")]; i = next(k for k, r in enumerate(R) if r["anchor"] == a); j = next(k for k, r in enumerate(R) if r["anchor"] == b)
-    return ". ".join(filter(None, [" ".join(r["text"] for r in R[i:j + 1] if r["kind"] == "h1") or u[-1], " ".join(r["text"] for r in R[i:j + 1] if r["kind"] != "h1")]))
+    return ". ".join(filter(None, [" ".join(r["text"] for r in R[i:j + 1] if r["kind"] == "h1") or ABJAD[u[-1]], " ".join(r["text"] for r in R[i:j + 1] if r["kind"] != "h1")]))
 def table(name, R):
     w = max(len(r) for r in R); rows = []
     for r in R: rows.append(" & ".join(r"\AR{%s}" % x.lstrip("=") for x in reversed(r)) + r" \\\hline")

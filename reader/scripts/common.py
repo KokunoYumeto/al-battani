@@ -87,7 +87,7 @@ def words(face, text, rtl):
             if m.group(2): WORDS[face].add(m.group(2)); out.append(m.group(1) + r"\Wd{%s}{%s}" % (face, m.group(2)) + m.group(3))
             else: out.append(w)
     t = "".join(out); return (r"\RtoL{%s}" if rtl else "{%s}") % t
-SWAP = str.maketrans("()[]«»‹›", ")(][»«›‹")
+SWAP = str.maketrans("()[]«»‹›<>", ")(][»«›‹><")
 def mirror(a):
     """brackets inside a run from right to left are written as they look on the page (the pieces in Latin letters keep theirs)"""
     out, i = [], 0

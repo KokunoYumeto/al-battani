@@ -45,7 +45,7 @@ def build():
     INTRO = {"p": r"The number of a note opens its row in the \Go{en-tab-geography}{English table}. After a Greek name stand the book, chapter and section of Ptolemy’s \emph{Geography}, with his longitude and latitude. Nallino’s remarks on these tables as a whole are on \Go{en-T09}{pp.~210–220}, and his later corrections on \Go{en-nII.XXVIII}{pp.~XXVIII–XXIX} and \Go{en-nII.215}{pp.~215–217}.",
              "s": r"The number of a note opens the row of the star in the \Go{en-tab-stars}{English catalogue}. B. is Baily, H. Halma, L. Liechtenstein’s Almagest of 1515, Pt. the reading in which these three agree, S. al-Ṣūfī, Pts. the magnitudes in al-Ṣūfī’s copies of the Almagest, Arg. Argelander, cod. the codex of the Escorial. Nallino explains them on \Go{en-nII.273}{p.~273}; his remarks on the catalogue begin on \Go{en-T30}{p.~269}, and his supplement to these notes is on \Go{en-nII.278}{pp.~278–283}.",
              "q": r"The number of a note opens the row of the star in the \Go{en-tab-status1211}{English table}. Nallino’s remarks on this table are on \Go{en-T31}{pp.~289–294}."}
-    pend = ""
+    pend = ""; NAMED = set()
     for r in N:
         k = "p" if r["id"] <= 236 else "s" if r["id"] <= 620 else "q"
         if r["k"] == "foot": continue
@@ -62,7 +62,7 @@ def build():
         lab = re.sub(r"\d+", lambda m: r"\Go{en-row-%s%s}{%s}" % (q, m.group(0), m.group(0)), n)
         if call: rest = "(1)\uE0F4" + rest
         rest = notes(rest, r); rest = rest.replace("\uE0F4", " ")
-        O.append(r"\TnNote{%s}{%s%s}{%s}" % ("".join(r"\TnKey{en-tn-%s}" % x for x in keys), mark, lab, rest))
+        O.append(r"\TnNote{%s}{%s%s}{%s}" % ("".join(r"\TnKey{en-tn-%s}" % x for x in keys if x not in NAMED), mark, lab, rest)); NAMED.update(keys)      # two notes on one star: its row leads to the first
         for m in re.finditer(r"\\TnPage\{(\d+)\}", rest): last = m.group(1)
     left = [(r["id"], page(r)) for L1 in foot.values() for r in L1 if r["id"] not in used]
     t = "\n\n".join(O); t = t.replace("@@CONS@@", r"{\small\noindent\raggedright " + r" \textperiodcentered{} ".join(r"\Go{en-tc-%s}{%s}" % (x[0], x[1].replace(" ", "~")) for x in CONS) + r"\par}")

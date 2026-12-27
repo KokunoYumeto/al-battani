@@ -89,9 +89,12 @@ This needs XeLaTeX with polyglossia, Amiri, Linux Libertine O and FreeSerif.
 
 The scripts in `tools/` cut page and cell images from the scans used for reading. They expect the scans at local paths.
 
+## Second reading
+
+On 27 December 2026 Claude Opus 5.6 at effort max read all names, headings and vowel signs of pp. 245–274 a second time beside enlargements of the print. 118 of the 576 rows were corrected, 6 of them in their letters (254 R03; 255 R16; 256 R15; 258 R08; 270 R17, R18), the others in their vowel signs. In 270 R17 the word is خَلْفه, “in its hind part”, as Ptolemy describes Procyon; its ل is broken in the print. The remarks in `doubt` were brought up to date. No number changed.
+
 ## Not done yet
 
-- An independent second reading of the Part III text (the descriptions and their harakat) by a reader other than the transcriber.
 - Nallino's general remarks after the tables (*animadversiones generales*) are not part of this batch.
 
 ## Credits

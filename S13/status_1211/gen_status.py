@@ -18,11 +18,11 @@ NO_MAG = {"M3"}                                       # the third table has no m
 
 def p3_head(text, has_mag):
     off = 1 if has_mag else 0
-    mag = r"\multirow{2}{*}{\rotatebox[origin=c]{90}{\scriptsize مراتب العظم}} & " if has_mag else ""
+    mag = r"\multirow{2}{*}{\rotatebox[origin=c]{90}{\scriptsize مراتب العظمة}} & " if has_mag else ""
     return (mag + r"\multirow{2}{*}{\parbox{36mm}{\centering %s}} & " % text +
-            r"\multicolumn{2}{c|}{\parbox{15mm}{\centering ابعادها عن معدّل النهار}} & \multirow{2}{*}{\rotatebox[origin=c]{90}{\scriptsize علامات الجهة}} & "
+            r"\multicolumn{2}{c|}{\parbox{15mm}{\centering ابعادها عن معدّل النهار}} & \multirow{2}{*}{\rotatebox[origin=c]{90}{\scriptsize جهات الابعاد}} & "
             r"\multicolumn{2}{c|}{\parbox{15mm}{\centering ارتفاعها في وسط السماء}} & \multicolumn{2}{c|}{\parbox{15mm}{\centering نصف مكثها فوق الارض}} & "
-            r"\multicolumn{2}{c|}{\parbox{15mm}{\centering الاجزاء التي تتوسط السماء معها}} & \multicolumn{2}{c|}{\parbox{15mm}{\centering الاجزاء التي معها تطلع}} & "
+            r"\multicolumn{2}{c|}{\parbox{15mm}{\centering الاجزاء التي تتوسَّط السماء معها}} & \multicolumn{2}{c|}{\parbox{15mm}{\centering الاجزاء التي معها تطلع}} & "
             r"\multicolumn{2}{c|}{\parbox{15mm}{\centering الاجزاء التي معها تغيب}} \\ " + r"\cline{%d-%d}\cline{%d-%d}" % (2 + off, 3 + off, 5 + off, 14 + off) +
             "\n" + (" & " if has_mag else "") + r" & درج & دقائق & & درج & دقائق & درج & دقائق & درج & دقائق & درج & دقائق & درج & دقائق \\ \hline")
 

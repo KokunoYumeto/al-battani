@@ -54,9 +54,9 @@ As in the star catalogue (see `../star_catalogue/README.md`). In addition:
   - شل for 330 (Maghribi value 1030).
 - **Dotless letters** whose reading is fixed by Part II, the arithmetic or Nallino's note are written with `{rd:printed=read}`, for example `{rd:ٯ=ق}` for a qāf/fāʾ without dots.
 
-## Not done yet
+## Second reading
 
-An independent second reading of the Arabic names and their harakat.
+On 27 December 2026 Claude Opus 5.6 at effort max read all names, headings and vowel signs of pp. 275–279 a second time beside enlargements of the print. 14 of the 88 rows were corrected, all in their vowel signs. Three column heads, the folio line of p. 279 and the note printed under it had been wrong or missing and were entered from the print. No number changed.
 
 ## Credits
 

@@ -27,8 +27,8 @@ def make():
         if not any(o.startswith("--la=") for o in opt) or any("tab-la" in o for o in opt): import nalt; nalt.build("la"); c.LAPARTS.append("tab-la"); files.append("tab-la")
         body.insert(0, "\\Enter{la}\\thispagestyle{zijfirst}\\LatinHyphens\n\\LangTitle{VERSIO LATINA}{Opus astronomicum}{%s}{%s}\n%s\\EnglishHyphens" % (r"Latine versum, adnotationibus instructum a Carolo Alphonso Nallino", c.pdfstr("Latin: Opus astronomicum, translated by C. A. Nallino"), laorder.lain(c.LAPARTS)))
     if "ar" in PARTS:
-        import arabic; ends, _ = arabic.build(); files += ["zij-ar", "zijtab-ar"]; import artab; artab.build(); print("Arabic: pages", len(arabic.FIRST), {k: len(v) for k, v in arabic.REPORT.items()})
-        body.insert(0, "\\Enter{ar}\\thispagestyle{zijfirst}\n\\begin{RightToLeft}{AR}\\ArText\n\\ArTitle{النصّ العربيّ}{كتاب الزيج الصابئ}{تأليف ابي عبد اللّٰه محمّد بن سنان بن جابر الحرّانيّ المعروف بالبتّانيّ}{%s}\n\\input{zij-ar}\n\\end{RightToLeft}\n\\marks\\UnMarks{\\unexpanded{\\AR{الجداول}}}\n\\input{zijtab-ar}" % c.pdfstr("Arabic: كتاب الزيج الصابئ"))
+        import arabic; ends, _ = arabic.build(); files += ["zij-ar", "zijtab-ar"]; import artab; artab.build(); print("Arabic: pages", len(arabic.FIRST), {k: len(v) for k, v in arabic.REPORT.items()}); import artnotes, arkey; artnotes.build(); arkey.build(); files += ["key-ar", "corr-ar", "art-en"]
+        body.insert(0, "\\Enter{ar}\\thispagestyle{zijfirst}\n\\begin{RightToLeft}{AR}\\ArText\n\\ArTitle{النصّ العربيّ}{كتاب الزيج الصابئ}{تاليف ابي عبد اللّٰه محمّد بن سنان بن جابر الحرّانيّ المعروف بالبَتّانيّ}{%s}\n\\input{key-ar}\n\\input{zij-ar}\n\\end{RightToLeft}\n\\marks\\UnMarks{\\unexpanded{\\AR{الجداول}}}\n\\input{zijtab-ar}\n\\input{corr-ar}" % c.pdfstr("Arabic: كتاب الزيج الصابئ"))
     import anchors; anchors.run([l for l in ("ar", "en", "zh", "la") if l in PARTS])
     if "--front" in opt:
         import front; front.build(); files += ["cover", "contents", "glossary", "glossary-zh", "names-zh", "english-made", "back"]

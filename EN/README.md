@@ -43,7 +43,7 @@ The column «reference» gives the place(s) in Nallino's Arabic *Zīj* (Part III
 
 **Done:** an English translation of al-Battānī's commentary on Ptolemy's *Tetrabiblos*, the whole commentary with its two tables, in [commentary/](commentary/).
 
-**Done:** an English translation of Nallino's own Latin writing on the *Zīj* (his commentary on the canons, his notes on the tables, his prefaces, addenda, glossary and indexes), in [nallino/](nallino/). His notes under the tables of places and stars, which had been missing in full, were added on 23 December 2026: [nallino/notes_under_tables.tsv](nallino/notes_under_tables.tsv).
+**Done:** an English translation of Nallino's own Latin writing on the *Zīj* (his commentary on the canons, his notes on the tables, his prefaces, addenda, glossary and indexes), in [nallino/](nallino/). His notes under the tables of places and stars, which had been missing in full, were added on 23 December 2026: [nallino/notes_under_tables.tsv](nallino/notes_under_tables.tsv). His 1,000 notes under the Arabic text and tables of Part III followed on 27 December: [nallino/notes_under_arabic.tsv](nallino/notes_under_arabic.tsv).
 
 **Done:** the tables of Part II that Part III does not print in Arabic (Part II pp. 7–188: the weekday marks, the concordance of the eras, the mean motions, the syzygies, the spherical tables, the equations, the eclipses, the parallaxes, the planets, their stations, latitudes and apparitions, the revolutions of the years), with English in place of Nallino's Latin heads, in [tables_part2/](tables_part2/). Read [tables_part2/tables_en.pdf](tables_part2/tables_en.pdf).
 
