@@ -146,6 +146,12 @@ Its files are in [prior/zenodo-20584850/](prior/zenodo-20584850/), except the la
 
 This repository is the maintained home of the edition from now on.
 
+## The word list, and an invitation to check it
+
+The words of the book stand in [`EN/glossary.tsv`](EN/glossary.tsv). It does not stand alone: [the Arabic words of all our books side by side](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/glossaries/side-by-side/arabic.md) shows where the same word occurs in several of them, what each has for it, and why, where they differ.
+
+Nobody behind these editions is an expert on the language. They were made by a person who checks whether things make sense, and by AI models that know something about the language and about the mathematics. If you know better, please tell us in an [issue](https://github.com/KokunoYumeto/al-battani/issues): a word that is wrong or should be chosen differently, a mistake, a better way to do this. One line is enough.
+
 ## Credits
 
 - al-Battānī: author of the Arabic text and tables.
