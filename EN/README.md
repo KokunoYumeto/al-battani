@@ -1,6 +1,6 @@
 # al-Battānī, *al-Zīj al-Ṣābiʾ* — an English translation
 
-An English translation of the canons of al-Battānī's *Zīj*: the list of the 57 chapters and the chapters themselves, translated from the Arabic text as Nallino printed it in Part III of his edition (Rome, 1899), which this repository transcribes line by line in [S10](../S10/textus/), [S11](../S11/textus/) and [S12](../S12/textus/). We know of no other complete translation of the *Zīj* into a modern language; Nallino translated it into Latin (Part I, Milan, 1903). The chapters were translated anew on 24 December 2026: [how, and with which instruction](voice/).
+An English translation of the canons of al-Battānī's *Zīj*: the list of the 57 chapters and the chapters themselves, translated from the Arabic text as Nallino printed it in Part III of his edition (Rome, 1899), which this repository transcribes line by line in [S10](../S10/textus/), [S11](../S11/textus/) and [S12](../S12/textus/). We know of no other complete translation of the Arabic *Zīj* into a modern language. Nallino translated it into Latin (Part I, Milan, 1903). An English version of the medieval Latin of Plato of Tivoli, made by AI from the print of 1645, stands in [Source Library](https://sourcelibrary.org/book/de-scientia-stellarum-zij-al-sabi-albategnius); we have not compared it with ours yet. The chapters were translated anew on 24 December 2026: [how, and with which instruction](voice/).
 
 ## What the translation aims at
 
