@@ -19,6 +19,8 @@ Each volume opens with a cover that names the commit of its sources and a conten
 
 **Bound again on 27 December 2026** with `assemble.py --commit ba632b4`. The Arabic volume has the second reading of the names, headings and vowel signs in the tables of dates, places and stars (S13: 193 rows, no number), five words of the text whose alif carries a waṣla (pp. 6, 16, 191 and 194), one letter of the figure on p. 70, and a running head in Arabic with the page numbers in Arabic digits. The Latin volume differs only in its cover. The covers name what Claude Opus 5.6 checked in December. The pages and bookmarks are the same.
 
+**Bound again on 2 January 2027** with `assemble.py --commit 050182c`. The Arabic volume has 27 corrected words in S10 to S12 ([the list](receipts/arabic_corrections_20270102.tsv)), 26 of them found by a comparison with the transcription of Nallino's print in the Arabic and Latin Corpus (Würzburg; Azzam Hasan), one while the Latin of Plato of Tivoli was read beside the text. The Latin volume differs only in its cover. The pages and bookmarks are the same.
+
 ## Integration (`integration/`)
 
 `python coverage_ab01.py`, `python compare_duplicates.py`, then `python integrate.py`; 15 checks, all pass (`integration_receipt.json`).
