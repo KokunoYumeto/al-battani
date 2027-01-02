@@ -20,6 +20,8 @@ It says nothing about al-Battānī himself. We had tried that first: a page on h
 6. Last, the words for peoples, religions and countries were looked at once more beside the Arabic. A glossary carries the view of the people it was taken from: Nallino's Latin calls the emperor Julian “the pagan”, and our tables had taken that over; the Arabic has *al-ḥanīf*, a word that the Qurʾān uses of Abraham. Such words are kept now, and what stands before the tables of the kings explains them.
 
 
+7. In January 2027 the English was read beside the two medieval translations, which were made from other Arabic copies: [january_2027.md](january_2027.md).
+
 ## What we noticed
 
 - The new translator found many slips of the text that the first English had passed over, because it was asked to report them. 35 of them have a note now. Each was reckoned again before it was entered.
@@ -35,5 +37,8 @@ It says nothing about al-Battānī himself. We had tried that first: a page on h
 | [translation_general_example.txt](translation_general_example.txt) | the fifth of these prompts, whole, as it was sent for al-Khwārizmī's *Algebra* |
 | [instructions_chapters.txt](instructions_chapters.txt) | the instruction as it was sent, with the glossary |
 | [instructions_reading.txt](instructions_reading.txt) | the brief for the readers |
+| [january_2027.md](january_2027.md) | the reading beside the Latin of Plato of Tivoli and the Castilian |
+| [january_2027_changes.tsv](january_2027_changes.tsv) | every sentence and note that was changed then, with what stood there before |
+| [instructions_reading_beside.txt](instructions_reading_beside.txt) | the two briefs for those readers |
 
 Everything in this folder is dedicated to the public domain (CC0 1.0).

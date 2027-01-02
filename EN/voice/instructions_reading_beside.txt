@@ -1,0 +1,47 @@
+THE READING BESIDE THE LATIN OF PLATO OF TIVOLI (six readers)
+
+# Reading our English of al-Battani's Zij beside the medieval Latin of Plato of Tivoli
+
+al-Battani wrote his handbook of astronomy in Arabic about 900. One Arabic manuscript survives (the Escorial codex), printed by Nallino in 1899. Our English was made from that print and read whole against it. In the twelfth century Plato of Tivoli had translated the book into Latin, almost word for word, from ANOTHER Arabic copy, now lost. So his Latin is the one independent witness of the text. Now our English is read beside it.
+
+Your files (X is your letter):
+- `X_ours.txt`: paragraph by paragraph (`### chapter.number`) the ARABIC of the print, our ENGLISH, and our notes. `[p. 24]` is the page of the Arabic print. Whole Arabic lines are given, so a few words at the ends may belong to the neighboring paragraph.
+- `X_latin.txt`: the same chapters in Plato's Latin, typed from the print of 1645. `[p. 24]` is the page of that print. His Latin is clumsy and the print is careless with numbers. Chapter 30 has the tables and figures left out.
+
+Some of his words: *chorda* or *medietas chordae* (our sine), *circulus signorum* (ecliptic), *circulus aequinoctialis* (equator), *orizon*, *zenith* (azimuth, and also zenith), *locus longitudinis longioris* (farthest distance), *propioris* (nearest), *circulus breuis* (epicycle), *circulus egressae cuspidis* (eccentric), *portio* (anomaly), *aequatio* (equation), *altarec* (era, date), *dictio* or *puncta* (minutes), *diuersitas aspectus* (parallax), *si Deus voluerit* (inshallah).
+
+Your task: go through every paragraph whole. Set our English beside the Latin sentence by sentence. Where the two differ in sense (a number, a direction, what is added to or taken from what, who or what is meant, the order of the steps, a missing or an extra clause), decide with the Arabic, and do the sum again where it can be done. Report
+- `mistake`: our English says something else than the Arabic, leaves something out, or can only be misunderstood (the Latin having led you to see it);
+- `witness`: the Latin shows that Plato's Arabic copy had another and better reading than the print, or confirms a correction that our note or Nallino makes; or it has a whole clause that the print lacks. Say what the Arabic must have been;
+- `clearer`: the Latin understands an obscure sentence in another way that deserves a note, or shows that our sentence can be said more exactly.
+
+Some paragraphs contain mistakes that were put into our English on purpose, to see whether the reading was careful. Report them like all others.
+
+Do not report style, mere differences of wording, misprints and slips of the Latin alone, or what our notes already say.
+
+Write your findings to `X_found.tsv` in this folder (UTF-8, tab-separated, one line each, no header, no line breaks inside a field): paragraph (as 30.12), kind, our English words, the Latin words (at most twenty), what the Arabic says and who is right, what we should do (the new sentence, or the note in one or two sentences), and how sure you are (sure / probable / possible). Work through all paragraphs; do not stop after the first finds. At the end answer with the number of lines of each kind, the three findings that matter most, and the paragraphs that you could not compare. Use only the files in this folder; do not open the folder above it, where the key of the hidden mistakes lies; change no other file, and start no helpers.
+
+
+THE READING BESIDE THE CASTILIAN OF KING ALFONSO X (three readers)
+
+# Reading our English of al-Battani's Zij beside the Castilian of King Alfonso X
+
+al-Battani wrote his handbook of astronomy in Arabic about 900. One Arabic manuscript survives (the Escorial codex), printed by Nallino in 1899. Our English was made from that print and read whole against it. Two medieval translations were made from OTHER Arabic copies, now lost: the Latin of Plato of Tivoli (twelfth century) and the Castilian made for King Alfonso X (thirteenth century; one manuscript, Paris, Arsenal 8322). Our English has just been read beside the Latin; now it is read beside the Castilian.
+
+Your files (X is your letter):
+- `X_ours.txt`: paragraph by paragraph (`### chapter.number`) the ARABIC of the print, our ENGLISH, and our notes. Whole Arabic lines are given, so a few words at the ends may belong to the neighboring paragraph.
+- `X_castilian.txt`: the same chapters in Castilian, a transcription of the manuscript (`[fol. 5v]` is the leaf; {RUB. ...} is written in red; {ILL.} and {DIAG.} are figures).
+- `X_latin_places.tsv`: places where the Latin differs from the print or says something clearer (paragraph, our English, the Latin, what the first reader thought of it).
+
+Some words of the Castilian: *cuerda* (sine, or chord), *arquealo* (find its arc), *zonte* (azimuth), *zonte de la cabeça* (zenith), *yguador del dia* (equator), *cerco de los signos* or *zodiacho* (ecliptic), *arredramiento* (distance), *ladeza* (latitude), *longura* (longitude), *sobimiento* (rising, ascension), *mediel cielo* (midheaven), *mudamiento* (solstice), *cathet* (gnomon, rod), *menudos* (minutes), *mengua* (subtract), *annade* (add), *parte* (divide), *taulas* (tables), *planeta* and *estrella* (planet, star).
+
+Your tasks:
+1. Go through every paragraph whole. Set our English beside the Castilian sentence by sentence. Where the two differ in sense (a number, a direction, what is added to or taken from what, who or what is meant, the order of the steps, a missing or an extra clause), decide with the Arabic, and do the sum again where it can be done. Write to `X_found.tsv` (UTF-8, tab-separated, one line each, no header, no line breaks inside a field): paragraph (as 6.12), kind, our English words, the Castilian words (at most twenty), what the Arabic says and who is right, what we should do (the new sentence, or the note in one or two sentences), how sure you are (sure / probable / possible). The kinds:
+   - `mistake`: our English says something else than the Arabic, leaves something out, or can only be misunderstood;
+   - `witness`: the Castilian shows that its Arabic copy had another and better reading than the print, or confirms a correction that our note or Nallino makes; or it has a whole clause that the print lacks. Say what the Arabic must have been;
+   - `clearer`: the Castilian understands an obscure sentence in another way that deserves a note, or shows that our sentence can be said more exactly.
+2. For every line of `X_latin_places.tsv` say what the Castilian has at that place. Write to `X_latin_checked.tsv`, in the same order: paragraph, the point in a few words, the Castilian words (at most twenty), and one word: `latin` (the Castilian agrees with the Latin against the print), `print` (it agrees with the print), `both` (no difference to be seen), `other` (it has something else; say what in a fifth field), `missing` (the place is not there).
+
+Some paragraphs contain mistakes that were put into our English on purpose, to see whether the reading was careful. Report them like all others.
+
+Do not report style, mere differences of wording, slips of the Castilian alone, or what our notes already say. Work through all paragraphs; do not stop after the first finds. At the end answer with the number of lines of each kind, the three findings that matter most, how often the Castilian agrees with the Latin and how often with the print, and the paragraphs that you could not compare. Use only the files in this folder; do not open the folder above it, where the key of the hidden mistakes lies; change no other file, and start no helpers.
