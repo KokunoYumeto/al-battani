@@ -6,9 +6,9 @@
 |---|---|---|
 | Arabic | 6 | a key in Arabic to the words of Nallino's Latin notes; al-Battānī's text (57 chapters and the eight short chapters after them) and the tables of Nallino's Part III, with his Latin notes under them |
 | Latin | 213 | Nallino's prefaces, his translation with its notes, the commentary, the number tables with his notes, the glossary, the indexes |
-| English | 962 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then what Nallino wrote himself, translated in full from his Latin: his 1,000 notes under the Arabic text and tables (from p. 1368), notes under the tables of places and stars, prefaces, notes to his translation, commentary, notes on the tables, glossary, indexes. His Latin translation is not translated a second time |
-| Chinese | 1859 | the book and its tables, translated from the Arabic |
-| Appendix | 2146 | glossary (Arabic, Latin, English, with primary-Arabic and English references), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, how the English was made (p. 2215), sources and credits |
+| English | 962 | the book and its tables, translated from the Arabic with Nallino's Latin as the check on the sense; then what Nallino wrote himself, translated in full from his Latin: his 1,000 notes under the Arabic text and tables (from p. 1374), notes under the tables of places and stars, prefaces, notes to his translation, commentary, notes on the tables, glossary, indexes. His Latin translation is not translated a second time |
+| Chinese | 1868 | the book and its tables, translated from the Arabic |
+| Appendix | 2155 | glossary (Arabic, Latin, English, with primary-Arabic and English references), the Chinese terms with the official Chinese lists of terms, a guide to numbers and signs, how the English was made (p. 2221), sources and credits |
 
 In the English tables of places and stars a colored number opens Nallino's note on that row, and the number at the note leads back. The number of a note under the Arabic opens its English, and the number there leads back.
 
