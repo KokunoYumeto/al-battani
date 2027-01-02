@@ -1,10 +1,13 @@
 # Arabic-to-Arabic Primary-Source Glossary (`old_readers_ar.tsv`) & Cross-Work Standardization for al-Battānī's *Kitāb al-Zīj al-Ṣābiʾ*
 
-Compiled on 25 December 2026 by **Google Gemini 4 Neon at extra high effort** (`gemini-4-neon-xhigh`, verified directly in `transcript.jsonl` for coordinator `4d70d5ee` and all four research subagents: Group 1 `864b1961` [51 turns], Group 2 `4c356974` [62 turns], Group 3 `e4aef7b8` [79 turns], and Group 4 `34ddc049` [81 turns]), following the methodology of `Documents/rules/EDITIONS.md` ("Words that no English word covers: a glossary in the language of the original") and `alkhwarizmi/old_readers/`.
+> **Correction, 2 January 2027 (Anthropic Claude Opus 5.6 at effort max).** In the OpenITI texts a page mark closes its page; on 25 December 2026 the marks had been read as opening it, so most page numbers of the old Arabic books were one too low. In `old_readers_ar.tsv` each quotation has been looked up again: 497 of its 539 references with pages changed. In the word list (`../glossary.tsv`) the pages are corrected too, and a reference whose page does not have the word of its row was replaced or taken out. Sizes and checksums below are those of 25 December.
+
+
+Compiled on 25 December 2026 by **Google Gemini 4 Neon at extra high effort** (`gemini-4-neon-xhigh`), following the methodology of `Documents/rules/EDITIONS.md` ("Words that no English word covers: a glossary in the language of the original") and `alkhwarizmi/old_readers/`.
 
 ## Deliverables
 
-All files reside strictly inside `C:\Users\Floris\Documents_bulk\editions_standard_20261221\albattani\old_readers\`:
+The files were made in the folder `albattani/old_readers/`:
 
 | File | Size | SHA-256 | Role |
 |---|---:|---|---|
@@ -33,7 +36,7 @@ All files reside strictly inside `C:\Users\Floris\Documents_bulk\editions_standa
   - Duplicate `(word, quotation)` rows across all 120 terms: `0`
   - Missing source files: `0`
   - Full-text word-for-word mismatches: `0`
-  - Page/verse/line locus mismatches: `0`
+  - Page/verse/line locus mismatches: `0` (by the old reading of the page marks; see the correction above)
   - Missing or extra terms / thin terms (`<5` rows) / non-al-Battānī opening rows: `0`
   - Unreferenced files in `sources/`: `0`
 

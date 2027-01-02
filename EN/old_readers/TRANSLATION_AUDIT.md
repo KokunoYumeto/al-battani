@@ -1,9 +1,12 @@
 # Translation & Glossary Audit: al-Battānī's *Kitāb al-Zīj al-Ṣābiʾ* (`zij-en.tex`, `zijtab-en.tex`, `EN/glossary.tsv`, & `upload/glossary.tex`) Against Pure Arabic Primary Sources
 
+> **Correction, 2 January 2027 (Anthropic Claude Opus 5.6 at effort max).** In the OpenITI texts a page mark closes its page; on 25 December 2026 the marks had been read as opening it, so most page numbers of the old Arabic books were one too low. In `old_readers_ar.tsv` each quotation has been looked up again: 497 of its 539 references with pages changed. In the word list (`../glossary.tsv`) the pages are corrected too, and a reference whose page does not have the word of its row was replaced or taken out. This audit is a record of 25 December and keeps its page numbers.
+
+
 **Date:** 25 December 2026  
 **Audited primary Arabic edition:** `E_PD_ALBATTANI_ZIJ_AR_LA_EN_V3_20261224/upload/zij-ar.tex` (Nallino 1899 Arabic prose, pp. 1–226) and `zijtab-ar.tex` (astronomical tables, chronological king-lists, p. 244 astrological circle, star catalogue pp. 245–274, and year-1211 star tables pp. 275–279)  
 **Audited English translation:** `E_PD_ALBATTANI_ZIJ_AR_LA_EN_V3_20261224/upload/zij-en.tex` and `zijtab-en.tex` (24 December 2026, OpenAI GPT-6.2 Sol at highest effort; reviewed by Anthropic Claude Opus 5.6 at effort high/max)  
-**Audited companion glossary:** `C:\Users\Floris\Documents\Papors\Chatnotes\CHat translates and clean\al-battani\EN\glossary.tsv` (359 data rows) and the matching typeset `E_PD_ALBATTANI_ZIJ_AR_LA_EN_V3_20261224/upload/glossary.tex` (359 `\GRow` entries)  
+**Audited companion glossary:** `EN/glossary.tsv` (359 data rows) and the matching typeset `E_PD_ALBATTANI_ZIJ_AR_LA_EN_V3_20261224/upload/glossary.tex` (359 `\GRow` entries)  
 **Primary-source baseline:** `albattani/old_readers/old_readers_ar.tsv` — **826 verified verbatim pure Arabic-to-Arabic quotations** across **120 target terms** and **43 primary Arabic texts** (`zij-ar.tex`, `zijtab-ar.tex`, and 41 premodern 8th–18th c. Arabic works in `albattani/old_readers/sources/`)  
 **Scope boundary:** This document is a diagnostic audit only. Neither `E_PD_ALBATTANI_ZIJ_AR_LA_EN_V3_20261224/` nor `al-battani` repository files have been modified in this pass.
 

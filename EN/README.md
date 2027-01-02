@@ -28,7 +28,7 @@ The first English was made chapter by chapter in October 2026: each paragraph wa
 
 ## The works cited in the glossary
 
-The column «reference» gives the place(s) in Nallino's Arabic *Zīj* (Part III, pp. 1–279), followed by premodern Arabic definitions or parallels (verified verbatim in [old_readers/old_readers_ar.tsv](old_readers/old_readers_ar.tsv)) and/or a standard English work. Where a cited English work uses another word than this translation, that word stands in brackets.
+The column «reference» gives the place(s) in Nallino's Arabic *Zīj* (Part III, pp. 1–279), followed by premodern Arabic definitions or parallels (the passages themselves stand in [old_readers/old_readers_ar.tsv](old_readers/old_readers_ar.tsv); all pages were looked up again on 2 January 2027) and/or a standard English work. Where a cited English work uses another word than this translation, that word stands in brackets.
 
 - **van Dalen:** Benno van Dalen, *Ptolemaic Tradition and Islamic Innovation: The Astronomical Tables of Kūshyār ibn Labbān* (Ptolemaeus Arabus et Latinus, Texts 2), Turnhout: Brepols, 2021. Open access at [ptolemaeus.badw.de](https://ptolemaeus.badw.de/publications). Cited from its glossary of Arabic terms, pp. 553–565.
 - **Wright:** al-Bīrūnī, *The Book of Instruction in the Elements of the Art of Astrology*, translated by R. Ramsay Wright, London: Luzac, 1934. Cited by section.

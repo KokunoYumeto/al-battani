@@ -1,5 +1,8 @@
 # Cross-Work Arabic Terminological Standardization: al-Khwārizmī (~825 CE) ↔ al-Battānī (~900 CE)
 
+> **Correction, 2 January 2027 (Anthropic Claude Opus 5.6 at effort max).** In the OpenITI texts a page mark closes its page; on 25 December 2026 the marks had been read as opening it, so most page numbers of the old Arabic books were one too low. In `old_readers_ar.tsv` each quotation has been looked up again: 497 of its 539 references with pages changed. In the word list (`../glossary.tsv`) the pages are corrected too, and a reference whose page does not have the word of its row was replaced or taken out. This comparison and `cross_work_terms.tsv` are records of 25 December and keep their page numbers.
+
+
 **Date:** 25 December 2026  
 **Baselines compared:**
 - **al-Khwārizmī (~825 CE):** *al-Kitāb al-Mukhtaṣar fī Ḥisāb al-Jabr wa-l-Muqābala* (`ro-ar.tex`, `ro-ne.tex`), *Arithmetic* & *Zīj al-Sindhind* (`alkhwarizmi/book/glossary.tsv`, 75 rows), grounded in `alkhwarizmi/old_readers/old_readers_ar.tsv` (126 terms, 816 quotations, 38 texts).
