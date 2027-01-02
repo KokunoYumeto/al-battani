@@ -50,9 +50,9 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \thispagestyle{empty}\noindent\Series{READING EDITION IN ARABIC, LATIN, ENGLISH AND CHINESE}\par
 \vspace*{1.5mm}
 \noindent{\LARGE\color{Ink}al-Battānī}\par
-\vskip 5mm
+\vskip 3.5mm
 \noindent{\color{Ink}\GSsize{31}{40}\AR{كتاب الزيج الصابئ}\par}
-\vskip 4mm
+\vskip 3mm
 \noindent{\fontsize{27}{32}\selectfont\color{Ink}The Sabian Zīj\par}
 \vskip 3mm
 \noindent{\Large\color{Ink}Opus astronomicum\quad\textcolor{Hairline}{\textbar}\quad\ZhW{《萨比积尺》}\par}
@@ -60,17 +60,17 @@ COVER = r"""\Drop{cover}{0}{al-Battānī, The Sabian Zīj}
 \noindent{\large al-Battānī (Albategnius, died 929) observed the sky at Raqqa on the Euphrates and wrote this handbook of astronomy: 57 chapters of rules, with their reasons, and the tables to reckon with. Here are the Arabic text and tables after the edition of Carlo Alfonso Nallino (Milan, 1899–1907); Nallino's Latin translation, commentary, notes, glossary and indexes; an English translation of the Arabic and of all that Nallino wrote around it, his notes under the Arabic text and tables included; and a Chinese translation of the book and its tables.\par}
 \vskip 1.5mm\noindent{\small Earlier translations: into Latin by Plato of Tivoli (twelfth century, printed in 1537 and 1645) and by Nallino (1903), into Castilian in the thirteenth century. Our English has been read beside all three. An English version of the Latin of 1645, made by AI, is in \href{https://sourcelibrary.org/book/de-scientia-stellarum-zij-al-sabi-albategnius}{Source Library}.\par}
 \vskip 2.5mm
-\newcommand{\ReadingChoice}[3]{\par\vskip 4.5pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{16}{19}\selectfont #2}\kern 3.5pt\hbox{\normalsize\color{Ink}#3}}\hfil\raisebox{8pt}{\normalsize\sffamily p.~\PageFor{#1}\enspace{\large\(\longrightarrow\)}}}}\par\vskip 4.5pt\Rule}
+\newcommand{\ReadingChoice}[3]{\par\vskip 3pt\noindent\Go{#1}{\hbox to\linewidth{\vbox{\hbox{\fontsize{16}{19}\selectfont #2}\kern 3.5pt\hbox{\normalsize\color{Ink}#3}}\hfil\raisebox{8pt}{\normalsize\sffamily p.~\PageFor{#1}\enspace{\large\(\longrightarrow\)}}}}\par\vskip 3pt\Rule}
 \noindent\Series{READ THE TEXT}\par\vskip 4pt\Rule
 \ReadingChoice{ar-start}{Arabic\enspace\AR{العربيّة}}{the text and the tables of the Escorial manuscript, as Nallino printed them}
 \ReadingChoice{la-start}{Latin}{Nallino's translation and all that he wrote on the book, with his tables}
 \ReadingChoice{en-start}{English}{the book from the Arabic, and Nallino's writings on it from his Latin}
 \ReadingChoice{zh-start}{Chinese\enspace\ZhW{中文}}{the book and its tables, translated from the Arabic}
-\vskip 4mm
+\vskip 3mm
 \noindent\begin{minipage}[t]{.47\linewidth}\Series{CONTENTS}\par\vskip 5pt\raggedright
 \Go{contents}{The parts of the book, in four languages}\par\end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}\Series{EDITORIAL APPENDIX}\par\vskip 5pt\raggedright
-\Go{glossary}{Glossary: Arabic, Latin, English}\par\smallskip\Go{glossaryzh}{The Chinese terms and names}\par\smallskip\Go{notation}{Numbers and signs}\par\smallskip\Go{made}{How the English was made}\par\smallskip\Go{edition}{Text, sources and credits}\par\end{minipage}\par
+\Go{glossary}{Glossary: Arabic, Latin, English}\par\vskip 1.5pt\Go{glossaryzh}{The Chinese terms and names}\par\vskip 1.5pt\Go{notation}{Numbers and signs}\par\vskip 1.5pt\Go{made}{How the English was made}\par\vskip 1.5pt\Go{edition}{Text, sources and credits}\par\end{minipage}\par
 \vfill
 \noindent\begin{minipage}{\linewidth}\raggedright\small The numbers in the right margin are the pages of Nallino's Arabic text; each opens the Arabic at that page, and from the Arabic the English. The bold numbers in the left margin are the pages of Nallino's Latin; each opens the same page in Latin or in English. The line at the head of each page leads to the same place in the other languages.\par\end{minipage}
 \vskip 2mm\Rule\vskip 1.5mm
